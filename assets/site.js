@@ -112,6 +112,12 @@
     });
   }
 
+  /* hero clouds rest while the hero is off screen */
+  var hero = d.querySelector('.hero');
+  if (hero && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { hero.classList.toggle('away', !es[es.length - 1].isIntersecting); }).observe(hero);
+  }
+
   /* reveal on scroll */
   if ('IntersectionObserver' in window) {
     var els = d.querySelectorAll('.sec-h, .card, .pillar, .steps li, .sup-card, .studio-tx, .g-about, .g-info');
