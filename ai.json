@@ -1,0 +1,14 @@
+{
+ "_note": "Danh sách model AI miễn phí (OpenRouter) cho chat Lingo của EngOtter/HanOtter, tốt nhất trước. App thử lần lượt (tối đa 6 model / 30 s), model lỗi 429 bị né vài phút. Mục có thể là chuỗi id hoặc {\"id\", \"reasoning\", \"max_tokens\"}. Mặc định app gửi reasoning tắt; model bắt buộc suy nghĩ tự chuyển sang effort low.",
+ "models": [
+  "nvidia/nemotron-3.5-super-vl:free",
+  "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "nvidia/nemotron-3.5-lightning:free",
+  "openrouter/free",
+  "google/gemma-4-31b-it:free",
+  "z-ai/glm-5.3:free",
+  "google/gemma-4-26b-a4b-it:free",
+  "liquid/lfm-3-1.7b:free"
+ ],
+ "updated": "2026-12-20"
+}
