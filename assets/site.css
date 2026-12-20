@@ -285,6 +285,17 @@ html[data-lang="vi"] .lang [data-set-lang="vi"],html[data-lang="en"] .lang [data
 .g-info dl div{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:2px dashed var(--line)}
 .g-info dt{color:var(--mut);font-size:.9rem;font-weight:600}
 .g-info dd{margin:0;font-weight:800;font-size:.94rem;text-align:right}
+.g-video{margin-top:18px}
+.g-video a{display:inline-flex;align-items:center;gap:8px;color:var(--red);font-weight:800;border-bottom:2px solid currentColor}
+.g-video svg{width:16px;height:16px}
+.faq{max-width:860px}
+.faq h2{font-family:var(--serif);font-size:1.9rem;font-weight:900;margin-bottom:18px}
+.faq-q{border:2px solid var(--ink);border-radius:12px;background:var(--card);box-shadow:var(--hard);margin-bottom:14px}
+.faq-q summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 22px;cursor:pointer;font-weight:800;list-style:none}
+.faq-q summary::-webkit-details-marker{display:none}
+.faq-q summary svg{width:20px;height:20px;transition:transform .25s;flex:none}
+.faq-q[open] summary svg{transform:rotate(180deg)}
+.faq-q p{margin:0;padding:14px 22px 18px;border-top:2px dashed var(--line2);color:var(--ink2);line-height:1.7}
 .g-legal{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px}
 .g-legal a{color:var(--red);font-weight:800;font-size:.92rem;border-bottom:2px solid currentColor}
 
