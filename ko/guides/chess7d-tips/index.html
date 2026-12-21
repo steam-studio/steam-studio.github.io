@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ko" data-lang="ko" data-fixed-lang>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>체스 컴퓨터 이기는 법: Chess 7D 공략</title>
+<meta name="description" content="체스 컴퓨터 이기는 법을 알려드려요. 오프닝 원칙, 하루 3번 힌트와 무르기 활용, Emperor Blackflame까지 5명의 로드를 차례로 꺾는 계획을 Chess 7D로 정리했어요.">
+<meta name="theme-color" content="#f2e8d5">
+<link rel="canonical" href="https://steam-studio.github.io/ko/guides/chess7d-tips/">
+<link rel="alternate" hreflang="en" href="https://steam-studio.github.io/guides/chess7d-tips/">
+<link rel="alternate" hreflang="vi" href="https://steam-studio.github.io/vi/guides/chess7d-tips/">
+<link rel="alternate" hreflang="es" href="https://steam-studio.github.io/es/guides/chess7d-tips/">
+<link rel="alternate" hreflang="pt-BR" href="https://steam-studio.github.io/pt/guides/chess7d-tips/">
+<link rel="alternate" hreflang="id" href="https://steam-studio.github.io/id/guides/chess7d-tips/">
+<link rel="alternate" hreflang="ja" href="https://steam-studio.github.io/ja/guides/chess7d-tips/">
+<link rel="alternate" hreflang="ko" href="https://steam-studio.github.io/ko/guides/chess7d-tips/">
+<link rel="alternate" hreflang="de" href="https://steam-studio.github.io/de/guides/chess7d-tips/">
+<link rel="alternate" hreflang="fr" href="https://steam-studio.github.io/fr/guides/chess7d-tips/">
+<link rel="alternate" hreflang="x-default" href="https://steam-studio.github.io/guides/chess7d-tips/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="STEAM Studio">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="es_LA">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:title" content="체스 컴퓨터 이기는 법: Chess 7D 공략">
+<meta property="og:description" content="체스 컴퓨터 이기는 법을 알려드려요. 오프닝 원칙, 하루 3번 힌트와 무르기 활용, Emperor Blackflame까지 5명의 로드를 차례로 꺾는 계획을 Chess 7D로 정리했어요.">
+<meta property="og:url" content="https://steam-studio.github.io/ko/guides/chess7d-tips/">
+<meta property="og:image" content="https://steam-studio.github.io/assets/games/chess7d/feature-en.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/site.css?v=20261220a">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Chess 7D에서 컴퓨터를 이기는 법", "description": "체스 컴퓨터 이기는 법을 알려드려요. 오프닝 원칙, 하루 3번 힌트와 무르기 활용, Emperor Blackflame까지 5명의 로드를 차례로 꺾는 계획을 Chess 7D로 정리했어요.", "inLanguage": "ko", "datePublished": "2026-12-22", "dateModified": "2026-12-22", "mainEntityOfPage": "https://steam-studio.github.io/ko/guides/chess7d-tips/", "image": "https://steam-studio.github.io/assets/games/chess7d/feature-en.webp", "author": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/"}, "publisher": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/", "logo": "https://steam-studio.github.io/assets/apple-touch-icon.png", "sameAs": ["https://play.google.com/store/apps/dev?id=7527133195911276148", "https://www.youtube.com/@IndieDevPicks"]}, "about": {"@type": "VideoGame", "name": "Chess 7D: 3D 체스 오프라인", "url": "https://steam-studio.github.io/ko/chess7d/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://steam-studio.github.io/"}, {"@type": "ListItem", "position": 2, "name": "가이드", "item": "https://steam-studio.github.io/ko/guides/"}, {"@type": "ListItem", "position": 3, "name": "Chess 7D에서 컴퓨터를 이기는 법", "item": "https://steam-studio.github.io/ko/guides/chess7d-tips/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "어느 로드부터 시작하면 좋을까요?", "acceptedAnswer": {"@type": "Answer", "text": "별 1개의 Scout Captain, Red Fox예요. 조금만 앞을 보고 일부러 실수를 하기 때문에 오프닝을 연습하고 허술한 기물을 응징하는 법을 익힐 수 있어요."}}, {"@type": "Question", "name": "Chess 7D에서 힌트는 몇 번 쓸 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "매일 3번 무료예요. 선택형 짧은 영상으로 3번을 더 받을 수 있고, 남은 힌트는 이월되며, King Pack을 사면 무제한이에요."}}, {"@type": "Question", "name": "컴퓨터 상대로 무르기를 하면 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "한 번 무르면 내 수와 컴퓨터의 응수가 함께 취소되어 내 차례로 돌아와요. 무료 무르기는 한 판에 3번이에요."}}, {"@type": "Question", "name": "캠페인에서 무승부도 승리로 인정되나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 다음 관문은 승리해야만 열려요. 스테일메이트 같은 무승부는 같은 관문에 다시 도전하게 돼요."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a><header class="hdr" id="top">
+ <div class="wrap hdr-in">
+  <a class="brand" href="../../../" aria-label="STEAM Studio"><svg class="mark" viewBox="-14 -10 296 472" aria-hidden="true"><path d="M170 4C192 24 190 52 166 68C151 78 139 88 135 106C112 94 103 70 115 53C128 36 162 30 170 4Z" fill="var(--mk-g,#fdb827)"/><g stroke-linejoin="round"><path d="M14 175L190 106L254 138L254 171L14 264Z" fill="var(--mk-c,#fb664c)" stroke="var(--mk-c,#fb664c)" stroke-width="20"/><path d="M14 275L141 226L254 281L145 323Z" fill="var(--mk-g,#fdb827)" stroke="var(--mk-g,#fdb827)" stroke-width="16"/><path d="M14 366L254 293L254 364L78 436L14 412Z" fill="var(--mk-i,#302859)" stroke="var(--mk-i,#302859)" stroke-width="20"/></g></svg><span class="brand-tx"><b>STEAM</b><i>STUDIO</i></span></a>
+  <nav class="nav" id="nav" aria-label="Main">
+   <a href="../../../#games">게임</a>
+   <a href="../../../ko/guides/">가이드</a>
+   <a href="../../../#support">지원</a>
+  </nav>
+  <div class="hdr-r">
+   <details class="ldd"><summary aria-label="언어"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9S14.6 18.4 12 21c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><b>KO</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><ul><li><a href="../../../guides/chess7d-tips/" hreflang="en" lang="en">English</a></li><li><a href="../../../vi/guides/chess7d-tips/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../../es/guides/chess7d-tips/" hreflang="es" lang="es">Español</a></li><li><a href="../../../pt/guides/chess7d-tips/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../../id/guides/chess7d-tips/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../../ja/guides/chess7d-tips/" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../../ko/guides/chess7d-tips/" hreflang="ko" lang="ko" aria-current="true">한국어</a></li><li><a href="../../../de/guides/chess7d-tips/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../fr/guides/chess7d-tips/" hreflang="fr" lang="fr">Français</a></li></ul></details>
+   <button class="menu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
+  </div>
+ </div>
+</header>
+<main id="main" class="guide">
+<header class="gd-hero">
+ <div class="wrap gd-in">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">홈</a><span>/</span><a href="../../../ko/guides/">가이드</a><span>/</span><a href="../../../ko/chess7d/">Chess 7D: 3D 체스 오프라인</a><span>/</span><span aria-current="page">Chess 7D에서 컴퓨터를 이기는 법</span></nav>
+  <h1>Chess 7D에서 컴퓨터를 이기는 법</h1>
+  <p class="gd-meta"><span>STEAM Studio</span><span>2026년 12월 22일 업데이트</span><span>7분 분량</span></p>
+ </div>
+</header>
+<div class="wrap gd-grid">
+ <article class="gd-body">
+  <p class="gd-lead">컴퓨터 상대는 지치지 않고, 허술하게 놓인 기물을 거의 놓치지 않아요. Chess 7D의 높은 단계 로드에게는 부주의한 한 수면 충분히 질 수 있죠. 그래도 탄탄하고 단순한 체스를 두고 앱의 기능을 당황하지 않고 의도적으로 쓴다면 컴퓨터는 이길 수 있어요.</p><p class="gd-lead">이 팁은 Chess 7D가 실제로 작동하는 방식을 바탕으로 해요. 로드마다 어떻게 두는지, 힌트와 무르기 횟수는 어떻게 세는지, 캠페인에서 관문을 열려면 무엇이 필요한지, 그리고 상대가 기계일 때 승부를 가르는 체스 습관을 다뤄요.</p>
+  <div class="quick"><h2>빠른 단계</h2><ol><li>로드는 순서대로 올라가요: Red Fox, Flamehoof, Frost General, Red Sand Warlord, Blackflame.</li><li>중앙 폰으로 시작하고, 나이트와 비숍을 내보낸 뒤 캐슬링해요.</li><li>컴퓨터가 둘 때마다 이제 무엇을 공격하는지 확인해요.</li><li>교환하기 전에 가치를 세요: 폰 1, 나이트 3, 비숍 3, 룩 5, 퀸 9.</li><li>힌트는 정말 계획이 없는 포지션을 위해 아껴 둬요.</li><li>캠페인에서는 승리해야만 관문이 열리니, 스테일메이트가 아니라 체크메이트로 끝내요.</li></ol></div>
+  <nav class="toc toc-in" aria-label="목차"><details open><summary>목차<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><ol><li><a href="#s1">다섯 로드를 순서대로 올라가기</a></li><li><a href="#s2">어느 로드에게나 통하는 오프닝 원칙</a></li><li><a href="#s3">기물을 공짜로 주지 않기</a></li><li><a href="#s4">잡기 전에 먼저 세기</a></li><li><a href="#s5">힌트와 무르기를 훈련 도구로 쓰기</a></li><li><a href="#s6">끝까지 마무리하기: 스테일메이트가 아니라 체크메이트</a></li><li><a href="#s7">캠페인 계획 세우기와 더 빠르게 연습하기</a></li><li><a href="#faq">자주 묻는 질문</a></li></ol></details></nav>
+  <section id="s1"><h2>다섯 로드를 순서대로 올라가기</h2><p>5명의 로드는 초상화만 다른 게 아니라 두는 방식도 달라요. Red Fox(별 1개)는 조금만 앞을 보고 선택에 무작위성을 더해서 기물을 자주 그냥 놓아 둬요. Marquis Flamehoof(별 2개)는 더 깊이 계산하지만 가끔 약한 수를 골라요. The Frost General(별 3개)은 무작위성이 아주 조금만 있어요. The Red Sand Warlord(별 4개)와 Emperor Blackflame(별 5개)은 거의 최고 실력으로 두고, Blackflame은 다른 어떤 로드보다 오래 생각해요.</p><p>이 사다리가 그대로 훈련 계획이에요. 한 단계 올라가기 전에 같은 로드를 백으로 이기고, 흑으로도 이겨 보세요. 흑으로 이긴다는 건 공격뿐 아니라 수비도 할 수 있다는 뜻이고, 다음 로드가 정확히 그 실력을 시험해요.</p><figure class="fig-p"><img src="../../../assets/games/chess7d/shot-en-3.webp" alt="별 1개부터 5개까지 다섯 로드가 나열된 상대 선택 화면" width="506" height="900" loading="lazy" decoding="async"><figcaption>별 1개부터 5개까지 다섯 로드가 나열된 상대 선택 화면</figcaption></figure></section><section id="s2"><h2>어느 로드에게나 통하는 오프닝 원칙</h2><p>컴퓨터를 이기려고 오프닝을 외울 필요는 없어요. 열 수 뒤에 건강한 형태를 갖추면 되고, 몇 가지 원칙만 지키면 거의 모든 대국에서 그렇게 돼요.</p><ul><li>중앙 폰(킹 폰이나 퀸 폰을 두 칸 전진)으로 시작해서 공간을 차지하고 기물이 다닐 길을 열어요.</li><li>같은 기물을 두 번 움직이기 전에 나이트와 비숍부터 내보내요.</li><li>일찍 캐슬링해요. 캐슬링한 킹은 폰의 벽 뒤에 자리 잡고, 룩도 곧바로 전투에 참여할 수 있어요.</li><li>처음 몇 수 동안은 퀸을 집에 두세요. 일찍 나온 퀸은 쫓겨 다니고, 후퇴할 때마다 컴퓨터에게 공짜 수를 줘요.</li><li>캐슬링한 킹 앞의 폰은 이유 없이 밀지 마세요. 밀 때마다 문이 하나씩 열려요.</li><li>마이너 기물을 내보내고 캐슬링까지 끝났다면 룩을 연결해서 열린 파일에 놓아요.</li></ul></section><aside class="gcta"><span class="stamp"><img src="../../../assets/games/chess7d/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+<div><b>Chess 7D: 3D 체스 오프라인</b><span>기물을 잡을 때마다 기사의 결투가 펼쳐지는 3D 체스. 오프라인 컴퓨터 대전·2인 대전</span></div><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.chess7d&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Dchess7d" rel="noopener" data-goatcounter-click="play-chess7d-guide" data-goatcounter-title="Google Play: Chess 7D: Battle Chess 3D"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>다운로드</small>Google Play</span></a></aside><section id="s3"><h2>기물을 공짜로 주지 않기</h2><p>컴퓨터와의 대국은 깊은 전략보다 한 번의 실수로 지는 경우가 대부분이에요. 매번 두기 전에 짧게 점검해 보세요. 컴퓨터의 마지막 수가 무엇을 공격하나, 내 기물 중 지켜지지 않는 것은 무엇인가, 내가 두려는 수로 무언가가 그냥 잡히지는 않나. 답이 불안하면 다시 살펴보세요.</p><p>3D 보드를 활용하세요. 키 큰 전사가 대각선을 가리면 드래그로 카메라를 돌리고, 보드 밖 빈 곳을 두 번 탭해서 되돌려요. 내 기물을 탭하면 잡을 수 있는 상대 기물에 링이 나오니, 상대에게 지켜지지 않는 기물이 있으면 바로 알 수 있어요. 킹의 칸이 빨갛게 변하면 내 계획보다 체크 해결이 먼저예요.</p></section><section id="s4"><h2>잡기 전에 먼저 세기</h2><p>Chess 7D에서는 모든 잡기가 영화 같은 결투가 되고, 공격한 쪽이 항상 이겨요. 보기에는 멋지지만 그 교환이 이득이었는지는 알려 주지 않아요. 잡기 전에 일반적인 기물 가치로 얻는 것과 다시 잡혀서 잃을 수 있는 것을 세어 보세요.</p><ul><li>폰(보병): 1</li><li>나이트(기마 기사)와 비숍(전투 사제): 각각 약 3</li><li>룩(탑 수비병): 5</li><li>퀸(검의 여왕): 9</li><li>킹: 교환할 수 없어요. 무엇보다 먼저 지켜야 해요</li></ul><figure class="fig-p"><img src="../../../assets/games/chess7d/shot-en-1.webp" alt="Chess 7D에서 기물을 잡으면 시작되는 두 전사의 3D 결투" width="506" height="900" loading="lazy" decoding="async"><figcaption>Chess 7D에서 기물을 잡으면 시작되는 두 전사의 3D 결투</figcaption></figure></section><section id="s5"><h2>힌트와 무르기를 훈련 도구로 쓰기</h2><p>힌트는 하루 3번 무료예요. 힌트를 쓰면 추천 수 하나가 출발 칸과 도착 칸에 파란색으로 표시돼요. 뻔한 되잡기에 힌트를 쓰면 아까워요. 정말 계획이 없는 포지션을 위해 아껴 두고, 쓴 뒤에는 그 수가 왜 좋은지 스스로 생각해 본 다음에 두세요. 힌트는 매일 3개로 다시 채워지고, 영상으로 받은 추가 힌트는 그대로 남아요.</p><p>무르기는 학습에 더 유용해요. 컴퓨터 상대로는 한 번 무르면 내 수와 컴퓨터의 응수가 함께 취소되어 내 차례로 돌아와요. 무료 무르기는 한 판에 3번이고 새 판마다 초기화돼요. 확신이 없는 잡기를 일단 두어 보고, 컴퓨터의 답을 확인한 뒤 무르고, 배운 걸 바탕으로 다시 고르는 식으로 써 보세요. 둘 중 하나가 바닥나면 선택형 짧은 영상으로 3번을 더 받을 수 있고, King Pack을 사면 둘 다 무제한이에요.</p><figure class="fig-p"><img src="../../../assets/games/chess7d/shot-en-2.webp" alt="보드 아래에 Undo와 Hint x3 버튼이 보이는 Emperor Blackflame과의 대국 화면" width="506" height="900" loading="lazy" decoding="async"><figcaption>보드 아래에 Undo와 Hint x3 버튼이 보이는 Emperor Blackflame과의 대국 화면</figcaption></figure></section><section id="s6"><h2>끝까지 마무리하기: 스테일메이트가 아니라 체크메이트</h2><p>캠페인에서는 승리해야만 다음 관문이 열려요. 스테일메이트, 3회 동형 반복, 50수 규칙 무승부는 모두 Try again으로 끝나요. 그래서 엔드게임이 중요해요. 크게 앞서 있을 때는 기물을 교환하고, 폰을 퀸으로 프로모션하고, 킹과 퀸 또는 킹과 룩이 힘을 합쳐 상대 킹을 보드 가장자리로 몰아요.</p><p>대표적인 함정이 스테일메이트예요. 상대 킹에게 합법적인 수가 없는데 체크 상태도 아닐 때 생겨요. 이기고 있는 엔드게임에서는 조용한 수를 두기 전에 상대 킹이 갈 수 있는 칸이 하나 이상 남아 있는지 확인하세요. 같은 자리를 왔다 갔다 하는 것도 피하세요. 같은 포지션이 세 번 나오면 그것도 무승부예요.</p></section><section id="s7"><h2>캠페인 계획 세우기와 더 빠르게 연습하기</h2><p>Legend of the Golden Relic 캠페인은 5명의 로드를 순서대로 만나고, 항상 백을 잡아요. Azure Gate에서는 Castle Courtyard에서 Red Fox의 Crimson Scouts를, Windy Meadow Gate에서는 Marquis Flamehoof의 Crimson Riders를, Frozen Gate에서는 Frozen Citadel에서 The Frost General을, Desert Fire Gate에서는 The Red Sand Warlord를, Crimson Throne Gate에서는 Emperor Blackflame 본인을 상대해요. 관문마다 메달을 줘요. Bronze, Silver, Gold, Ruby Order, 마지막이 Golden Relic이에요.</p><p>어떤 관문이 계속 안 풀리면 Challenge a Lord로 돌아가서 Battle을 Quick이나 Off로 두고 그 로드와 몇 판 둬 보세요. 판이 짧으면 더 많이 두게 되고, 많이 둘수록 로드의 버릇을 빨리 익혀요. 백뿐 아니라 흑으로도 이길 수 있게 되면 그 관문에 다시 도전하세요.</p><figure class="fig-p"><img src="../../../assets/games/chess7d/shot-en-5.webp" alt="Azure Gate부터 Crimson Throne Gate까지 다섯 관문이 있는 Legend of the Golden Relic 캠페인 지도" width="506" height="900" loading="lazy" decoding="async"><figcaption>Azure Gate부터 Crimson Throne Gate까지 다섯 관문이 있는 Legend of the Golden Relic 캠페인 지도</figcaption></figure></section>
+  <section id="faq"><h2>자주 묻는 질문</h2><details class="faq-q"><summary>어느 로드부터 시작하면 좋을까요?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>별 1개의 Scout Captain, Red Fox예요. 조금만 앞을 보고 일부러 실수를 하기 때문에 오프닝을 연습하고 허술한 기물을 응징하는 법을 익힐 수 있어요.</p></details><details class="faq-q"><summary>Chess 7D에서 힌트는 몇 번 쓸 수 있나요?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>매일 3번 무료예요. 선택형 짧은 영상으로 3번을 더 받을 수 있고, 남은 힌트는 이월되며, King Pack을 사면 무제한이에요.</p></details><details class="faq-q"><summary>컴퓨터 상대로 무르기를 하면 어떻게 되나요?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>한 번 무르면 내 수와 컴퓨터의 응수가 함께 취소되어 내 차례로 돌아와요. 무료 무르기는 한 판에 3번이에요.</p></details><details class="faq-q"><summary>캠페인에서 무승부도 승리로 인정되나요?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>아니요. 다음 관문은 승리해야만 열려요. 스테일메이트 같은 무승부는 같은 관문에 다시 도전하게 돼요.</p></details></section>
+ </article>
+ <aside class="gd-side">
+  <a class="gd-game" href="../../../ko/chess7d/"><img src="../../../assets/games/chess7d/feature-en-640.webp" alt="Chess 7D: 3D 체스 오프라인" width="640" height="312" loading="lazy" decoding="async"><b>Chess 7D: 3D 체스 오프라인</b><span>기물을 잡을 때마다 기사의 결투가 펼쳐지는 3D 체스. 오프라인 컴퓨터 대전·2인 대전</span></a>
+  <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.chess7d&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Dchess7d" rel="noopener" data-goatcounter-click="play-chess7d-guide-side" data-goatcounter-title="Google Play: Chess 7D: Battle Chess 3D"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>다운로드</small>Google Play</span></a>
+  <div class="gd-rel"><h3>다른 가이드</h3><ul><li><a href="../../../ko/guides/chess7d-how-to-play/">Chess 7D로 체스 시작하기: 초보자를 위한 하는 법</a></li><li><a href="../../../ko/guides/lac-realms-how-to-play/">Lac Realms 하는 법: 오프라인 RTS 초보자 가이드</a></li><li><a href="../../../ko/guides/lac-realms-tips/">Lac Realms 팁: 모든 웨이브를 막고 별 30개 모으기</a></li><li><a href="../../../ko/guides/ban-bi-how-to-play/">Marbles 구슬치기 방법: 규칙, 조작, 모든 모드</a></li><li><a href="../../../ko/guides/ban-bi-tips/">Marbles 공략: Duel, Holes, Adventure에서 더 많이 이기는 법</a></li><li><a href="../../../ko/guides/cong-lang-how-to-play/">마을 대문 하는 법: 초보자 가이드</a></li></ul></div>
+ </aside>
+</div>
+<section class="sec sec-alt"><div class="wrap gp-band gp-band-end">
+ <span class="stamp"><img src="../../../assets/games/chess7d/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+ <div><h2>Chess 7D: 3D 체스 오프라인, 지금 플레이해 보세요</h2><p>Android 휴대폰과 태블릿용, Google Play에서 무료.</p></div>
+ <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.chess7d&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Dchess7d" rel="noopener" data-goatcounter-click="play-chess7d-guide-end" data-goatcounter-title="Google Play: Chess 7D: Battle Chess 3D"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>다운로드</small>Google Play</span></a>
+</div></section>
+</main>
+<footer class="ftr">
+ <div class="wrap ftr-grid">
+  <div class="ftr-brand">
+   <a class="brand" href="../../../"><svg class="mark" viewBox="-14 -10 296 472" aria-hidden="true"><path d="M170 4C192 24 190 52 166 68C151 78 139 88 135 106C112 94 103 70 115 53C128 36 162 30 170 4Z" fill="var(--mk-g,#fdb827)"/><g stroke-linejoin="round"><path d="M14 175L190 106L254 138L254 171L14 264Z" fill="var(--mk-c,#fb664c)" stroke="var(--mk-c,#fb664c)" stroke-width="20"/><path d="M14 275L141 226L254 281L145 323Z" fill="var(--mk-g,#fdb827)" stroke="var(--mk-g,#fdb827)" stroke-width="16"/><path d="M14 366L254 293L254 364L78 436L14 412Z" fill="var(--mk-i,#302859)" stroke="var(--mk-i,#302859)" stroke-width="20"/></g></svg><span class="brand-tx"><b>STEAM</b><i>STUDIO</i></span></a>
+   <p>모든 연령을 위한 오리지널 게임을 만드는 인디 스튜디오.</p>
+  </div>
+  <div><h4>게임</h4><ul><li><a href="../../../hollowgate/">Hollowgate: Tower Defense</a></li><li><a href="../../../lac-realms/">Lac Realms: Delta Strategy</a></li><li><a href="../../../ko/chess7d/">Chess 7D: 3D 체스 오프라인</a></li><li><a href="../../../ban-bi/">Marbles</a></li><li><a href="../../../ko/cong-lang/">마을 대문: 소코반 상자 밀기</a></li><li><a href="../../../ko/ran-roi/">Snake Knots</a></li><li><a href="../../../ko/quan-che/">디저트 가게: 정렬 퍼즐</a></li><li><a href="../../../raindrop-garden/">Raindrop Garden</a></li><li><a href="../../../#games">모든 게임 →</a></li></ul></div>
+  <div><h4>가이드</h4><ul>
+   <li><a href="../../../ko/guides/">가이드 &amp; 팁</a></li>
+   <li><a href="../../../#studio">스튜디오 소개</a></li>
+   <li><a href="../../../#support">지원</a></li>
+  </ul></div>
+  <div><h4>법적 고지</h4><ul>
+   <li><a href="../../../#legal">개인정보처리방침 · 이용약관</a></li>
+   <li><a href="../../../app-ads.txt">app-ads.txt</a></li>
+  </ul></div>
+ </div>
+ <div class="wrap ftr-base">
+  <span>© 2026 STEAM Studio. All rights reserved.</span>
+  <span class="muted">Google Play는 Google LLC의 상표입니다.</span>
+ </div>
+</footer>
+<dialog class="lb" id="lb"><button class="lb-x" type="button" aria-label="Close">×</button><button class="lb-p" type="button" aria-label="Previous">‹</button><img alt=""><button class="lb-n" type="button" aria-label="Next">›</button></dialog>
+<script src="../../../assets/site.js?v=20261220a" defer></script>
+<script data-goatcounter="https://steamstudio.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
