@@ -1,16 +1,21 @@
 <!doctype html>
-<html lang="en" data-lang="en">
+<html lang="en" data-lang="en" data-fixed-lang>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Raindrop Garden — STEAM Studio</title>
-<meta name="description" content="Tilt the window, merge raindrops, make it bloom. Swipe to tilt the rainy window: every drop slides until it hits something, and drops that touch merge. Each flower pot takes only a drop of its exact ">
+<title>Raindrop Garden: Water Drop Merge Puzzle Game Offline</title>
+<meta name="description" content="A merge puzzle game on a rainy window: tilt the glass, merge water drops and fill every flower pot with its exact number. 200 levels, 70 Expert, offline.">
 <meta name="theme-color" content="#f2e8d5">
 <link rel="canonical" href="https://steam-studio.github.io/raindrop-garden/">
+<link rel="alternate" hreflang="en" href="https://steam-studio.github.io/raindrop-garden/">
+<link rel="alternate" hreflang="vi" href="https://steam-studio.github.io/vi/raindrop-garden/">
+<link rel="alternate" hreflang="x-default" href="https://steam-studio.github.io/raindrop-garden/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="STEAM Studio">
-<meta property="og:title" content="Raindrop Garden — STEAM Studio">
-<meta property="og:description" content="Tilt the window, merge raindrops, make it bloom. Swipe to tilt the rainy window: every drop slides until it hits something, and drops that touch merge. Each flower pot takes only a drop of its exact ">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:title" content="Raindrop Garden: Water Drop Merge Puzzle Game Offline">
+<meta property="og:description" content="A merge puzzle game on a rainy window: tilt the glass, merge water drops and fill every flower pot with its exact number. 200 levels, 70 Expert, offline.">
 <meta property="og:url" content="https://steam-studio.github.io/raindrop-garden/">
 <meta property="og:image" content="https://steam-studio.github.io/assets/games/raindrop-garden/feature-en.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -21,110 +26,124 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css?v=20261220a">
-<script>(function(){var l;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang')}catch(e){}if(l!=='vi'&&l!=='en'){l=(navigator.language||'').toLowerCase().indexOf('vi')===0?'vi':'en'}document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "@id": "https://steam-studio.github.io/raindrop-garden/#app", "name": "Raindrop Garden", "alternateName": "Raindrop Garden: Vườn Giọt Mưa", "url": "https://steam-studio.github.io/raindrop-garden/", "description": "Swipe to tilt the rainy window: every drop slides until it hits something, and drops that touch merge. Each flower pot takes only a drop of its exact number. 200 levels across 10 places, living weather, your own flower garden and a fresh Daily Puzzle.", "operatingSystem": "Android", "applicationCategory": "GameApplication", "image": "https://steam-studio.github.io/assets/games/raindrop-garden/feature-en.webp", "screenshot": ["https://steam-studio.github.io/assets/games/raindrop-garden/shot-en-1.webp", "https://steam-studio.github.io/assets/games/raindrop-garden/shot-en-2.webp", "https://steam-studio.github.io/assets/games/raindrop-garden/shot-en-3.webp", "https://steam-studio.github.io/assets/games/raindrop-garden/shot-en-4.webp", "https://steam-studio.github.io/assets/games/raindrop-garden/shot-en-5.webp"], "downloadUrl": "https://play.google.com/store/apps/details?id=com.steamstudio.raindrop", "installUrl": "https://play.google.com/store/apps/details?id=com.steamstudio.raindrop", "inLanguage": "English, Vietnamese and 5 more", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}, "author": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/"}, "publisher": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/", "logo": "https://steam-studio.github.io/assets/apple-touch-icon.png", "sameAs": ["https://play.google.com/store/apps/dev?id=7527133195911276148", "https://www.youtube.com/@IndieDevPicks"]}, "gamePlatform": "Android", "genre": "Puzzle"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I play it offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can play without an internet connection. When you are online, the game can show ads and check for updates."}}, {"@type": "Question", "name": "Is Raindrop Garden free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is free to download on Google Play. It shows ads; any in-app purchases are optional and listed on its Google Play page."}}, {"@type": "Question", "name": "Which languages does it support?", "acceptedAnswer": {"@type": "Answer", "text": "English, Vietnamese and 5 more."}}, {"@type": "Question", "name": "Which devices can I play on?", "acceptedAnswer": {"@type": "Answer", "text": "Android phones and tablets, from Google Play. There is no iPhone, iPad or PC version at the moment."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "@id": "https://steam-studio.github.io/raindrop-garden/#app", "name": "Raindrop Garden", "url": "https://steam-studio.github.io/raindrop-garden/", "description": "A merge puzzle game on a rainy window: tilt the glass, merge water drops and fill every flower pot with its exact number. 200 levels, 70 Expert, offline.", "inLanguage": "en", "operatingSystem": "Android 7.0+", "applicationCategory": "GameApplication", "image": "https://steam-studio.github.io/assets/games/raindrop-garden/feature-en.webp", "screenshot": ["https://steam-studio.github.io/assets/games/raindrop-garden/shot-en-1.webp", "https://steam-studio.github.io/assets/games/raindrop-garden/shot-en-2.webp", "https://steam-studio.github.io/assets/games/raindrop-garden/shot-en-3.webp", "https://steam-studio.github.io/assets/games/raindrop-garden/shot-en-4.webp", "https://steam-studio.github.io/assets/games/raindrop-garden/shot-en-5.webp"], "downloadUrl": "https://play.google.com/store/apps/details?id=com.steamstudio.raindrop", "installUrl": "https://play.google.com/store/apps/details?id=com.steamstudio.raindrop", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "description": "Free download with optional in-app purchases"}, "author": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/"}, "publisher": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/", "logo": "https://steam-studio.github.io/assets/apple-touch-icon.png", "sameAs": ["https://play.google.com/store/apps/dev?id=7527133195911276148", "https://www.youtube.com/@IndieDevPicks"]}, "gamePlatform": "Android", "genre": "Puzzle"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://steam-studio.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://steam-studio.github.io/#games"}, {"@type": "ListItem", "position": 3, "name": "Raindrop Garden", "item": "https://steam-studio.github.io/raindrop-garden/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Raindrop Garden free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is free on Google Play, with ads and optional in-app purchases. Every level and mode can be played without paying."}}, {"@type": "Question", "name": "Does Raindrop Garden work offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All levels, modes and the garden work without internet. A connection is only used for ads, purchases and a notice when a new version is out."}}, {"@type": "Question", "name": "How many levels are there?", "acceptedAnswer": {"@type": "Answer", "text": "200 adventure levels in 10 chapters of 20, plus 70 Expert levels. There is also a Daily Puzzle every day and the timed Rain Rush mode."}}, {"@type": "Question", "name": "How do stars work?", "acceptedAnswer": {"@type": "Answer", "text": "Finish at or under the move goal for 3 stars. Within the goal plus 2 moves (or plus 35% on longer levels) you get 2 stars, otherwise 1. Picking up a golden seed still gives 3 stars as long as you stay inside the seed's own move limit."}}, {"@type": "Question", "name": "What if a drop falls down a drain or I get stuck?", "acceptedAnswer": {"@type": "Answer", "text": "Use Undo: it is unlimited and also takes the move off your counter. A hint shows the next correct move; you start with 3 and can buy 3 more for 150 coins or watch a short video for one. Every level has been checked by a solver, so a solution always exists."}}, {"@type": "Question", "name": "Which phones does it run on, and what permissions does it use?", "acceptedAnswer": {"@type": "Answer", "text": "Android 7.0 or newer. It asks only for internet, network state and vibration, and does not use the camera, microphone, location, contacts or photos. No account is needed."}}, {"@type": "Question", "name": "Which languages does the game support?", "acceptedAnswer": {"@type": "Answer", "text": "Seven: English, Vietnamese, Spanish, Portuguese, Indonesian, French and German. You can switch language in the settings."}}, {"@type": "Question", "name": "Is Raindrop Garden on iPhone, and where can I get it?", "acceptedAnswer": {"@type": "Answer", "text": "It is an Android game, available on Google Play only. It is not offered in every country; for example, it is not currently available in Vietnam."}}]}</script>
 </head>
 <body>
-<a class="skip" href="#main"><span class="t" lang="vi">Bỏ qua đến nội dung</span><span class="t" lang="en">Skip to content</span></a><header class="hdr" id="top">
+<a class="skip" href="#main">Skip to content</a><header class="hdr" id="top">
  <div class="wrap hdr-in">
   <a class="brand" href="../" aria-label="STEAM Studio"><svg class="mark" viewBox="-14 -10 296 472" aria-hidden="true"><path d="M170 4C192 24 190 52 166 68C151 78 139 88 135 106C112 94 103 70 115 53C128 36 162 30 170 4Z" fill="var(--mk-g,#fdb827)"/><g stroke-linejoin="round"><path d="M14 175L190 106L254 138L254 171L14 264Z" fill="var(--mk-c,#fb664c)" stroke="var(--mk-c,#fb664c)" stroke-width="20"/><path d="M14 275L141 226L254 281L145 323Z" fill="var(--mk-g,#fdb827)" stroke="var(--mk-g,#fdb827)" stroke-width="16"/><path d="M14 366L254 293L254 364L78 436L14 412Z" fill="var(--mk-i,#302859)" stroke="var(--mk-i,#302859)" stroke-width="20"/></g></svg><span class="brand-tx"><b>STEAM</b><i>STUDIO</i></span></a>
   <nav class="nav" id="nav" aria-label="Main">
-   <a href="../#games"><span class="t" lang="vi">Trò chơi</span><span class="t" lang="en">Games</span></a>
-   <a href="../#studio"><span class="t" lang="vi">Studio</span><span class="t" lang="en">Studio</span></a>
-   <a href="../#support"><span class="t" lang="vi">Hỗ trợ</span><span class="t" lang="en">Support</span></a>
+   <a href="../#games">Games</a>
+   <a href="../guides/">Guides</a>
+   <a href="../#support">Support</a>
   </nav>
   <div class="hdr-r">
-   <div class="lang" role="group" aria-label="Language">
-    <button type="button" data-set-lang="vi" aria-label="Tiếng Việt">VI</button><button type="button" data-set-lang="en" aria-label="English">EN</button>
-   </div>
+   <details class="ldd"><summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9S14.6 18.4 12 21c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><b>EN</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><ul><li><a href="../raindrop-garden/" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="../vi/raindrop-garden/" hreflang="vi" lang="vi">Tiếng Việt</a></li></ul></details>
    <button class="menu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
   </div>
  </div>
 </header>
-<main id="main" class="game">
+<main id="main" class="game gp">
 <section class="g-hero">
  <div class="g-bg" style="background-image:url('../assets/games/raindrop-garden/feature-en-640.webp')" aria-hidden="true"></div>
  <div class="wrap g-hero-in">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="../">STEAM Studio</a><span>/</span><a href="../#games"><span class="t" lang="vi">Trò chơi</span><span class="t" lang="en">Games</span></a><span>/</span><span aria-current="page"><span class="t" lang="vi">Raindrop Garden: Vườn Giọt Mưa</span><span class="t" lang="en">Raindrop Garden</span></span></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a><span>/</span><a href="../#games">Games</a><span>/</span><span aria-current="page">Raindrop Garden</span></nav>
   <div class="g-head">
-   <span class="stamp stamp-lg"><img src="../assets/games/raindrop-garden/icon.webp" alt="Raindrop Garden icon" width="128" height="128" class="g-ic" fetchpriority="high"></span>
+   <span class="stamp stamp-lg"><img src="../assets/games/raindrop-garden/icon.webp" alt="Raindrop Garden" width="128" height="128" class="g-ic" fetchpriority="high"></span>
    <div>
-    <div class="chips"><span class="chip"><span class="t" lang="vi">Giải đố</span><span class="t" lang="en">Puzzle</span></span><span class="chip">Android</span><span class="chip chip-live"><span class="t" lang="vi">Đã phát hành</span><span class="t" lang="en">Out now</span></span></div>
-    <h1><span class="t" lang="vi">Raindrop Garden: Vườn Giọt Mưa</span><span class="t" lang="en">Raindrop Garden</span></h1>
-    <p class="g-tag"><span class="t" lang="vi">Nghiêng cửa sổ, gộp giọt mưa, tưới hoa nở.</span><span class="t" lang="en">Tilt the window, merge raindrops, make it bloom.</span></p>
+    <div class="chips"><span class="chip">Puzzle</span><span class="chip">Android</span><span class="chip chip-live">Out now</span><span class="chip chip-rate" data-rating-for="com.steamstudio.raindrop" data-tpl="{r}★ on Google Play" hidden></span></div>
+    <p class="g-name">Raindrop Garden</p>
+    <h1>Tilt the rainy window, merge the drops and make every pot bloom</h1>
+    <p class="g-tag">Raindrop Garden is a sliding merge puzzle set on a rainy windowsill. One swipe tilts the whole window, every drop slides until something stops it, and drops that touch merge into one bigger drop. Each flower pot accepts only a drop of its exact number, so every level is a small sum you solve with gravity, and it all plays offline.</p>
    </div>
   </div>
-  <div class="g-cta"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.raindrop&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Draindrop-garden" rel="noopener" data-goatcounter-click="play-raindrop-garden-cta" data-goatcounter-title="Google Play: Raindrop Garden"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small><span class="t" lang="vi">Tải trên</span><span class="t" lang="en">Get it on</span></small>Google Play</span></a></div>
+  <div class="g-cta"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.raindrop&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Draindrop-garden" rel="noopener" data-goatcounter-click="play-raindrop-garden-hero" data-goatcounter-title="Google Play: Raindrop Garden"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>Get it on</small>Google Play</span></a></div>
  </div>
- <div class="wrap"><div class="g-feature"><span class="tape t1"></span><span class="tape t2"></span><img lang="en" data-t src="../assets/games/raindrop-garden/feature-en.webp" alt="Raindrop Garden" width="1024" height="500" class="g-feat-img" fetchpriority="high"><img lang="vi" data-t src="../assets/games/raindrop-garden/feature-vi.webp" alt="Raindrop Garden: Vườn Giọt Mưa" width="1024" height="500" class="g-feat-img" fetchpriority="high"></div></div>
+ <div class="wrap"><div class="g-feature"><span class="tape t1"></span><span class="tape t2"></span><img src="../assets/games/raindrop-garden/feature-en.webp" alt="Raindrop Garden" width="1024" height="500" class="g-feat-img" fetchpriority="high"></div></div>
 </section>
 
-<section class="sec sec-tight" aria-labelledby="shots-h">
+<div class="wrap gp-grid">
+<aside class="toc" aria-label="On this page"><details open><summary>On this page<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><ol><li><a href="#how">How to play</a></li><li><a href="#shots">Screenshots</a></li><li><a href="#features">Features</a></li><li><a href="#tips">Quick tips</a></li><li><a href="#money">Price &amp; in-app purchases</a></li><li><a href="#req">Requirements &amp; availability</a></li><li><a href="#guides">Guides</a></li><li><a href="#faq">Frequently asked questions</a></li></ol></details></aside>
+<div class="gp-main">
+
+<section class="gp-sec" id="how" aria-labelledby="how-h">
+ <h2 id="how-h">How to play</h2>
+ <ol class="steps steps-in"><li><span class="step-n">01</span><h3>Tilt</h3><p>Swipe in any of four directions or tap the arrow buttons. Every drop and leaf on the glass slides that way until it hits the frame, a wall or another object.</p></li><li><span class="step-n">02</span><h3>Merge</h3><p>Drops that meet add up: a 1 and a 2 become a 3. Several drops in one line with nothing between them all run together into a single drop.</p></li><li><span class="step-n">03</span><h3>Bloom</h3><p>Steer a drop of exactly the right size into each pot. A drop of the wrong size bumps against the pot and stops. Fill every pot to win the level.</p></li></ol>
+</section>
+
+<section class="gp-sec" id="shots" aria-labelledby="shots-h">
+ <h2 id="shots-h">Screenshots</h2>
+ <div class="gallery"><button type="button" class="shot" data-full="../assets/games/raindrop-garden/shot-en-1.webp"><img src="../assets/games/raindrop-garden/shot-en-1.webp" alt="Raindrop Garden – Screenshots 1" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/raindrop-garden/shot-en-2.webp"><img src="../assets/games/raindrop-garden/shot-en-2.webp" alt="Raindrop Garden – Screenshots 2" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/raindrop-garden/shot-en-3.webp"><img src="../assets/games/raindrop-garden/shot-en-3.webp" alt="Raindrop Garden – Screenshots 3" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/raindrop-garden/shot-en-4.webp"><img src="../assets/games/raindrop-garden/shot-en-4.webp" alt="Raindrop Garden – Screenshots 4" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/raindrop-garden/shot-en-5.webp"><img src="../assets/games/raindrop-garden/shot-en-5.webp" alt="Raindrop Garden – Screenshots 5" width="506" height="900" loading="lazy" decoding="async"></button></div>
+ 
+</section>
+
+<section class="gp-sec" id="features" aria-labelledby="feat-h">
+ <h2 id="feat-h">Features</h2>
+ <div class="pillars feats"><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>200 levels in 10 places</h3><p>Twenty levels each in City Lights, Cozy Cafe, Spring Hills, Snowy Cabin, Monsoon Garden, Rainbow Storm, Sunny Meadow, Windy Harbor, Thunder Peak and Worm Garden, with rain, snow, sun, wind and thunderstorms on the glass.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Seven kinds of obstacles</h3><p>Dirt traps a lone 1, glass ridges let only drops of 3 or more across, and drains swallow whatever slides in. Leaves slide but never merge, sunny spots dry a stopped drop by 1, wind gates work one way, and garden worms pop up to block the path.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Stars that reward planning</h3><p>Every level has a move goal: meet it for 3 stars. Undo is unlimited and takes the move back off your counter, and a hint shows the next correct move.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Expert, Daily Puzzle and Rain Rush</h3><p>70 Expert levels with goals of up to 34 moves open after level 40. The Daily Puzzle pays more for each day of your streak, and Rain Rush gives you 90 seconds plus 10 for every puzzle you solve.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>A flower garden of your own</h3><p>Rain water from your wins grows real collections: plant seeds, water, fertilize and harvest 16 flowers, 10 of them rare, each in Common, Golden and Rainbow colours.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Storms, golden seeds and medals</h3><p>Every 10th level is a storm with a treasure chest on your first win. Golden seeds hide in many levels, and 12 medals each have bronze, silver and gold tiers.</p></div></div>
+</section>
+
+<section class="gp-sec" id="tips" aria-labelledby="tips-h">
+ <h2 id="tips-h">Quick tips</h2>
+ <ol class="tips"><li>Every drop in the same row or column merges into one when you tilt along that line. Add the numbers before you swipe: 1, 1 and 2 in a row become a single 4.</li><li>Drops only grow. The one way to make a drop smaller is a sunny spot: stop a 4 on it and it becomes a 3. A drop already parked there does not keep shrinking.</li><li>A drop of the wrong size stops right next to a pot, so an unfinished pot is also a wall you can aim at.</li><li>A 1 stuck on dirt is not lost: slide another drop into it, they merge, and the bigger drop can move again.</li><li>Pink and purple worms take turns about every 1.6 seconds, and the soil bulges just before one rises. A worm cannot come up under a drop or a leaf.</li></ol>
+</section>
+
+<section class="gp-band" aria-label="Google Play">
+ <span class="stamp"><img src="../assets/games/raindrop-garden/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+ <div><h2>Ready to play Raindrop Garden?</h2><p>Free on Google Play for Android phones and tablets.</p></div>
+ <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.raindrop&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Draindrop-garden" rel="noopener" data-goatcounter-click="play-raindrop-garden-mid" data-goatcounter-title="Google Play: Raindrop Garden"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>Get it on</small>Google Play</span></a>
+</section>
+
+<section class="gp-sec" id="money" aria-labelledby="money-h">
+ <h2 id="money-h">Price &amp; in-app purchases</h2>
+ <div class="money"><div class="money-c money-free"><h3>Free to play</h3><p>Every level, mode and flower can be reached without paying. The game shows ads: banners on menus (never while you solve), full-screen ads between some levels and when you return to the app, and optional reward videos for extra coins, hints or fertilizer.</p></div><div class="money-c"><h3>Optional purchases</h3><p>Remove Ads is a one-time purchase that turns off banners, between-level and app-open ads; reward videos stay optional. VIP Forever also removes ads and adds double coins and a garden that grows twice as fast. A Starter Pack (first 72 hours only) and three coin packs are also offered.</p></div></div>
+</section>
+
+<section class="gp-sec" id="req" aria-labelledby="req-h">
+ <h2 id="req-h">Requirements &amp; availability</h2>
+ <div class="g-info"><dl><div><dt>Developer</dt><dd>STEAM Studio</dd></div><div><dt>Genre</dt><dd>Puzzle</dd></div><div><dt>Platform</dt><dd>Android 7.0 or newer</dd></div><div><dt>Languages in the app</dt><dd>English, Vietnamese, Spanish, Portuguese, Indonesian, French, German</dd></div><div><dt>Internet</dt><dd>Plays fully offline</dd></div><div><dt>Ads</dt><dd>Contains ads</dd></div><div><dt>In-app purchases</dt><dd>Optional: Remove Ads (one-time), VIP Forever, a Starter Pack for the first 72 hours, and three coin packs</dd></div><div><dt>Account</dt><dd>Not needed</dd></div><div><dt>Permissions</dt><dd>Internet (ads, purchases, update notice), Network state (check the connection), Vibration (light haptic tap on each tilt)</dd></div><div><dt>Does not use</dt><dd>camera, microphone, photos, contacts, location</dd></div><div><dt>Availability</dt><dd>Google Play, most countries (not Vietnam)</dd></div></dl><div class="g-legal"><a href="../raindrop-garden/privacy/">Privacy policy</a><a href="../raindrop-garden/terms/">Terms of use</a></div></div>
+</section>
+</div>
+</div>
+
+<section class="sec sec-tight" id="guides" aria-labelledby="guides-h">
  <div class="wrap">
-  <div class="sec-h"><h2 id="shots-h"><span class="t" lang="vi">Hình ảnh trong game</span><span class="t" lang="en">Screenshots</span></h2></div>
-  <div class="gallery t" lang="en"><button type="button" class="shot" data-full="../assets/games/raindrop-garden/shot-en-1.webp"><img src="../assets/games/raindrop-garden/shot-en-1.webp" alt="Raindrop Garden screenshot 1" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/raindrop-garden/shot-en-2.webp"><img src="../assets/games/raindrop-garden/shot-en-2.webp" alt="Raindrop Garden screenshot 2" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/raindrop-garden/shot-en-3.webp"><img src="../assets/games/raindrop-garden/shot-en-3.webp" alt="Raindrop Garden screenshot 3" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/raindrop-garden/shot-en-4.webp"><img src="../assets/games/raindrop-garden/shot-en-4.webp" alt="Raindrop Garden screenshot 4" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/raindrop-garden/shot-en-5.webp"><img src="../assets/games/raindrop-garden/shot-en-5.webp" alt="Raindrop Garden screenshot 5" width="506" height="900" loading="lazy" decoding="async"></button></div><div class="gallery t" lang="vi"><button type="button" class="shot" data-full="../assets/games/raindrop-garden/shot-vi-1.webp"><img src="../assets/games/raindrop-garden/shot-vi-1.webp" alt="Raindrop Garden: Vườn Giọt Mưa screenshot 1" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/raindrop-garden/shot-vi-2.webp"><img src="../assets/games/raindrop-garden/shot-vi-2.webp" alt="Raindrop Garden: Vườn Giọt Mưa screenshot 2" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/raindrop-garden/shot-vi-3.webp"><img src="../assets/games/raindrop-garden/shot-vi-3.webp" alt="Raindrop Garden: Vườn Giọt Mưa screenshot 3" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/raindrop-garden/shot-vi-4.webp"><img src="../assets/games/raindrop-garden/shot-vi-4.webp" alt="Raindrop Garden: Vườn Giọt Mưa screenshot 4" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/raindrop-garden/shot-vi-5.webp"><img src="../assets/games/raindrop-garden/shot-vi-5.webp" alt="Raindrop Garden: Vườn Giọt Mưa screenshot 5" width="506" height="900" loading="lazy" decoding="async"></button></div>
+  <div class="sec-h"><h2 id="guides-h">Guides for Raindrop Garden</h2></div>
+  <div class="gcards"><a class="gcard" href="../guides/raindrop-garden-how-to-play/"><span class="gcard-k"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.8.6 1.1 1.4 1.1 2.2h5c0-.8.3-1.6 1.1-2.2A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>6 min read</span><h3>How to play Raindrop Garden: a beginner&#x27;s guide</h3><p>How to play Raindrop Garden: tilt the window, merge water drops, fill each pot with its exact number and learn all 7 obstacles across 200 levels.</p><span class="more">Read the guide<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="gcard" href="../guides/raindrop-garden-tips/"><span class="gcard-k"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.8.6 1.1 1.4 1.1 2.2h5c0-.8.3-1.6 1.1-2.2A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>7 min read</span><h3>Raindrop Garden tips: how to get 3 stars and Rainbow flowers</h3><p>Raindrop Garden tips from the real rules: line merges, sunny spots, leaves as walls, worm timing, Rain Rush scoring and a 50% Rainbow flower chance.</p><span class="more">Read the guide<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div>
  </div>
 </section>
-
-<section class="sec sec-tight">
- <div class="wrap g-body">
-  <article class="g-about">
-   <h2><span class="t" lang="vi">Giới thiệu</span><span class="t" lang="en">About the game</span></h2>
-   <p class="t" lang="vi">Vuốt để nghiêng ô cửa mưa: mỗi giọt trượt đến khi chạm vật cản, chạm nhau thì gộp lại. Mỗi chậu hoa chỉ nhận đúng giọt có số của nó. 200 màn ở 10 địa điểm, thời tiết sống động, khu vườn hoa riêng và câu đố mỗi ngày.</p><p class="t" lang="en">Swipe to tilt the rainy window: every drop slides until it hits something, and drops that touch merge. Each flower pot takes only a drop of its exact number. 200 levels across 10 places, living weather, your own flower garden and a fresh Daily Puzzle.</p>
-   
-  </article>
-  <aside class="g-info" aria-label="Info">
-   <dl>
-    <div><dt><span class="t" lang="vi">Nhà phát triển</span><span class="t" lang="en">Developer</span></dt><dd>STEAM Studio</dd></div>
-    <div><dt><span class="t" lang="vi">Thể loại</span><span class="t" lang="en">Genre</span></dt><dd><span class="t" lang="vi">Giải đố</span><span class="t" lang="en">Puzzle</span></dd></div>
-    <div><dt><span class="t" lang="vi">Nền tảng</span><span class="t" lang="en">Platform</span></dt><dd>Android · Google Play</dd></div>
-    <div><dt><span class="t" lang="vi">Ngôn ngữ</span><span class="t" lang="en">Languages</span></dt><dd><span class="t" lang="vi">English, Tiếng Việt và 5 ngôn ngữ khác</span><span class="t" lang="en">English, Vietnamese and 5 more</span></dd></div>
-    <div><dt><span class="t" lang="vi">Trạng thái</span><span class="t" lang="en">Status</span></dt><dd><span class="t" lang="vi">Đã phát hành</span><span class="t" lang="en">Released</span></dd></div>
-   </dl>
-   <div class="g-legal"><a href="privacy/"><span class="t" lang="vi">Chính sách quyền riêng tư</span><span class="t" lang="en">Privacy policy</span></a><a href="terms/"><span class="t" lang="vi">Điều khoản sử dụng</span><span class="t" lang="en">Terms of use</span></a></div>
-  </aside>
- </div>
-</section>
-
-<section class="sec sec-tight" aria-labelledby="faq-h">
+<section class="sec sec-tight" id="faq" aria-labelledby="faq-h">
  <div class="wrap faq">
-  <h2 id="faq-h"><span class="t" lang="vi">Câu hỏi thường gặp</span><span class="t" lang="en">Frequently asked questions</span></h2>
-  <details class="faq-q"><summary><span class="t" lang="vi">Có chơi được khi không có mạng không?</span><span class="t" lang="en">Can I play it offline?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p class="t" lang="vi">Có. Bạn chơi được khi không có mạng. Khi có mạng, game có thể hiện quảng cáo và kiểm tra bản cập nhật.</p><p class="t" lang="en">Yes. You can play without an internet connection. When you are online, the game can show ads and check for updates.</p></details><details class="faq-q"><summary><span class="t" lang="vi">Raindrop Garden: Vườn Giọt Mưa có miễn phí không?</span><span class="t" lang="en">Is Raindrop Garden free?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p class="t" lang="vi">Có. Tải miễn phí trên Google Play. Trò chơi có quảng cáo; các gói mua trong ứng dụng (nếu có) đều là tuỳ chọn và được ghi rõ trên trang Google Play.</p><p class="t" lang="en">Yes. It is free to download on Google Play. It shows ads; any in-app purchases are optional and listed on its Google Play page.</p></details><details class="faq-q"><summary><span class="t" lang="vi">Trò chơi hỗ trợ những ngôn ngữ nào?</span><span class="t" lang="en">Which languages does it support?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p class="t" lang="vi">English, Tiếng Việt và 5 ngôn ngữ khác.</p><p class="t" lang="en">English, Vietnamese and 5 more.</p></details><details class="faq-q"><summary><span class="t" lang="vi">Chơi trên thiết bị nào?</span><span class="t" lang="en">Which devices can I play on?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p class="t" lang="vi">Điện thoại và máy tính bảng Android, tải từ Google Play. Hiện chưa có bản cho iPhone/iPad hay máy tính.</p><p class="t" lang="en">Android phones and tablets, from Google Play. There is no iPhone, iPad or PC version at the moment.</p></details>
+  <h2 id="faq-h">Frequently asked questions</h2>
+  <details class="faq-q"><summary>Is Raindrop Garden free?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Yes. It is free on Google Play, with ads and optional in-app purchases. Every level and mode can be played without paying.</p></details><details class="faq-q"><summary>Does Raindrop Garden work offline?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Yes. All levels, modes and the garden work without internet. A connection is only used for ads, purchases and a notice when a new version is out.</p></details><details class="faq-q"><summary>How many levels are there?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>200 adventure levels in 10 chapters of 20, plus 70 Expert levels. There is also a Daily Puzzle every day and the timed Rain Rush mode.</p></details><details class="faq-q"><summary>How do stars work?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Finish at or under the move goal for 3 stars. Within the goal plus 2 moves (or plus 35% on longer levels) you get 2 stars, otherwise 1. Picking up a golden seed still gives 3 stars as long as you stay inside the seed&#x27;s own move limit.</p></details><details class="faq-q"><summary>What if a drop falls down a drain or I get stuck?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Use Undo: it is unlimited and also takes the move off your counter. A hint shows the next correct move; you start with 3 and can buy 3 more for 150 coins or watch a short video for one. Every level has been checked by a solver, so a solution always exists.</p></details><details class="faq-q"><summary>Which phones does it run on, and what permissions does it use?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Android 7.0 or newer. It asks only for internet, network state and vibration, and does not use the camera, microphone, location, contacts or photos. No account is needed.</p></details><details class="faq-q"><summary>Which languages does the game support?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Seven: English, Vietnamese, Spanish, Portuguese, Indonesian, French and German. You can switch language in the settings.</p></details><details class="faq-q"><summary>Is Raindrop Garden on iPhone, and where can I get it?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>It is an Android game, available on Google Play only. It is not offered in every country; for example, it is not currently available in Vietnam.</p></details>
+  <div class="faq-cta"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.raindrop&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Draindrop-garden" rel="noopener" data-goatcounter-click="play-raindrop-garden-faq" data-goatcounter-title="Google Play: Raindrop Garden"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>Get it on</small>Google Play</span></a></div>
+  <p class="olang"><b>This page in other languages:</b> <a href="../vi/raindrop-garden/" hreflang="vi" lang="vi">Tiếng Việt</a></p>
  </div>
 </section>
 
 <section class="sec sec-alt">
  <div class="wrap">
-  <div class="sec-h"><h2><span class="t" lang="vi">Có thể bạn cũng thích</span><span class="t" lang="en">You may also like</span></h2><a class="more" href="../#games"><span class="t" lang="vi">Tất cả trò chơi</span><span class="t" lang="en">All games</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-  <div class="grid grid-3"><a class="card" href="../blinkmuseum/" data-cat="puzzle" data-name="blink museum: statue puzzle bảo tàng chớp mắt: giải đố tượng">
- <div class="card-img"><img lang="en" data-t src="../assets/games/blinkmuseum/feature-en-640.webp" alt="Blink Museum: Statue Puzzle" width="640" height="312" loading="lazy" decoding="async"><img lang="vi" data-t src="../assets/games/blinkmuseum/feature-vi-640.webp" alt="Bảo Tàng Chớp Mắt: Giải Đố Tượng" width="640" height="312" loading="lazy" decoding="async"><span class="pm"><span class="t" lang="vi">Giải đố</span><span class="t" lang="en">Puzzle</span></span></div>
+  <div class="sec-h"><h2>You may also like</h2><a class="more" href="../#games">All games<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  <div class="grid grid-3"><a class="card" href="../cong-lang/">
+ <div class="card-img"><img src="../assets/games/cong-lang/feature-en-640.webp" alt="Village Gate" width="640" height="312" loading="lazy" decoding="async"><span class="pm">Puzzle</span></div>
  <div class="card-body">
-  <div class="card-tx">
-   <h3><span class="t" lang="vi">Bảo Tàng Chớp Mắt: Giải Đố Tượng</span><span class="t" lang="en">Blink Museum: Statue Puzzle</span></h3>
-   <p class="card-tag"><span class="t" lang="vi">Bạn chớp mắt là tượng nhúc nhích. Thứ bạn đang nhìn thì đứng yên.</span><span class="t" lang="en">Statues move when you blink. Whatever you look at stays still.</span></p>
-  </div>
-  <span class="stamp"><img src="../assets/games/blinkmuseum/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
- </div>
-</a>
-<a class="card" href="../inkroll/" data-cat="puzzle" data-name="ink roll lăn mực">
- <div class="card-img"><img lang="en" data-t src="../assets/games/inkroll/feature-en-640.webp" alt="Ink Roll" width="640" height="312" loading="lazy" decoding="async"><img lang="vi" data-t src="../assets/games/inkroll/feature-vi-640.webp" alt="Lăn Mực" width="640" height="312" loading="lazy" decoding="async"><span class="pm"><span class="t" lang="vi">Giải đố</span><span class="t" lang="en">Puzzle</span></span></div>
- <div class="card-body">
-  <div class="card-tx">
-   <h3><span class="t" lang="vi">Lăn Mực</span><span class="t" lang="en">Ink Roll</span></h3>
-   <p class="card-tag"><span class="t" lang="vi">Nét mực khô thành đường đi.</span><span class="t" lang="en">Your ink trail dries into solid ground.</span></p>
-  </div>
-  <span class="stamp"><img src="../assets/games/inkroll/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
- </div>
-</a>
-<a class="card" href="../cong-lang/" data-cat="puzzle" data-name="village gate cổng làng: trâu đẩy chum">
- <div class="card-img"><img lang="en" data-t src="../assets/games/cong-lang/feature-en-640.webp" alt="Village Gate" width="640" height="312" loading="lazy" decoding="async"><img lang="vi" data-t src="../assets/games/cong-lang/feature-vi-640.webp" alt="Cổng Làng: Trâu Đẩy Chum" width="640" height="312" loading="lazy" decoding="async"><span class="pm"><span class="t" lang="vi">Giải đố</span><span class="t" lang="en">Puzzle</span></span></div>
- <div class="card-body">
-  <div class="card-tx">
-   <h3><span class="t" lang="vi">Cổng Làng: Trâu Đẩy Chum</span><span class="t" lang="en">Village Gate</span></h3>
-   <p class="card-tag"><span class="t" lang="vi">Đẩy chum 3D mang hồn tranh Đông Hồ.</span><span class="t" lang="en">A 3D push-the-jar puzzle in Đông Hồ woodblock style.</span></p>
-  </div>
+  <div class="card-tx"><h3>Village Gate</h3><p class="card-tag">A 3D push-the-jar puzzle in Đông Hồ woodblock style.</p></div>
   <span class="stamp"><img src="../assets/games/cong-lang/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+ </div>
+</a>
+<a class="card" href="../ran-roi/">
+ <div class="card-img"><img src="../assets/games/ran-roi/feature-en-640.webp" alt="Snake Knots" width="640" height="312" loading="lazy" decoding="async"><span class="pm">Puzzle</span></div>
+ <div class="card-body">
+  <div class="card-tx"><h3>Snake Knots</h3><p class="card-tag">Send every snake home, in the right order.</p></div>
+  <span class="stamp"><img src="../assets/games/ran-roi/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+ </div>
+</a>
+<a class="card" href="../quan-che/">
+ <div class="card-img"><img src="../assets/games/quan-che/feature-en-640.webp" alt="Sweet Soup Shop" width="640" height="312" loading="lazy" decoding="async"><span class="pm">Puzzle</span></div>
+ <div class="card-body">
+  <div class="card-tx"><h3>Sweet Soup Shop</h3><p class="card-tag">Layer every glass exactly as ordered.</p></div>
+  <span class="stamp"><img src="../assets/games/quan-che/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
  </div>
 </a></div>
  </div>
@@ -134,22 +153,22 @@
  <div class="wrap ftr-grid">
   <div class="ftr-brand">
    <a class="brand" href="../"><svg class="mark" viewBox="-14 -10 296 472" aria-hidden="true"><path d="M170 4C192 24 190 52 166 68C151 78 139 88 135 106C112 94 103 70 115 53C128 36 162 30 170 4Z" fill="var(--mk-g,#fdb827)"/><g stroke-linejoin="round"><path d="M14 175L190 106L254 138L254 171L14 264Z" fill="var(--mk-c,#fb664c)" stroke="var(--mk-c,#fb664c)" stroke-width="20"/><path d="M14 275L141 226L254 281L145 323Z" fill="var(--mk-g,#fdb827)" stroke="var(--mk-g,#fdb827)" stroke-width="16"/><path d="M14 366L254 293L254 364L78 436L14 412Z" fill="var(--mk-i,#302859)" stroke="var(--mk-i,#302859)" stroke-width="20"/></g></svg><span class="brand-tx"><b>STEAM</b><i>STUDIO</i></span></a>
-   <p><span class="t" lang="vi">Studio game độc lập. Chúng tôi làm những trò chơi nguyên bản cho mọi lứa tuổi.</span><span class="t" lang="en">An independent game studio making original games for every age.</span></p>
+   <p>An independent game studio making original games for every age.</p>
   </div>
-  <div><h4><span class="t" lang="vi">Trò chơi</span><span class="t" lang="en">Games</span></h4><ul><li><a href="../?cat=strategy#games" data-go-cat="strategy"><span class="t" lang="vi">Chiến thuật &amp; Hành động</span><span class="t" lang="en">Strategy &amp; Action</span></a></li><li><a href="../?cat=puzzle#games" data-go-cat="puzzle"><span class="t" lang="vi">Giải đố</span><span class="t" lang="en">Puzzle</span></a></li><li><a href="../?cat=cozy#games" data-go-cat="cozy"><span class="t" lang="vi">Thư giãn &amp; Mô phỏng</span><span class="t" lang="en">Cozy &amp; Simulation</span></a></li><li><a href="../?cat=learn#games" data-go-cat="learn"><span class="t" lang="vi">Học tập &amp; Gia đình</span><span class="t" lang="en">Learning &amp; Family</span></a></li></ul></div>
-  <div><h4>Studio</h4><ul>
-   <li><a href="../#studio"><span class="t" lang="vi">Về chúng tôi</span><span class="t" lang="en">About us</span></a></li>
-   <li><a href="../#process"><span class="t" lang="vi">Cách chúng tôi làm game</span><span class="t" lang="en">How we make games</span></a></li>
-   <li><a href="../#support"><span class="t" lang="vi">Hỗ trợ người chơi</span><span class="t" lang="en">Player support</span></a></li>
+  <div><h4>Games</h4><ul><li><a href="../lac-realms/">Lac Realms: Delta Strategy</a></li><li><a href="../chess7d/">Chess 7D: Battle Chess 3D</a></li><li><a href="../ban-bi/">Marbles</a></li><li><a href="../cong-lang/">Village Gate</a></li><li><a href="../ran-roi/">Snake Knots</a></li><li><a href="../quan-che/">Sweet Soup Shop</a></li><li><a href="../raindrop-garden/">Raindrop Garden</a></li><li><a href="../rule-garden/">Rule Garden</a></li><li><a href="../#games">All games →</a></li></ul></div>
+  <div><h4>Guides</h4><ul>
+   <li><a href="../guides/">Guides &amp; tips</a></li>
+   <li><a href="../#studio">About us</a></li>
+   <li><a href="../#support">Support</a></li>
   </ul></div>
-  <div><h4><span class="t" lang="vi">Pháp lý</span><span class="t" lang="en">Legal</span></h4><ul>
-   <li><a href="../#legal"><span class="t" lang="vi">Quyền riêng tư & Điều khoản</span><span class="t" lang="en">Privacy & Terms</span></a></li>
+  <div><h4>Legal</h4><ul>
+   <li><a href="../#legal">Privacy policy · Terms of use</a></li>
    <li><a href="../app-ads.txt">app-ads.txt</a></li>
   </ul></div>
  </div>
  <div class="wrap ftr-base">
-  <span>© 2026 STEAM Studio. <span class="t" lang="vi">Bảo lưu mọi quyền.</span><span class="t" lang="en">All rights reserved.</span></span>
-  <span class="muted"><span class="t" lang="vi">Google Play là thương hiệu của Google LLC.</span><span class="t" lang="en">Google Play is a trademark of Google LLC.</span></span>
+  <span>© 2026 STEAM Studio. All rights reserved.</span>
+  <span class="muted">Google Play is a trademark of Google LLC.</span>
  </div>
 </footer>
 <dialog class="lb" id="lb"><button class="lb-x" type="button" aria-label="Close">×</button><button class="lb-p" type="button" aria-label="Previous">‹</button><img alt=""><button class="lb-n" type="button" aria-label="Next">›</button></dialog>

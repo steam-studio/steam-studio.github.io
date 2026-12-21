@@ -1,16 +1,21 @@
 <!doctype html>
-<html lang="en" data-lang="en">
+<html lang="en" data-lang="en" data-fixed-lang>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>EngOtter: Learn English — STEAM Studio</title>
-<meta name="description" content="Daily English with Lingo the otter. Short daily English lessons for Vietnamese speakers: Basic (A1–A2), Intermediate (B1–B2) and IELTS tracks, a placement test, 10 exercise types, spaced">
+<title>Learn English for Vietnamese Speakers: EngOtter App</title>
+<meta name="description" content="EngOtter is an English learning app for Vietnamese speakers: 3 tracks from A1 to IELTS, 40 chapters, 10 exercise types, 4,323 IELTS words and an AI tutor.">
 <meta name="theme-color" content="#f2e8d5">
 <link rel="canonical" href="https://steam-studio.github.io/engotter/">
+<link rel="alternate" hreflang="en" href="https://steam-studio.github.io/engotter/">
+<link rel="alternate" hreflang="vi" href="https://steam-studio.github.io/vi/engotter/">
+<link rel="alternate" hreflang="x-default" href="https://steam-studio.github.io/engotter/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="STEAM Studio">
-<meta property="og:title" content="EngOtter: Learn English — STEAM Studio">
-<meta property="og:description" content="Daily English with Lingo the otter. Short daily English lessons for Vietnamese speakers: Basic (A1–A2), Intermediate (B1–B2) and IELTS tracks, a placement test, 10 exercise types, spaced">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:title" content="Learn English for Vietnamese Speakers: EngOtter App">
+<meta property="og:description" content="EngOtter is an English learning app for Vietnamese speakers: 3 tracks from A1 to IELTS, 40 chapters, 10 exercise types, 4,323 IELTS words and an AI tutor.">
 <meta property="og:url" content="https://steam-studio.github.io/engotter/">
 <meta property="og:image" content="https://steam-studio.github.io/assets/games/engotter/feature-en.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -21,110 +26,124 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css?v=20261220a">
-<script>(function(){var l;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang')}catch(e){}if(l!=='vi'&&l!=='en'){l=(navigator.language||'').toLowerCase().indexOf('vi')===0?'vi':'en'}document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "@id": "https://steam-studio.github.io/engotter/#app", "name": "EngOtter: Learn English", "alternateName": "EngOtter: Học Tiếng Anh", "url": "https://steam-studio.github.io/engotter/", "description": "Short daily English lessons for Vietnamese speakers: Basic (A1–A2), Intermediate (B1–B2) and IELTS tracks, a placement test, 10 exercise types, spaced repetition, streaks and outfits for Lingo. The interface is in Vietnamese.", "operatingSystem": "Android", "applicationCategory": "EducationalApplication", "image": "https://steam-studio.github.io/assets/games/engotter/feature-en.webp", "screenshot": ["https://steam-studio.github.io/assets/games/engotter/shot-en-1.webp", "https://steam-studio.github.io/assets/games/engotter/shot-en-2.webp", "https://steam-studio.github.io/assets/games/engotter/shot-en-3.webp", "https://steam-studio.github.io/assets/games/engotter/shot-en-4.webp", "https://steam-studio.github.io/assets/games/engotter/shot-en-5.webp"], "downloadUrl": "https://play.google.com/store/apps/details?id=com.steamstudio.engotter", "installUrl": "https://play.google.com/store/apps/details?id=com.steamstudio.engotter", "inLanguage": "Vietnamese", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}, "author": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/"}, "publisher": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/", "logo": "https://steam-studio.github.io/assets/apple-touch-icon.png", "sameAs": ["https://play.google.com/store/apps/dev?id=7527133195911276148", "https://www.youtube.com/@IndieDevPicks"]}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I play it offline?", "acceptedAnswer": {"@type": "Answer", "text": "Mostly, yes. Most of it works without an internet connection; chatting with Lingo, the AI tutor needs to be online."}}, {"@type": "Question", "name": "Is EngOtter: Learn English free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is free to download on Google Play. It shows ads; any in-app purchases are optional and listed on its Google Play page."}}, {"@type": "Question", "name": "Which languages does it support?", "acceptedAnswer": {"@type": "Answer", "text": "Vietnamese."}}, {"@type": "Question", "name": "Which devices can I play on?", "acceptedAnswer": {"@type": "Answer", "text": "Android phones and tablets, from Google Play. There is no iPhone, iPad or PC version at the moment."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "@id": "https://steam-studio.github.io/engotter/#app", "name": "EngOtter: Learn English", "url": "https://steam-studio.github.io/engotter/", "description": "EngOtter is an English learning app for Vietnamese speakers: 3 tracks from A1 to IELTS, 40 chapters, 10 exercise types, 4,323 IELTS words and an AI tutor.", "inLanguage": "en", "operatingSystem": "Android 7.0+", "applicationCategory": "EducationalApplication", "image": "https://steam-studio.github.io/assets/games/engotter/feature-en.webp", "screenshot": ["https://steam-studio.github.io/assets/games/engotter/shot-en-1.webp", "https://steam-studio.github.io/assets/games/engotter/shot-en-2.webp", "https://steam-studio.github.io/assets/games/engotter/shot-en-3.webp", "https://steam-studio.github.io/assets/games/engotter/shot-en-4.webp", "https://steam-studio.github.io/assets/games/engotter/shot-en-5.webp"], "downloadUrl": "https://play.google.com/store/apps/details?id=com.steamstudio.engotter", "installUrl": "https://play.google.com/store/apps/details?id=com.steamstudio.engotter", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "description": "Free download with optional in-app purchases"}, "author": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/"}, "publisher": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/", "logo": "https://steam-studio.github.io/assets/apple-touch-icon.png", "sameAs": ["https://play.google.com/store/apps/dev?id=7527133195911276148", "https://www.youtube.com/@IndieDevPicks"]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://steam-studio.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://steam-studio.github.io/#games"}, {"@type": "ListItem", "position": 3, "name": "EngOtter: Learn English", "item": "https://steam-studio.github.io/engotter/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who is EngOtter for?", "acceptedAnswer": {"@type": "Answer", "text": "Vietnamese speakers aged 13 and up who want to learn English: students, working adults and IELTS learners. The interface and all explanations are in Vietnamese, so you need to read Vietnamese to use it."}}, {"@type": "Question", "name": "Is EngOtter available in Vietnam?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. EngOtter is on Google Play in Vietnam and in other countries. It runs on Android 7.0 or newer; there is no iPhone version."}}, {"@type": "Question", "name": "Is EngOtter free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The free plan includes all chapters, decks and grammar topics, with 5 lessons a day and ads. EngOtter Plus is an optional subscription for unlimited lessons without ads."}}, {"@type": "Question", "name": "Can I study offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Lessons, review, the word decks and grammar topics work without a connection. Asking the AI tutor, sending feedback, buying Plus and loading ads need the internet."}}, {"@type": "Question", "name": "Do I need an account?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no sign-up; your progress, streak and words are saved on your phone."}}, {"@type": "Question", "name": "Does EngOtter check my pronunciation?", "acceptedAnswer": {"@type": "Answer", "text": "No. The app does not use the microphone. You hear each word in your phone's English voice, with a slow option, and practise by listening, typing and building sentences."}}, {"@type": "Question", "name": "Will EngOtter prepare me for IELTS?", "acceptedAnswer": {"@type": "Answer", "text": "It helps with vocabulary and ideas: 12 academic chapters with Speaking Part 3 style dialogues, a 4,323-word IELTS deck and 30 grammar topics. It is a study aid and does not promise any band score."}}, {"@type": "Question", "name": "Are the AI tutor's answers always correct?", "acceptedAnswer": {"@type": "Answer", "text": "No. AI answers can be wrong, so check important points. Each answer has a flag button to report it, and lesson errors can be sent from Settings > Báo lỗi hoặc nội dung sai."}}]}</script>
 </head>
 <body>
-<a class="skip" href="#main"><span class="t" lang="vi">Bỏ qua đến nội dung</span><span class="t" lang="en">Skip to content</span></a><header class="hdr" id="top">
+<a class="skip" href="#main">Skip to content</a><header class="hdr" id="top">
  <div class="wrap hdr-in">
   <a class="brand" href="../" aria-label="STEAM Studio"><svg class="mark" viewBox="-14 -10 296 472" aria-hidden="true"><path d="M170 4C192 24 190 52 166 68C151 78 139 88 135 106C112 94 103 70 115 53C128 36 162 30 170 4Z" fill="var(--mk-g,#fdb827)"/><g stroke-linejoin="round"><path d="M14 175L190 106L254 138L254 171L14 264Z" fill="var(--mk-c,#fb664c)" stroke="var(--mk-c,#fb664c)" stroke-width="20"/><path d="M14 275L141 226L254 281L145 323Z" fill="var(--mk-g,#fdb827)" stroke="var(--mk-g,#fdb827)" stroke-width="16"/><path d="M14 366L254 293L254 364L78 436L14 412Z" fill="var(--mk-i,#302859)" stroke="var(--mk-i,#302859)" stroke-width="20"/></g></svg><span class="brand-tx"><b>STEAM</b><i>STUDIO</i></span></a>
   <nav class="nav" id="nav" aria-label="Main">
-   <a href="../#games"><span class="t" lang="vi">Trò chơi</span><span class="t" lang="en">Games</span></a>
-   <a href="../#studio"><span class="t" lang="vi">Studio</span><span class="t" lang="en">Studio</span></a>
-   <a href="../#support"><span class="t" lang="vi">Hỗ trợ</span><span class="t" lang="en">Support</span></a>
+   <a href="../#games">Games</a>
+   <a href="../guides/">Guides</a>
+   <a href="../#support">Support</a>
   </nav>
   <div class="hdr-r">
-   <div class="lang" role="group" aria-label="Language">
-    <button type="button" data-set-lang="vi" aria-label="Tiếng Việt">VI</button><button type="button" data-set-lang="en" aria-label="English">EN</button>
-   </div>
+   <details class="ldd"><summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9S14.6 18.4 12 21c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><b>EN</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><ul><li><a href="../engotter/" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="../vi/engotter/" hreflang="vi" lang="vi">Tiếng Việt</a></li></ul></details>
    <button class="menu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
   </div>
  </div>
 </header>
-<main id="main" class="game">
+<main id="main" class="game gp">
 <section class="g-hero">
  <div class="g-bg" style="background-image:url('../assets/games/engotter/feature-en-640.webp')" aria-hidden="true"></div>
  <div class="wrap g-hero-in">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="../">STEAM Studio</a><span>/</span><a href="../#games"><span class="t" lang="vi">Trò chơi</span><span class="t" lang="en">Games</span></a><span>/</span><span aria-current="page"><span class="t" lang="vi">EngOtter: Học Tiếng Anh</span><span class="t" lang="en">EngOtter: Learn English</span></span></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a><span>/</span><a href="../#games">Games</a><span>/</span><span aria-current="page">EngOtter: Learn English</span></nav>
   <div class="g-head">
-   <span class="stamp stamp-lg"><img src="../assets/games/engotter/icon.webp" alt="EngOtter: Learn English icon" width="128" height="128" class="g-ic" fetchpriority="high"></span>
+   <span class="stamp stamp-lg"><img src="../assets/games/engotter/icon.webp" alt="EngOtter: Learn English" width="128" height="128" class="g-ic" fetchpriority="high"></span>
    <div>
-    <div class="chips"><span class="chip"><span class="t" lang="vi">Học tập &amp; Gia đình</span><span class="t" lang="en">Learning &amp; Family</span></span><span class="chip">Android</span><span class="chip chip-live"><span class="t" lang="vi">Đã phát hành</span><span class="t" lang="en">Out now</span></span></div>
-    <h1><span class="t" lang="vi">EngOtter: Học Tiếng Anh</span><span class="t" lang="en">EngOtter: Learn English</span></h1>
-    <p class="g-tag"><span class="t" lang="vi">Học tiếng Anh mỗi ngày cùng rái cá Lingo.</span><span class="t" lang="en">Daily English with Lingo the otter.</span></p>
+    <div class="chips"><span class="chip">Learning &amp; Family</span><span class="chip">Android</span><span class="chip chip-live">Out now</span><span class="chip chip-rate" data-rating-for="com.steamstudio.engotter" data-tpl="{r}★ on Google Play" hidden></span></div>
+    <p class="g-name">EngOtter: Learn English</p>
+    <h1>Learn English for Vietnamese speakers, five minutes a day</h1>
+    <p class="g-tag">EngOtter is an Android app that teaches English to people who speak Vietnamese. The interface, explanations and translations are all in Vietnamese, so a beginner is never lost in English instructions. Short lessons follow three tracks, from a first hello to IELTS band 6.0–7.5, and spaced repetition brings each word back just before you would forget it.</p>
    </div>
   </div>
-  <div class="g-cta"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.engotter&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Dengotter" rel="noopener" data-goatcounter-click="play-engotter-cta" data-goatcounter-title="Google Play: EngOtter: Learn English"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small><span class="t" lang="vi">Tải trên</span><span class="t" lang="en">Get it on</span></small>Google Play</span></a></div>
+  <div class="g-cta"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.engotter&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Dengotter" rel="noopener" data-goatcounter-click="play-engotter-hero" data-goatcounter-title="Google Play: EngOtter: Learn English"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>Get it on</small>Google Play</span></a></div>
  </div>
  <div class="wrap"><div class="g-feature"><span class="tape t1"></span><span class="tape t2"></span><img src="../assets/games/engotter/feature-en.webp" alt="EngOtter: Learn English" width="1024" height="500" class="g-feat-img" fetchpriority="high"></div></div>
 </section>
 
-<section class="sec sec-tight" aria-labelledby="shots-h">
+<div class="wrap gp-grid">
+<aside class="toc" aria-label="On this page"><details open><summary>On this page<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><ol><li><a href="#how">How to play</a></li><li><a href="#shots">Screenshots</a></li><li><a href="#features">Features</a></li><li><a href="#tips">Quick tips</a></li><li><a href="#money">Price &amp; in-app purchases</a></li><li><a href="#req">Requirements &amp; availability</a></li><li><a href="#guides">Guides</a></li><li><a href="#faq">Frequently asked questions</a></li></ol></details></aside>
+<div class="gp-main">
+
+<section class="gp-sec" id="how" aria-labelledby="how-h">
+ <h2 id="how-h">How to play</h2>
+ <ol class="steps steps-in"><li><span class="step-n">01</span><h3>Pick your track</h3><p>Choose Basic (A1–A2), Intermediate (B1–B2) or IELTS (6.0–7.5), or take the 12-question placement test, which takes about 2 minutes. You can switch tracks later and each keeps its own progress.</p></li><li><span class="step-n">02</span><h3>Take a short lesson</h3><p>Every chapter has 5 lessons: two sets of new words, a practice round, a dialogue and a chapter challenge. A lesson takes about 3 minutes, and any question you miss comes back at the end.</p></li><li><span class="step-n">03</span><h3>Review on time</h3><p>Learned words return in the Practice tab after 1, 2, 4, 8, 16 and then 32 days. A right answer pushes a word further out; a wrong one pulls it two steps back.</p></li></ol>
+</section>
+
+<section class="gp-sec" id="shots" aria-labelledby="shots-h">
+ <h2 id="shots-h">Screenshots</h2>
+ <div class="gallery"><button type="button" class="shot" data-full="../assets/games/engotter/shot-en-1.webp"><img src="../assets/games/engotter/shot-en-1.webp" alt="EngOtter: Learn English – Screenshots 1" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/engotter/shot-en-2.webp"><img src="../assets/games/engotter/shot-en-2.webp" alt="EngOtter: Learn English – Screenshots 2" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/engotter/shot-en-3.webp"><img src="../assets/games/engotter/shot-en-3.webp" alt="EngOtter: Learn English – Screenshots 3" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/engotter/shot-en-4.webp"><img src="../assets/games/engotter/shot-en-4.webp" alt="EngOtter: Learn English – Screenshots 4" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/engotter/shot-en-5.webp"><img src="../assets/games/engotter/shot-en-5.webp" alt="EngOtter: Learn English – Screenshots 5" width="506" height="900" loading="lazy" decoding="async"></button></div>
+ 
+</section>
+
+<section class="gp-sec" id="features" aria-labelledby="feat-h">
+ <h2 id="feat-h">Features</h2>
+ <div class="pillars feats"><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>3 tracks, 40 chapters</h3><p>Basic has 16 chapters on daily life, Intermediate 12 on work, travel and social media, and IELTS 12 academic topics. Each chapter teaches about 12 words with IPA, part of speech, a bilingual example and a usage note.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>10 exercise types</h3><p>Word cards, choose the meaning, choose the word, listen and choose, type the word, fill the gap, build the sentence, match pairs, dialogues and grammar questions. Listening uses your phone&#x27;s English voice, with a slow button.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>4,323 IELTS words and a TOEIC deck</h3><p>The Practice tab holds an IELTS Academic deck ordered from B1 to C2 and served 5 words at a time, plus a 180-word TOEIC office deck at B1–B2.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>30 grammar topics, 2,172 questions</h3><p>Tenses, conditionals, the passive, reported speech, relative clauses, articles, prepositions and more, each with common mistakes and memory tips. Every practice question has a worked explanation in Vietnamese.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Ask Lingo, the AI tutor</h3><p>Ask for a word explanation, example sentences, a sentence correction or a role-play chat. After a mistake, tap &quot;Hỏi Lingo: vì sao?&quot; to see why. Free users get 20 questions a day; this feature needs the internet.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Goals, streaks and quests</h3><p>Pick a daily goal from 10 to 50 XP, complete 3 daily quests, unlock 12 achievements and follow your last 7 days on a chart. Gems buy streak freezes and outfits for Lingo.</p></div></div>
+</section>
+
+<section class="gp-sec" id="tips" aria-labelledby="tips-h">
+ <h2 id="tips-h">Quick tips</h2>
+ <ol class="tips"><li>Answer carefully on the first try: a lesson with no first-try mistakes counts as perfect and pays +5 XP and 10 extra gems.</li><li>Every 5 correct answers in a row add 2 bonus XP, so slow down when your combo flame is close to the next 5.</li><li>Replaying a finished lesson gives only 5 XP; for XP, take the next lesson or clear the words waiting in Review.</li><li>Keep 200 gems in reserve for a streak freeze. You can hold 2, and each one covers a missed day by itself.</li><li>On the free plan every lesson session counts toward the 5 a day, including review and grammar sets; reading grammar topics, study articles and chatting with Lingo do not.</li></ol>
+</section>
+
+<section class="gp-band" aria-label="Google Play">
+ <span class="stamp"><img src="../assets/games/engotter/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+ <div><h2>Ready to play EngOtter: Learn English?</h2><p>Free on Google Play for Android phones and tablets.</p></div>
+ <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.engotter&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Dengotter" rel="noopener" data-goatcounter-click="play-engotter-mid" data-goatcounter-title="Google Play: EngOtter: Learn English"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>Get it on</small>Google Play</span></a>
+</section>
+
+<section class="gp-sec" id="money" aria-labelledby="money-h">
+ <h2 id="money-h">Price &amp; in-app purchases</h2>
+ <div class="money"><div class="money-c money-free"><h3>Free to use</h3><p>All 40 chapters, both word decks and the grammar library are free. The free plan gives 5 lessons a day (the placement test does not count) and shows ads; an optional video adds 2 more lessons.</p></div><div class="money-c"><h3>EngOtter Plus (optional)</h3><p>A monthly or yearly subscription through Google Play that renews automatically: unlimited lessons, no ads, 200 AI tutor questions a day, 50% more gems and 2 exclusive outfits. You can cancel it in Google Play.</p></div></div>
+</section>
+
+<section class="gp-sec" id="req" aria-labelledby="req-h">
+ <h2 id="req-h">Requirements &amp; availability</h2>
+ <div class="g-info"><dl><div><dt>Developer</dt><dd>STEAM Studio</dd></div><div><dt>Genre</dt><dd>Learning &amp; Family</dd></div><div><dt>Platform</dt><dd>Android 7.0 or newer</dd></div><div><dt>Age rating</dt><dd>Designed for learners aged 13 and up</dd></div><div><dt>Languages in the app</dt><dd>Vietnamese</dd></div><div><dt>Internet</dt><dd>Mostly offline</dd></div><div><dt>Ads</dt><dd>Contains ads</dd></div><div><dt>In-app purchases</dt><dd>Optional EngOtter Plus subscription (monthly or yearly, auto-renewing via Google Play): unlimited lessons, no ads, 200 AI tutor questions a day, 50% more gems, 2 exclusive outfits</dd></div><div><dt>Account</dt><dd>Not needed</dd></div><div><dt>Permissions</dt><dd>Internet (AI tutor, ads, subscription, update check), Network state, Vibration (on a wrong answer, can be turned off)</dd></div><div><dt>Does not use</dt><dd>camera, microphone, photos, contacts, location</dd></div><div><dt>Availability</dt><dd>Google Play, including Vietnam</dd></div></dl><div class="g-legal"><a href="../engotter/privacy/">Privacy policy</a><a href="../engotter/terms/">Terms of use</a></div></div>
+</section>
+</div>
+</div>
+
+<section class="sec sec-tight" id="guides" aria-labelledby="guides-h">
  <div class="wrap">
-  <div class="sec-h"><h2 id="shots-h"><span class="t" lang="vi">Hình ảnh trong game</span><span class="t" lang="en">Screenshots</span></h2></div>
-  <div class="gallery"><button type="button" class="shot" data-full="../assets/games/engotter/shot-en-1.webp"><img src="../assets/games/engotter/shot-en-1.webp" alt="EngOtter: Learn English screenshot 1" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/engotter/shot-en-2.webp"><img src="../assets/games/engotter/shot-en-2.webp" alt="EngOtter: Learn English screenshot 2" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/engotter/shot-en-3.webp"><img src="../assets/games/engotter/shot-en-3.webp" alt="EngOtter: Learn English screenshot 3" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/engotter/shot-en-4.webp"><img src="../assets/games/engotter/shot-en-4.webp" alt="EngOtter: Learn English screenshot 4" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/engotter/shot-en-5.webp"><img src="../assets/games/engotter/shot-en-5.webp" alt="EngOtter: Learn English screenshot 5" width="506" height="900" loading="lazy" decoding="async"></button></div>
+  <div class="sec-h"><h2 id="guides-h">Guides for EngOtter: Learn English</h2></div>
+  <div class="gcards"><a class="gcard" href="../guides/engotter-how-to-play/"><span class="gcard-k"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.8.6 1.1 1.4 1.1 2.2h5c0-.8.3-1.6 1.1-2.2A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>6 min read</span><h3>How to learn English with EngOtter: a beginner&#x27;s path</h3><p>A step-by-step study path for Vietnamese speakers learning English with EngOtter: placement test, daily goal, the 5 lessons of each chapter and smart review.</p><span class="more">Read the guide<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="gcard" href="../guides/engotter-tips/"><span class="gcard-k"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.8.6 1.1 1.4 1.1 2.2h5c0-.8.3-1.6 1.1-2.2A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>6 min read</span><h3>7 tips to learn English every day with EngOtter</h3><p>7 practical tips for Vietnamese speakers who learn English daily with EngOtter: daily goals, perfect lessons, spaced review, weak words, the AI tutor and gems.</p><span class="more">Read the guide<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div>
  </div>
 </section>
-
-<section class="sec sec-tight">
- <div class="wrap g-body">
-  <article class="g-about">
-   <h2><span class="t" lang="vi">Giới thiệu</span><span class="t" lang="en">About the game</span></h2>
-   <p class="t" lang="vi">Học tiếng Anh 5 phút mỗi ngày: 3 lộ trình Cơ bản (A1–A2), Trung cấp (B1–B2) và IELTS, bài kiểm tra xếp lớp, 10 dạng bài, ôn tập ngắt quãng, chuỗi ngày học và trang phục cho Lingo.</p><p class="t" lang="en">Short daily English lessons for Vietnamese speakers: Basic (A1–A2), Intermediate (B1–B2) and IELTS tracks, a placement test, 10 exercise types, spaced repetition, streaks and outfits for Lingo. The interface is in Vietnamese.</p>
-   
-  </article>
-  <aside class="g-info" aria-label="Info">
-   <dl>
-    <div><dt><span class="t" lang="vi">Nhà phát triển</span><span class="t" lang="en">Developer</span></dt><dd>STEAM Studio</dd></div>
-    <div><dt><span class="t" lang="vi">Thể loại</span><span class="t" lang="en">Genre</span></dt><dd><span class="t" lang="vi">Học tập &amp; Gia đình</span><span class="t" lang="en">Learning &amp; Family</span></dd></div>
-    <div><dt><span class="t" lang="vi">Nền tảng</span><span class="t" lang="en">Platform</span></dt><dd>Android · Google Play</dd></div>
-    <div><dt><span class="t" lang="vi">Ngôn ngữ</span><span class="t" lang="en">Languages</span></dt><dd><span class="t" lang="vi">Tiếng Việt</span><span class="t" lang="en">Vietnamese</span></dd></div>
-    <div><dt><span class="t" lang="vi">Trạng thái</span><span class="t" lang="en">Status</span></dt><dd><span class="t" lang="vi">Đã phát hành</span><span class="t" lang="en">Released</span></dd></div>
-   </dl>
-   <div class="g-legal"><a href="privacy/"><span class="t" lang="vi">Chính sách quyền riêng tư</span><span class="t" lang="en">Privacy policy</span></a><a href="terms/"><span class="t" lang="vi">Điều khoản sử dụng</span><span class="t" lang="en">Terms of use</span></a></div>
-  </aside>
- </div>
-</section>
-
-<section class="sec sec-tight" aria-labelledby="faq-h">
+<section class="sec sec-tight" id="faq" aria-labelledby="faq-h">
  <div class="wrap faq">
-  <h2 id="faq-h"><span class="t" lang="vi">Câu hỏi thường gặp</span><span class="t" lang="en">Frequently asked questions</span></h2>
-  <details class="faq-q"><summary><span class="t" lang="vi">Có chơi được khi không có mạng không?</span><span class="t" lang="en">Can I play it offline?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p class="t" lang="vi">Có. Phần lớn nội dung chơi được không cần mạng; riêng tính năng trò chuyện với gia sư AI Lingo cần kết nối Internet.</p><p class="t" lang="en">Mostly, yes. Most of it works without an internet connection; chatting with Lingo, the AI tutor needs to be online.</p></details><details class="faq-q"><summary><span class="t" lang="vi">EngOtter: Học Tiếng Anh có miễn phí không?</span><span class="t" lang="en">Is EngOtter: Learn English free?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p class="t" lang="vi">Có. Tải miễn phí trên Google Play. Trò chơi có quảng cáo; các gói mua trong ứng dụng (nếu có) đều là tuỳ chọn và được ghi rõ trên trang Google Play.</p><p class="t" lang="en">Yes. It is free to download on Google Play. It shows ads; any in-app purchases are optional and listed on its Google Play page.</p></details><details class="faq-q"><summary><span class="t" lang="vi">Trò chơi hỗ trợ những ngôn ngữ nào?</span><span class="t" lang="en">Which languages does it support?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p class="t" lang="vi">Tiếng Việt.</p><p class="t" lang="en">Vietnamese.</p></details><details class="faq-q"><summary><span class="t" lang="vi">Chơi trên thiết bị nào?</span><span class="t" lang="en">Which devices can I play on?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p class="t" lang="vi">Điện thoại và máy tính bảng Android, tải từ Google Play. Hiện chưa có bản cho iPhone/iPad hay máy tính.</p><p class="t" lang="en">Android phones and tablets, from Google Play. There is no iPhone, iPad or PC version at the moment.</p></details>
+  <h2 id="faq-h">Frequently asked questions</h2>
+  <details class="faq-q"><summary>Who is EngOtter for?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Vietnamese speakers aged 13 and up who want to learn English: students, working adults and IELTS learners. The interface and all explanations are in Vietnamese, so you need to read Vietnamese to use it.</p></details><details class="faq-q"><summary>Is EngOtter available in Vietnam?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Yes. EngOtter is on Google Play in Vietnam and in other countries. It runs on Android 7.0 or newer; there is no iPhone version.</p></details><details class="faq-q"><summary>Is EngOtter free?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Yes. The free plan includes all chapters, decks and grammar topics, with 5 lessons a day and ads. EngOtter Plus is an optional subscription for unlimited lessons without ads.</p></details><details class="faq-q"><summary>Can I study offline?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Yes. Lessons, review, the word decks and grammar topics work without a connection. Asking the AI tutor, sending feedback, buying Plus and loading ads need the internet.</p></details><details class="faq-q"><summary>Do I need an account?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>No. There is no sign-up; your progress, streak and words are saved on your phone.</p></details><details class="faq-q"><summary>Does EngOtter check my pronunciation?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>No. The app does not use the microphone. You hear each word in your phone&#x27;s English voice, with a slow option, and practise by listening, typing and building sentences.</p></details><details class="faq-q"><summary>Will EngOtter prepare me for IELTS?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>It helps with vocabulary and ideas: 12 academic chapters with Speaking Part 3 style dialogues, a 4,323-word IELTS deck and 30 grammar topics. It is a study aid and does not promise any band score.</p></details><details class="faq-q"><summary>Are the AI tutor&#x27;s answers always correct?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>No. AI answers can be wrong, so check important points. Each answer has a flag button to report it, and lesson errors can be sent from Settings &gt; Báo lỗi hoặc nội dung sai.</p></details>
+  <div class="faq-cta"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.engotter&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Dengotter" rel="noopener" data-goatcounter-click="play-engotter-faq" data-goatcounter-title="Google Play: EngOtter: Learn English"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>Get it on</small>Google Play</span></a></div>
+  <p class="olang"><b>This page in other languages:</b> <a href="../vi/engotter/" hreflang="vi" lang="vi">Tiếng Việt</a></p>
  </div>
 </section>
 
 <section class="sec sec-alt">
  <div class="wrap">
-  <div class="sec-h"><h2><span class="t" lang="vi">Có thể bạn cũng thích</span><span class="t" lang="en">You may also like</span></h2><a class="more" href="../#games"><span class="t" lang="vi">Tất cả trò chơi</span><span class="t" lang="en">All games</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-  <div class="grid grid-3"><a class="card" href="../brainyotter/" data-cat="learn" data-name="brainy otter: iq puzzles rái cá thông thái: đố vui iq">
- <div class="card-img"><img lang="en" data-t src="../assets/games/brainyotter/feature-en-640.webp" alt="Brainy Otter: IQ Puzzles" width="640" height="312" loading="lazy" decoding="async"><img lang="vi" data-t src="../assets/games/brainyotter/feature-vi-640.webp" alt="Rái Cá Thông Thái: Đố Vui IQ" width="640" height="312" loading="lazy" decoding="async"><span class="pm"><span class="t" lang="vi">Học tập &amp; Gia đình</span><span class="t" lang="en">Learning &amp; Family</span></span></div>
+  <div class="sec-h"><h2>You may also like</h2><a class="more" href="../#games">All games<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  <div class="grid grid-3"><a class="card" href="../hanotter/">
+ <div class="card-img"><img src="../assets/games/hanotter/feature-en-640.webp" alt="HanOtter: Learn Chinese HSK" width="640" height="312" loading="lazy" decoding="async"><span class="pm">Learning &amp; Family</span></div>
  <div class="card-body">
-  <div class="card-tx">
-   <h3><span class="t" lang="vi">Rái Cá Thông Thái: Đố Vui IQ</span><span class="t" lang="en">Brainy Otter: IQ Puzzles</span></h3>
-   <p class="card-tag"><span class="t" lang="vi">Câu đố trí tuệ bằng hình cho cả nhà.</span><span class="t" lang="en">Picture puzzles for the whole family.</span></p>
-  </div>
-  <span class="stamp"><img src="../assets/games/brainyotter/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
- </div>
-</a>
-<a class="card" href="../hanotter/" data-cat="learn" data-name="hanotter: learn chinese hsk hanotter: học tiếng trung hsk">
- <div class="card-img"><img src="../assets/games/hanotter/feature-en-640.webp" alt="HanOtter: Learn Chinese HSK" width="640" height="312" loading="lazy" decoding="async"><span class="pm"><span class="t" lang="vi">Học tập &amp; Gia đình</span><span class="t" lang="en">Learning &amp; Family</span></span></div>
- <div class="card-body">
-  <div class="card-tx">
-   <h3><span class="t" lang="vi">HanOtter: Học Tiếng Trung HSK</span><span class="t" lang="en">HanOtter: Learn Chinese HSK</span></h3>
-   <p class="card-tag"><span class="t" lang="vi">Tiếng Trung chuẩn HSK 3.0 cho người Việt.</span><span class="t" lang="en">Chinese for Vietnamese speakers, HSK 3.0.</span></p>
-  </div>
+  <div class="card-tx"><h3>HanOtter: Learn Chinese HSK</h3><p class="card-tag">Chinese for Vietnamese speakers, HSK 3.0.</p></div>
   <span class="stamp"><img src="../assets/games/hanotter/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
  </div>
 </a>
-<a class="card" href="../may-man/" data-cat="learn" data-name="lucky pick: spin the wheel may mắn: vòng quay, lì xì tết">
- <div class="card-img"><img lang="en" data-t src="../assets/games/may-man/feature-en-640.webp" alt="Lucky Pick: Spin the Wheel" width="640" height="312" loading="lazy" decoding="async"><img lang="vi" data-t src="../assets/games/may-man/feature-vi-640.webp" alt="May Mắn: Vòng Quay, Lì Xì Tết" width="640" height="312" loading="lazy" decoding="async"><span class="pm"><span class="t" lang="vi">Học tập &amp; Gia đình</span><span class="t" lang="en">Learning &amp; Family</span></span></div>
+<a class="card" href="../may-man/">
+ <div class="card-img"><img src="../assets/games/may-man/feature-en-640.webp" alt="Lucky Pick: Spin the Wheel" width="640" height="312" loading="lazy" decoding="async"><span class="pm">Learning &amp; Family</span></div>
  <div class="card-body">
-  <div class="card-tx">
-   <h3><span class="t" lang="vi">May Mắn: Vòng Quay, Lì Xì Tết</span><span class="t" lang="en">Lucky Pick: Spin the Wheel</span></h3>
-   <p class="card-tag"><span class="t" lang="vi">Trò chơi ngày Tết cho cả nhà.</span><span class="t" lang="en">Lunar New Year party games for the family.</span></p>
-  </div>
+  <div class="card-tx"><h3>Lucky Pick: Spin the Wheel</h3><p class="card-tag">Spin the wheel, draw names and pick at random.</p></div>
   <span class="stamp"><img src="../assets/games/may-man/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+ </div>
+</a>
+<a class="card" href="../lac-realms/">
+ <div class="card-img"><img src="../assets/games/lac-realms/feature-en-640.webp" alt="Lac Realms: Delta Strategy" width="640" height="312" loading="lazy" decoding="async"><span class="pm">Strategy &amp; Action</span></div>
+ <div class="card-body">
+  <div class="card-tx"><h3>Lac Realms: Delta Strategy</h3><p class="card-tag">Real-time strategy in a legendary bronze-age delta.</p></div>
+  <span class="stamp"><img src="../assets/games/lac-realms/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
  </div>
 </a></div>
  </div>
@@ -134,22 +153,22 @@
  <div class="wrap ftr-grid">
   <div class="ftr-brand">
    <a class="brand" href="../"><svg class="mark" viewBox="-14 -10 296 472" aria-hidden="true"><path d="M170 4C192 24 190 52 166 68C151 78 139 88 135 106C112 94 103 70 115 53C128 36 162 30 170 4Z" fill="var(--mk-g,#fdb827)"/><g stroke-linejoin="round"><path d="M14 175L190 106L254 138L254 171L14 264Z" fill="var(--mk-c,#fb664c)" stroke="var(--mk-c,#fb664c)" stroke-width="20"/><path d="M14 275L141 226L254 281L145 323Z" fill="var(--mk-g,#fdb827)" stroke="var(--mk-g,#fdb827)" stroke-width="16"/><path d="M14 366L254 293L254 364L78 436L14 412Z" fill="var(--mk-i,#302859)" stroke="var(--mk-i,#302859)" stroke-width="20"/></g></svg><span class="brand-tx"><b>STEAM</b><i>STUDIO</i></span></a>
-   <p><span class="t" lang="vi">Studio game độc lập. Chúng tôi làm những trò chơi nguyên bản cho mọi lứa tuổi.</span><span class="t" lang="en">An independent game studio making original games for every age.</span></p>
+   <p>An independent game studio making original games for every age.</p>
   </div>
-  <div><h4><span class="t" lang="vi">Trò chơi</span><span class="t" lang="en">Games</span></h4><ul><li><a href="../?cat=strategy#games" data-go-cat="strategy"><span class="t" lang="vi">Chiến thuật &amp; Hành động</span><span class="t" lang="en">Strategy &amp; Action</span></a></li><li><a href="../?cat=puzzle#games" data-go-cat="puzzle"><span class="t" lang="vi">Giải đố</span><span class="t" lang="en">Puzzle</span></a></li><li><a href="../?cat=cozy#games" data-go-cat="cozy"><span class="t" lang="vi">Thư giãn &amp; Mô phỏng</span><span class="t" lang="en">Cozy &amp; Simulation</span></a></li><li><a href="../?cat=learn#games" data-go-cat="learn"><span class="t" lang="vi">Học tập &amp; Gia đình</span><span class="t" lang="en">Learning &amp; Family</span></a></li></ul></div>
-  <div><h4>Studio</h4><ul>
-   <li><a href="../#studio"><span class="t" lang="vi">Về chúng tôi</span><span class="t" lang="en">About us</span></a></li>
-   <li><a href="../#process"><span class="t" lang="vi">Cách chúng tôi làm game</span><span class="t" lang="en">How we make games</span></a></li>
-   <li><a href="../#support"><span class="t" lang="vi">Hỗ trợ người chơi</span><span class="t" lang="en">Player support</span></a></li>
+  <div><h4>Games</h4><ul><li><a href="../lac-realms/">Lac Realms: Delta Strategy</a></li><li><a href="../chess7d/">Chess 7D: Battle Chess 3D</a></li><li><a href="../ban-bi/">Marbles</a></li><li><a href="../cong-lang/">Village Gate</a></li><li><a href="../ran-roi/">Snake Knots</a></li><li><a href="../quan-che/">Sweet Soup Shop</a></li><li><a href="../raindrop-garden/">Raindrop Garden</a></li><li><a href="../rule-garden/">Rule Garden</a></li><li><a href="../#games">All games →</a></li></ul></div>
+  <div><h4>Guides</h4><ul>
+   <li><a href="../guides/">Guides &amp; tips</a></li>
+   <li><a href="../#studio">About us</a></li>
+   <li><a href="../#support">Support</a></li>
   </ul></div>
-  <div><h4><span class="t" lang="vi">Pháp lý</span><span class="t" lang="en">Legal</span></h4><ul>
-   <li><a href="../#legal"><span class="t" lang="vi">Quyền riêng tư & Điều khoản</span><span class="t" lang="en">Privacy & Terms</span></a></li>
+  <div><h4>Legal</h4><ul>
+   <li><a href="../#legal">Privacy policy · Terms of use</a></li>
    <li><a href="../app-ads.txt">app-ads.txt</a></li>
   </ul></div>
  </div>
  <div class="wrap ftr-base">
-  <span>© 2026 STEAM Studio. <span class="t" lang="vi">Bảo lưu mọi quyền.</span><span class="t" lang="en">All rights reserved.</span></span>
-  <span class="muted"><span class="t" lang="vi">Google Play là thương hiệu của Google LLC.</span><span class="t" lang="en">Google Play is a trademark of Google LLC.</span></span>
+  <span>© 2026 STEAM Studio. All rights reserved.</span>
+  <span class="muted">Google Play is a trademark of Google LLC.</span>
  </div>
 </footer>
 <dialog class="lb" id="lb"><button class="lb-x" type="button" aria-label="Close">×</button><button class="lb-p" type="button" aria-label="Previous">‹</button><img alt=""><button class="lb-n" type="button" aria-label="Next">›</button></dialog>

@@ -1,0 +1,173 @@
+{
+ "apps": {
+  "com.hollowgate.game": {
+   "live": true,
+   "rating": 3.4,
+   "slug": "hollowgate"
+  },
+  "com.steamstudio.anquyet": {
+   "live": false,
+   "slug": "an-quyet"
+  },
+  "com.steamstudio.banbi": {
+   "live": true,
+   "slug": "ban-bi"
+  },
+  "com.steamstudio.blinkmuseum": {
+   "live": false,
+   "slug": "blinkmuseum"
+  },
+  "com.steamstudio.brainyotter": {
+   "live": false,
+   "slug": "brainyotter"
+  },
+  "com.steamstudio.catmau": {
+   "live": false,
+   "slug": "catmau"
+  },
+  "com.steamstudio.chameleonduel": {
+   "live": false,
+   "slug": "chameleonduel"
+  },
+  "com.steamstudio.chess7d": {
+   "live": true,
+   "slug": "chess7d"
+  },
+  "com.steamstudio.cloudlaundry": {
+   "live": false,
+   "slug": "cloudlaundry"
+  },
+  "com.steamstudio.conglang": {
+   "live": true,
+   "slug": "cong-lang"
+  },
+  "com.steamstudio.critteryard": {
+   "live": false,
+   "slug": "critteryard"
+  },
+  "com.steamstudio.dozydreams": {
+   "live": false,
+   "slug": "dozydreams"
+  },
+  "com.steamstudio.engotter": {
+   "live": true,
+   "rating": 4.5,
+   "slug": "engotter"
+  },
+  "com.steamstudio.fliparrows": {
+   "live": false,
+   "slug": "fliparrows"
+  },
+  "com.steamstudio.foldpicture": {
+   "live": false,
+   "slug": "foldpicture"
+  },
+  "com.steamstudio.giaimong": {
+   "live": false,
+   "slug": "giai-mong"
+  },
+  "com.steamstudio.goldenseam": {
+   "live": false,
+   "slug": "goldenseam"
+  },
+  "com.steamstudio.greedybubble": {
+   "live": false,
+   "slug": "greedybubble"
+  },
+  "com.steamstudio.hanotter": {
+   "live": true,
+   "rating": 3.9,
+   "slug": "hanotter"
+  },
+  "com.steamstudio.inkroll": {
+   "live": false,
+   "slug": "inkroll"
+  },
+  "com.steamstudio.lacrealms": {
+   "live": true,
+   "rating": 4.7,
+   "slug": "lac-realms"
+  },
+  "com.steamstudio.langcau": {
+   "live": true,
+   "slug": "lang-cau"
+  },
+  "com.steamstudio.loomlogic": {
+   "live": false,
+   "slug": "loomlogic"
+  },
+  "com.steamstudio.maybewolf": {
+   "live": false,
+   "slug": "maybewolf"
+  },
+  "com.steamstudio.mayman": {
+   "live": true,
+   "slug": "may-man"
+  },
+  "com.steamstudio.monkeypuppet": {
+   "live": false,
+   "slug": "monkeypuppet"
+  },
+  "com.steamstudio.paintrestorer": {
+   "live": false,
+   "slug": "paintrestorer"
+  },
+  "com.steamstudio.puplodge": {
+   "live": false,
+   "slug": "puplodge"
+  },
+  "com.steamstudio.quanche": {
+   "live": true,
+   "rating": 4.4,
+   "slug": "quan-che"
+  },
+  "com.steamstudio.quayquan": {
+   "live": false,
+   "slug": "quay-quan"
+  },
+  "com.steamstudio.raindrop": {
+   "live": true,
+   "rating": 4.8,
+   "slug": "raindrop-garden"
+  },
+  "com.steamstudio.rainloop": {
+   "live": false,
+   "slug": "rainloop"
+  },
+  "com.steamstudio.ranroi": {
+   "live": true,
+   "slug": "ran-roi"
+  },
+  "com.steamstudio.rulegarden": {
+   "live": true,
+   "rating": 3.8,
+   "slug": "rule-garden"
+  },
+  "com.steamstudio.shadowlantern": {
+   "live": false,
+   "slug": "shadowlantern"
+  },
+  "com.steamstudio.swapmarket": {
+   "live": false,
+   "slug": "swapmarket"
+  },
+  "com.steamstudio.tidesort": {
+   "live": false,
+   "slug": "tidesort"
+  },
+  "com.steamstudio.vuonque": {
+   "live": true,
+   "rating": 4.6,
+   "slug": "vuon-que"
+  },
+  "com.steamstudio.whisperline": {
+   "live": false,
+   "slug": "whisperline"
+  },
+  "com.steamstudio.yumorph": {
+   "live": false,
+   "slug": "yumorph"
+  }
+ },
+ "updated": "2026-12-22"
+}

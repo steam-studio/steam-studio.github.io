@@ -4,12 +4,45 @@
   root.classList.add('js');
 
   /* language */
+  var fixed = root.hasAttribute('data-fixed-lang');   /* one-language pages (/vi/…, /ja/…): no toggle */
   function setLang(l) {
-    root.setAttribute('data-lang', l); root.lang = l;
-    try { localStorage.setItem('lang', l); } catch (e) {}
+    if (!fixed) { root.setAttribute('data-lang', l); root.lang = l; }
+    if (l === 'vi' || l === 'en') { try { localStorage.setItem('lang', l); } catch (e) {} }
     d.querySelectorAll('[data-ph-' + l + ']').forEach(function (el) { el.placeholder = el.getAttribute('data-ph-' + l); });
+    /* bilingual pages: Vietnamese visitors follow links to the Vietnamese pages */
+    d.querySelectorAll('[data-vi-href]').forEach(function (a) {
+      if (!a.hasAttribute('data-en-href')) a.setAttribute('data-en-href', a.getAttribute('href'));
+      a.setAttribute('href', l === 'vi' ? a.getAttribute('data-vi-href') : a.getAttribute('data-en-href'));
+    });
   }
   setLang(root.getAttribute('data-lang') || 'en');
+
+  /* language menu: close on outside click / Escape */
+  d.querySelectorAll('.ldd').forEach(function (m) {
+    d.addEventListener('click', function (e) { if (!m.contains(e.target)) m.removeAttribute('open'); });
+    d.addEventListener('keydown', function (e) { if (e.key === 'Escape') m.removeAttribute('open'); });
+  });
+
+  /* live Google Play status (status.json is refreshed daily): turn "coming soon" into a real Play button,
+     show the Play rating only when Google Play has one */
+  var me = d.querySelector('script[src*="assets/site.js"]');
+  if (me && (d.querySelector('[data-pkg]') || d.querySelector('[data-rating-for]'))) {
+    fetch(new URL('../status.json', me.src).href, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (st) {
+      if (!st || !st.apps) return;
+      d.querySelectorAll('a.btn-soon[data-pkg]').forEach(function (b) {
+        var a = st.apps[b.getAttribute('data-pkg')];
+        if (a && a.live) { b.className = b.className.replace('btn-soon', 'btn-play'); b.querySelector('small').textContent = b.getAttribute('data-get'); }
+      });
+      d.querySelectorAll('[data-pkg-chip]').forEach(function (c) {
+        var a = st.apps[c.getAttribute('data-pkg-chip')];
+        if (a && a.live) { c.className = 'chip chip-live'; c.textContent = c.getAttribute('data-live'); }
+      });
+      d.querySelectorAll('[data-rating-for]').forEach(function (c) {
+        var a = st.apps[c.getAttribute('data-rating-for')];
+        if (a && a.rating >= 4) { c.textContent = c.getAttribute('data-tpl').replace('{r}', a.rating.toFixed(1)); c.hidden = false; }
+      });
+    }).catch(function () {});
+  }
   d.querySelectorAll('[data-set-lang]').forEach(function (b) {
     b.addEventListener('click', function () { setLang(b.getAttribute('data-set-lang')); });
   });
@@ -120,7 +153,7 @@
 
   /* reveal on scroll */
   if ('IntersectionObserver' in window) {
-    var els = d.querySelectorAll('.sec-h, .card, .pillar, .steps li, .sup-card, .studio-tx, .g-about, .g-info');
+    var els = d.querySelectorAll('.sec-h, .card, .pillar, .steps li, .sup-card, .studio-tx, .g-about, .g-info, .gcard, .tips li');
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
     }, { rootMargin: '0px 0px -8% 0px' });

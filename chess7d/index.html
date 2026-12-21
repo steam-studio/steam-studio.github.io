@@ -1,16 +1,21 @@
 <!doctype html>
-<html lang="en" data-lang="en">
+<html lang="en" data-lang="en" data-fixed-lang>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Chess 7D: Battle Chess 3D — STEAM Studio</title>
-<meta name="description" content="Every capture is a cinematic 3D duel. Classic chess with armored medieval warriors: every capture becomes a cinematic 3D duel. Challenge 5 warlords, cross 5 campaign gates, or play two pla">
+<title>3D Chess Game Offline: Chess 7D vs Computer or Friend</title>
+<meta name="description" content="Chess 7D is a 3D chess game you can play offline: every capture turns into a knight duel. Beat 5 lords, cross 5 campaign gates or play 2 players on one phone.">
 <meta name="theme-color" content="#f2e8d5">
 <link rel="canonical" href="https://steam-studio.github.io/chess7d/">
+<link rel="alternate" hreflang="en" href="https://steam-studio.github.io/chess7d/">
+<link rel="alternate" hreflang="vi" href="https://steam-studio.github.io/vi/chess7d/">
+<link rel="alternate" hreflang="x-default" href="https://steam-studio.github.io/chess7d/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="STEAM Studio">
-<meta property="og:title" content="Chess 7D: Battle Chess 3D — STEAM Studio">
-<meta property="og:description" content="Every capture is a cinematic 3D duel. Classic chess with armored medieval warriors: every capture becomes a cinematic 3D duel. Challenge 5 warlords, cross 5 campaign gates, or play two pla">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:title" content="3D Chess Game Offline: Chess 7D vs Computer or Friend">
+<meta property="og:description" content="Chess 7D is a 3D chess game you can play offline: every capture turns into a knight duel. Beat 5 lords, cross 5 campaign gates or play 2 players on one phone.">
 <meta property="og:url" content="https://steam-studio.github.io/chess7d/">
 <meta property="og:image" content="https://steam-studio.github.io/assets/games/chess7d/feature-en.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -21,110 +26,124 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css?v=20261220a">
-<script>(function(){var l;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang')}catch(e){}if(l!=='vi'&&l!=='en'){l=(navigator.language||'').toLowerCase().indexOf('vi')===0?'vi':'en'}document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "@id": "https://steam-studio.github.io/chess7d/#app", "name": "Chess 7D: Battle Chess 3D", "alternateName": "Chess 7D: Cờ Vua Đại Chiến 3D", "url": "https://steam-studio.github.io/chess7d/", "description": "Classic chess with armored medieval warriors: every capture becomes a cinematic 3D duel. Challenge 5 warlords, cross 5 campaign gates, or play two players on one phone.", "operatingSystem": "Android", "applicationCategory": "GameApplication", "image": "https://steam-studio.github.io/assets/games/chess7d/feature-en.webp", "screenshot": ["https://steam-studio.github.io/assets/games/chess7d/shot-en-1.webp", "https://steam-studio.github.io/assets/games/chess7d/shot-en-2.webp", "https://steam-studio.github.io/assets/games/chess7d/shot-en-3.webp", "https://steam-studio.github.io/assets/games/chess7d/shot-en-4.webp", "https://steam-studio.github.io/assets/games/chess7d/shot-en-5.webp"], "downloadUrl": "https://play.google.com/store/apps/details?id=com.steamstudio.chess7d", "installUrl": "https://play.google.com/store/apps/details?id=com.steamstudio.chess7d", "inLanguage": "Vietnamese, English", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}, "author": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/"}, "publisher": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/", "logo": "https://steam-studio.github.io/assets/apple-touch-icon.png", "sameAs": ["https://play.google.com/store/apps/dev?id=7527133195911276148", "https://www.youtube.com/@IndieDevPicks"]}, "gamePlatform": "Android", "genre": "Strategy & Action"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I play it offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can play without an internet connection. When you are online, the game can show ads and check for updates."}}, {"@type": "Question", "name": "Is Chess 7D: Battle Chess 3D free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is free to download on Google Play. It shows ads; any in-app purchases are optional and listed on its Google Play page."}}, {"@type": "Question", "name": "Which languages does it support?", "acceptedAnswer": {"@type": "Answer", "text": "Vietnamese, English."}}, {"@type": "Question", "name": "Which devices can I play on?", "acceptedAnswer": {"@type": "Answer", "text": "Android phones and tablets, from Google Play. There is no iPhone, iPad or PC version at the moment."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "@id": "https://steam-studio.github.io/chess7d/#app", "name": "Chess 7D: Battle Chess 3D", "url": "https://steam-studio.github.io/chess7d/", "description": "Chess 7D is a 3D chess game you can play offline: every capture turns into a knight duel. Beat 5 lords, cross 5 campaign gates or play 2 players on one phone.", "inLanguage": "en", "operatingSystem": "Android 7.0+", "applicationCategory": "GameApplication", "image": "https://steam-studio.github.io/assets/games/chess7d/feature-en.webp", "screenshot": ["https://steam-studio.github.io/assets/games/chess7d/shot-en-1.webp", "https://steam-studio.github.io/assets/games/chess7d/shot-en-2.webp", "https://steam-studio.github.io/assets/games/chess7d/shot-en-3.webp", "https://steam-studio.github.io/assets/games/chess7d/shot-en-4.webp", "https://steam-studio.github.io/assets/games/chess7d/shot-en-5.webp"], "downloadUrl": "https://play.google.com/store/apps/details?id=com.steamstudio.chess7d", "installUrl": "https://play.google.com/store/apps/details?id=com.steamstudio.chess7d", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "description": "Free download with optional in-app purchases"}, "author": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/"}, "publisher": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/", "logo": "https://steam-studio.github.io/assets/apple-touch-icon.png", "sameAs": ["https://play.google.com/store/apps/dev?id=7527133195911276148", "https://www.youtube.com/@IndieDevPicks"]}, "gamePlatform": "Android", "genre": "Strategy & Action"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://steam-studio.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://steam-studio.github.io/#games"}, {"@type": "ListItem", "position": 3, "name": "Chess 7D: Battle Chess 3D", "item": "https://steam-studio.github.io/chess7d/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I play Chess 7D offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every mode works without internet: the campaign, all 5 lords and 2 Players. A connection is only used for ads, update notices and purchases."}}, {"@type": "Question", "name": "How strong is the computer?", "acceptedAnswer": {"@type": "Answer", "text": "There are 5 opponents, from Red Fox (1 star) to Emperor Blackflame (5 stars). The lower lords make deliberate mistakes; Emperor Blackflame thinks longest and plays without them."}}, {"@type": "Question", "name": "Can two people play on one phone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Choose 2 Players on the home screen, and White and Black take turns on the same device."}}, {"@type": "Question", "name": "Can I skip or turn off the battle animations?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Tap the screen during a duel to skip it, or open Settings and set Battle to Quick or Off. The chess rules stay the same."}}, {"@type": "Question", "name": "Is Chess 7D free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it is free to play and shows ads. Remove Ads, the King Pack and the Starter Pack are optional one-time purchases that you can restore after reinstalling."}}, {"@type": "Question", "name": "How do hints and undo work?", "acceptedAnswer": {"@type": "Answer", "text": "You get 3 hints a day and 3 undos per game. When they run out, an optional short video gives 3 more, and the King Pack makes both unlimited."}}, {"@type": "Question", "name": "Which languages does the game support?", "acceptedAnswer": {"@type": "Answer", "text": "English and Vietnamese. The game follows your phone's language: Vietnamese if the phone is set to Vietnamese, English otherwise."}}, {"@type": "Question", "name": "Which devices can run Chess 7D?", "acceptedAnswer": {"@type": "Answer", "text": "Android devices running Android 7.0 or newer, through Google Play. There is no iOS version, and no account is needed to play."}}]}</script>
 </head>
 <body>
-<a class="skip" href="#main"><span class="t" lang="vi">Bỏ qua đến nội dung</span><span class="t" lang="en">Skip to content</span></a><header class="hdr" id="top">
+<a class="skip" href="#main">Skip to content</a><header class="hdr" id="top">
  <div class="wrap hdr-in">
   <a class="brand" href="../" aria-label="STEAM Studio"><svg class="mark" viewBox="-14 -10 296 472" aria-hidden="true"><path d="M170 4C192 24 190 52 166 68C151 78 139 88 135 106C112 94 103 70 115 53C128 36 162 30 170 4Z" fill="var(--mk-g,#fdb827)"/><g stroke-linejoin="round"><path d="M14 175L190 106L254 138L254 171L14 264Z" fill="var(--mk-c,#fb664c)" stroke="var(--mk-c,#fb664c)" stroke-width="20"/><path d="M14 275L141 226L254 281L145 323Z" fill="var(--mk-g,#fdb827)" stroke="var(--mk-g,#fdb827)" stroke-width="16"/><path d="M14 366L254 293L254 364L78 436L14 412Z" fill="var(--mk-i,#302859)" stroke="var(--mk-i,#302859)" stroke-width="20"/></g></svg><span class="brand-tx"><b>STEAM</b><i>STUDIO</i></span></a>
   <nav class="nav" id="nav" aria-label="Main">
-   <a href="../#games"><span class="t" lang="vi">Trò chơi</span><span class="t" lang="en">Games</span></a>
-   <a href="../#studio"><span class="t" lang="vi">Studio</span><span class="t" lang="en">Studio</span></a>
-   <a href="../#support"><span class="t" lang="vi">Hỗ trợ</span><span class="t" lang="en">Support</span></a>
+   <a href="../#games">Games</a>
+   <a href="../guides/">Guides</a>
+   <a href="../#support">Support</a>
   </nav>
   <div class="hdr-r">
-   <div class="lang" role="group" aria-label="Language">
-    <button type="button" data-set-lang="vi" aria-label="Tiếng Việt">VI</button><button type="button" data-set-lang="en" aria-label="English">EN</button>
-   </div>
+   <details class="ldd"><summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9S14.6 18.4 12 21c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><b>EN</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><ul><li><a href="../chess7d/" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="../vi/chess7d/" hreflang="vi" lang="vi">Tiếng Việt</a></li></ul></details>
    <button class="menu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
   </div>
  </div>
 </header>
-<main id="main" class="game">
+<main id="main" class="game gp">
 <section class="g-hero">
  <div class="g-bg" style="background-image:url('../assets/games/chess7d/feature-en-640.webp')" aria-hidden="true"></div>
  <div class="wrap g-hero-in">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="../">STEAM Studio</a><span>/</span><a href="../#games"><span class="t" lang="vi">Trò chơi</span><span class="t" lang="en">Games</span></a><span>/</span><span aria-current="page"><span class="t" lang="vi">Chess 7D: Cờ Vua Đại Chiến 3D</span><span class="t" lang="en">Chess 7D: Battle Chess 3D</span></span></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a><span>/</span><a href="../#games">Games</a><span>/</span><span aria-current="page">Chess 7D: Battle Chess 3D</span></nav>
   <div class="g-head">
-   <span class="stamp stamp-lg"><img src="../assets/games/chess7d/icon.webp" alt="Chess 7D: Battle Chess 3D icon" width="128" height="128" class="g-ic" fetchpriority="high"></span>
+   <span class="stamp stamp-lg"><img src="../assets/games/chess7d/icon.webp" alt="Chess 7D: Battle Chess 3D" width="128" height="128" class="g-ic" fetchpriority="high"></span>
    <div>
-    <div class="chips"><span class="chip"><span class="t" lang="vi">Chiến thuật &amp; Hành động</span><span class="t" lang="en">Strategy &amp; Action</span></span><span class="chip">Android</span><span class="chip chip-live"><span class="t" lang="vi">Đã phát hành</span><span class="t" lang="en">Out now</span></span></div>
-    <h1><span class="t" lang="vi">Chess 7D: Cờ Vua Đại Chiến 3D</span><span class="t" lang="en">Chess 7D: Battle Chess 3D</span></h1>
-    <p class="g-tag"><span class="t" lang="vi">Mỗi nước ăn quân là một trận đấu điện ảnh 3D.</span><span class="t" lang="en">Every capture is a cinematic 3D duel.</span></p>
+    <div class="chips"><span class="chip">Strategy &amp; Action</span><span class="chip">Android</span><span class="chip chip-live">Out now</span><span class="chip chip-rate" data-rating-for="com.steamstudio.chess7d" data-tpl="{r}★ on Google Play" hidden></span></div>
+    <p class="g-name">Chess 7D: Battle Chess 3D</p>
+    <h1>Play 3D chess offline, where every capture becomes a duel</h1>
+    <p class="g-tag">Chess 7D is full-rules chess on a 3D battlefield. Every piece is an armored medieval warrior, and every capture plays out as a short cinematic duel before the game moves on. Take on the computer at 5 levels, follow a 5-gate campaign, or hand the phone to a friend, with no account and no connection needed.</p>
    </div>
   </div>
-  <div class="g-cta"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.chess7d&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Dchess7d" rel="noopener" data-goatcounter-click="play-chess7d-cta" data-goatcounter-title="Google Play: Chess 7D: Battle Chess 3D"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small><span class="t" lang="vi">Tải trên</span><span class="t" lang="en">Get it on</span></small>Google Play</span></a></div>
+  <div class="g-cta"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.chess7d&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Dchess7d" rel="noopener" data-goatcounter-click="play-chess7d-hero" data-goatcounter-title="Google Play: Chess 7D: Battle Chess 3D"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>Get it on</small>Google Play</span></a></div>
  </div>
  <div class="wrap"><div class="g-feature"><span class="tape t1"></span><span class="tape t2"></span><img src="../assets/games/chess7d/feature-en.webp" alt="Chess 7D: Battle Chess 3D" width="1024" height="500" class="g-feat-img" fetchpriority="high"></div></div>
 </section>
 
-<section class="sec sec-tight" aria-labelledby="shots-h">
+<div class="wrap gp-grid">
+<aside class="toc" aria-label="On this page"><details open><summary>On this page<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><ol><li><a href="#how">How to play</a></li><li><a href="#shots">Screenshots</a></li><li><a href="#features">Features</a></li><li><a href="#tips">Quick tips</a></li><li><a href="#money">Price &amp; in-app purchases</a></li><li><a href="#req">Requirements &amp; availability</a></li><li><a href="#guides">Guides</a></li><li><a href="#faq">Frequently asked questions</a></li></ol></details></aside>
+<div class="gp-main">
+
+<section class="gp-sec" id="how" aria-labelledby="how-h">
+ <h2 id="how-h">How to play</h2>
+ <ol class="steps steps-in"><li><span class="step-n">01</span><h3>Pick a mode</h3><p>Start the Legend of the Golden Relic campaign, challenge one of 5 lords rated from 1 to 5 stars, or choose 2 Players for a game on one phone.</p></li><li><span class="step-n">02</span><h3>Tap to move</h3><p>Tap one of your warriors and its legal squares appear as dots, while enemy pieces it can take get a ring. Tap a marked square to move.</p></li><li><span class="step-n">03</span><h3>Win the duel, then the game</h3><p>Each capture becomes a 3D duel you can watch or skip with a tap. Checkmate the enemy king to win; check, stalemate and every standard draw are handled for you.</p></li></ol>
+</section>
+
+<section class="gp-sec" id="shots" aria-labelledby="shots-h">
+ <h2 id="shots-h">Screenshots</h2>
+ <div class="gallery"><button type="button" class="shot" data-full="../assets/games/chess7d/shot-en-1.webp"><img src="../assets/games/chess7d/shot-en-1.webp" alt="Chess 7D: Battle Chess 3D – Screenshots 1" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/chess7d/shot-en-2.webp"><img src="../assets/games/chess7d/shot-en-2.webp" alt="Chess 7D: Battle Chess 3D – Screenshots 2" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/chess7d/shot-en-3.webp"><img src="../assets/games/chess7d/shot-en-3.webp" alt="Chess 7D: Battle Chess 3D – Screenshots 3" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/chess7d/shot-en-4.webp"><img src="../assets/games/chess7d/shot-en-4.webp" alt="Chess 7D: Battle Chess 3D – Screenshots 4" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/chess7d/shot-en-5.webp"><img src="../assets/games/chess7d/shot-en-5.webp" alt="Chess 7D: Battle Chess 3D – Screenshots 5" width="506" height="900" loading="lazy" decoding="async"></button></div>
+ 
+</section>
+
+<section class="gp-sec" id="features" aria-labelledby="feat-h">
+ <h2 id="feat-h">Features</h2>
+ <div class="pillars feats"><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Every capture is a 3D duel</h3><p>Footmen with spear and shield, mounted knights, battle priests, tower guards, a sword queen and a crowned king charge, clash and land a finishing move. Captured pieces vanish in smoke and stars, with no blood.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Five lords to defeat</h3><p>Red Fox, Marquis Flamehoof, The Frost General, The Red Sand Warlord and Emperor Blackflame are rated from 1 to 5 stars. Each fields an army in its own colours, with a crest and a line for every win or loss.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Legend of the Golden Relic campaign</h3><p>Cross 5 gates, from the Azure Gate to the Crimson Throne Gate, each with its own arena and weather. Earn a medal at every gate and the Golden Relic, the Crown and Knighthood at the end.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>7 arenas behind the name</h3><p>The 7 in Chess 7D stands for 7 arenas: Sunset Fortress, Ancient Battlefield, Castle Courtyard, Sunset Meadow, Frozen Citadel, Red Rock Desert and Crimson Throne. Drag to orbit the camera and pinch to zoom.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Real chess rules</h3><p>Castling, en passant, promotion to queen, rook, bishop or knight, check, stalemate, the 50-move rule, threefold repetition and insufficient material are all built in. Unfinished games are saved automatically.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Play at your own pace</h3><p>Set battles to Cinematic, Quick or Off, and graphics to Smooth or Beautiful. Hint marks a suggested move in blue, and Undo takes back your last move.</p></div></div>
+</section>
+
+<section class="gp-sec" id="tips" aria-labelledby="tips-h">
+ <h2 id="tips-h">Quick tips</h2>
+ <ol class="tips"><li>Against the computer, one Undo takes back both your move and the computer&#x27;s reply, so you land straight back on your turn before the mistake.</li><li>You get 3 free hints a day and 3 free undos per game. Hints you earn from videos carry over to the next day; undos reset with every new game.</li><li>Red Fox and Marquis Flamehoof sometimes choose weaker moves on purpose. Use them to practise openings before you face The Frost General and the lords above her.</li><li>In the campaign only a win opens the next gate. A stalemate or any other draw means Try again, so when you are far ahead, always leave the enemy king a legal move until you can mate.</li><li>Turned the camera too far? Double-tap an empty spot off the board to snap back to the default view. Set Battle to Quick or Off when you want faster games.</li></ol>
+</section>
+
+<section class="gp-band" aria-label="Google Play">
+ <span class="stamp"><img src="../assets/games/chess7d/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+ <div><h2>Ready to play Chess 7D: Battle Chess 3D?</h2><p>Free on Google Play for Android phones and tablets.</p></div>
+ <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.chess7d&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Dchess7d" rel="noopener" data-goatcounter-click="play-chess7d-mid" data-goatcounter-title="Google Play: Chess 7D: Battle Chess 3D"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>Get it on</small>Google Play</span></a>
+</section>
+
+<section class="gp-sec" id="money" aria-labelledby="money-h">
+ <h2 id="money-h">Price &amp; in-app purchases</h2>
+ <div class="money"><div class="money-c money-free"><h3>Free to play</h3><p>Every mode, lord and arena, and the whole campaign, are free. The game shows banner ads and ads between games. Short reward videos are always optional: each one adds 3 hints or 3 undos.</p></div><div class="money-c"><h3>Optional one-time packs</h3><p>Remove Ads turns off banners and ads between games. The King Pack also adds unlimited hints and undos plus the Golden Guard army in gold armour. New players see a Starter Pack (30 hints and the Golden Guard) for their first 72 hours. Purchases can be restored.</p></div></div>
+</section>
+
+<section class="gp-sec" id="req" aria-labelledby="req-h">
+ <h2 id="req-h">Requirements &amp; availability</h2>
+ <div class="g-info"><dl><div><dt>Developer</dt><dd>STEAM Studio</dd></div><div><dt>Genre</dt><dd>Strategy &amp; Action</dd></div><div><dt>Platform</dt><dd>Android 7.0 or newer</dd></div><div><dt>Languages in the app</dt><dd>English, Vietnamese</dd></div><div><dt>Internet</dt><dd>Plays fully offline</dd></div><div><dt>Ads</dt><dd>Contains ads</dd></div><div><dt>In-app purchases</dt><dd>Optional one-time packs: Remove Ads; King Pack (no ads, unlimited hints and undos, Golden Guard army); Starter Pack (30 hints and the Golden Guard army, sold only in a new player&#x27;s first 72 hours)</dd></div><div><dt>Account</dt><dd>Not needed</dd></div><div><dt>Permissions</dt><dd>Internet (ads, ad frequency settings, update notice, purchases), Network state (checks the connection before loading ads), Vibrate (short haptic taps when warriors strike in a duel)</dd></div><div><dt>Does not use</dt><dd>camera, microphone, photos, contacts, location</dd></div><div><dt>Availability</dt><dd>Google Play, most countries (not Vietnam)</dd></div></dl><div class="g-legal"><a href="../chess7d/privacy/">Privacy policy</a><a href="../chess7d/terms/">Terms of use</a></div></div>
+</section>
+</div>
+</div>
+
+<section class="sec sec-tight" id="guides" aria-labelledby="guides-h">
  <div class="wrap">
-  <div class="sec-h"><h2 id="shots-h"><span class="t" lang="vi">Hình ảnh trong game</span><span class="t" lang="en">Screenshots</span></h2></div>
-  <div class="gallery t" lang="en"><button type="button" class="shot" data-full="../assets/games/chess7d/shot-en-1.webp"><img src="../assets/games/chess7d/shot-en-1.webp" alt="Chess 7D: Battle Chess 3D screenshot 1" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/chess7d/shot-en-2.webp"><img src="../assets/games/chess7d/shot-en-2.webp" alt="Chess 7D: Battle Chess 3D screenshot 2" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/chess7d/shot-en-3.webp"><img src="../assets/games/chess7d/shot-en-3.webp" alt="Chess 7D: Battle Chess 3D screenshot 3" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/chess7d/shot-en-4.webp"><img src="../assets/games/chess7d/shot-en-4.webp" alt="Chess 7D: Battle Chess 3D screenshot 4" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/chess7d/shot-en-5.webp"><img src="../assets/games/chess7d/shot-en-5.webp" alt="Chess 7D: Battle Chess 3D screenshot 5" width="506" height="900" loading="lazy" decoding="async"></button></div><div class="gallery t" lang="vi"><button type="button" class="shot" data-full="../assets/games/chess7d/shot-vi-1.webp"><img src="../assets/games/chess7d/shot-vi-1.webp" alt="Chess 7D: Cờ Vua Đại Chiến 3D screenshot 1" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/chess7d/shot-vi-2.webp"><img src="../assets/games/chess7d/shot-vi-2.webp" alt="Chess 7D: Cờ Vua Đại Chiến 3D screenshot 2" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/chess7d/shot-vi-3.webp"><img src="../assets/games/chess7d/shot-vi-3.webp" alt="Chess 7D: Cờ Vua Đại Chiến 3D screenshot 3" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/chess7d/shot-vi-4.webp"><img src="../assets/games/chess7d/shot-vi-4.webp" alt="Chess 7D: Cờ Vua Đại Chiến 3D screenshot 4" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/chess7d/shot-vi-5.webp"><img src="../assets/games/chess7d/shot-vi-5.webp" alt="Chess 7D: Cờ Vua Đại Chiến 3D screenshot 5" width="506" height="900" loading="lazy" decoding="async"></button></div>
+  <div class="sec-h"><h2 id="guides-h">Guides for Chess 7D: Battle Chess 3D</h2></div>
+  <div class="gcards"><a class="gcard" href="../guides/chess7d-how-to-play/"><span class="gcard-k"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.8.6 1.1 1.4 1.1 2.2h5c0-.8.3-1.6 1.1-2.2A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>6 min read</span><h3>How to play chess in Chess 7D: a beginner&#x27;s guide</h3><p>Learn how to play chess in Chess 7D: how each warrior moves, check and checkmate, castling and promotion, the 5 lords and the controls for the 3D board.</p><span class="more">Read the guide<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="gcard" href="../guides/chess7d-tips/"><span class="gcard-k"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.8.6 1.1 1.4 1.1 2.2h5c0-.8.3-1.6 1.1-2.2A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>7 min read</span><h3>How to beat the chess computer in Chess 7D</h3><p>How to beat the chess computer in Chess 7D: opening principles, smart use of 3 daily hints and undo, and a plan for all 5 lords up to Emperor Blackflame.</p><span class="more">Read the guide<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div>
  </div>
 </section>
-
-<section class="sec sec-tight">
- <div class="wrap g-body">
-  <article class="g-about">
-   <h2><span class="t" lang="vi">Giới thiệu</span><span class="t" lang="en">About the game</span></h2>
-   <p class="t" lang="vi">Cờ vua cổ điển với quân cờ là chiến binh trung cổ: mỗi nước ăn quân là một trận đấu điện ảnh 3D. Thách đấu 5 lãnh chúa, vượt 5 cổng chiến dịch, hoặc chơi 2 người trên một điện thoại.</p><p class="t" lang="en">Classic chess with armored medieval warriors: every capture becomes a cinematic 3D duel. Challenge 5 warlords, cross 5 campaign gates, or play two players on one phone.</p>
-   
-  </article>
-  <aside class="g-info" aria-label="Info">
-   <dl>
-    <div><dt><span class="t" lang="vi">Nhà phát triển</span><span class="t" lang="en">Developer</span></dt><dd>STEAM Studio</dd></div>
-    <div><dt><span class="t" lang="vi">Thể loại</span><span class="t" lang="en">Genre</span></dt><dd><span class="t" lang="vi">Chiến thuật &amp; Hành động</span><span class="t" lang="en">Strategy &amp; Action</span></dd></div>
-    <div><dt><span class="t" lang="vi">Nền tảng</span><span class="t" lang="en">Platform</span></dt><dd>Android · Google Play</dd></div>
-    <div><dt><span class="t" lang="vi">Ngôn ngữ</span><span class="t" lang="en">Languages</span></dt><dd><span class="t" lang="vi">Tiếng Việt, English</span><span class="t" lang="en">Vietnamese, English</span></dd></div>
-    <div><dt><span class="t" lang="vi">Trạng thái</span><span class="t" lang="en">Status</span></dt><dd><span class="t" lang="vi">Đã phát hành</span><span class="t" lang="en">Released</span></dd></div>
-   </dl>
-   <div class="g-legal"><a href="privacy/"><span class="t" lang="vi">Chính sách quyền riêng tư</span><span class="t" lang="en">Privacy policy</span></a><a href="terms/"><span class="t" lang="vi">Điều khoản sử dụng</span><span class="t" lang="en">Terms of use</span></a></div>
-  </aside>
- </div>
-</section>
-
-<section class="sec sec-tight" aria-labelledby="faq-h">
+<section class="sec sec-tight" id="faq" aria-labelledby="faq-h">
  <div class="wrap faq">
-  <h2 id="faq-h"><span class="t" lang="vi">Câu hỏi thường gặp</span><span class="t" lang="en">Frequently asked questions</span></h2>
-  <details class="faq-q"><summary><span class="t" lang="vi">Có chơi được khi không có mạng không?</span><span class="t" lang="en">Can I play it offline?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p class="t" lang="vi">Có. Bạn chơi được khi không có mạng. Khi có mạng, game có thể hiện quảng cáo và kiểm tra bản cập nhật.</p><p class="t" lang="en">Yes. You can play without an internet connection. When you are online, the game can show ads and check for updates.</p></details><details class="faq-q"><summary><span class="t" lang="vi">Chess 7D: Cờ Vua Đại Chiến 3D có miễn phí không?</span><span class="t" lang="en">Is Chess 7D: Battle Chess 3D free?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p class="t" lang="vi">Có. Tải miễn phí trên Google Play. Trò chơi có quảng cáo; các gói mua trong ứng dụng (nếu có) đều là tuỳ chọn và được ghi rõ trên trang Google Play.</p><p class="t" lang="en">Yes. It is free to download on Google Play. It shows ads; any in-app purchases are optional and listed on its Google Play page.</p></details><details class="faq-q"><summary><span class="t" lang="vi">Trò chơi hỗ trợ những ngôn ngữ nào?</span><span class="t" lang="en">Which languages does it support?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p class="t" lang="vi">Tiếng Việt, English.</p><p class="t" lang="en">Vietnamese, English.</p></details><details class="faq-q"><summary><span class="t" lang="vi">Chơi trên thiết bị nào?</span><span class="t" lang="en">Which devices can I play on?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p class="t" lang="vi">Điện thoại và máy tính bảng Android, tải từ Google Play. Hiện chưa có bản cho iPhone/iPad hay máy tính.</p><p class="t" lang="en">Android phones and tablets, from Google Play. There is no iPhone, iPad or PC version at the moment.</p></details>
+  <h2 id="faq-h">Frequently asked questions</h2>
+  <details class="faq-q"><summary>Can I play Chess 7D offline?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Yes. Every mode works without internet: the campaign, all 5 lords and 2 Players. A connection is only used for ads, update notices and purchases.</p></details><details class="faq-q"><summary>How strong is the computer?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>There are 5 opponents, from Red Fox (1 star) to Emperor Blackflame (5 stars). The lower lords make deliberate mistakes; Emperor Blackflame thinks longest and plays without them.</p></details><details class="faq-q"><summary>Can two people play on one phone?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Yes. Choose 2 Players on the home screen, and White and Black take turns on the same device.</p></details><details class="faq-q"><summary>Can I skip or turn off the battle animations?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Yes. Tap the screen during a duel to skip it, or open Settings and set Battle to Quick or Off. The chess rules stay the same.</p></details><details class="faq-q"><summary>Is Chess 7D free?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Yes, it is free to play and shows ads. Remove Ads, the King Pack and the Starter Pack are optional one-time purchases that you can restore after reinstalling.</p></details><details class="faq-q"><summary>How do hints and undo work?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>You get 3 hints a day and 3 undos per game. When they run out, an optional short video gives 3 more, and the King Pack makes both unlimited.</p></details><details class="faq-q"><summary>Which languages does the game support?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>English and Vietnamese. The game follows your phone&#x27;s language: Vietnamese if the phone is set to Vietnamese, English otherwise.</p></details><details class="faq-q"><summary>Which devices can run Chess 7D?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Android devices running Android 7.0 or newer, through Google Play. There is no iOS version, and no account is needed to play.</p></details>
+  <div class="faq-cta"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.chess7d&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Dchess7d" rel="noopener" data-goatcounter-click="play-chess7d-faq" data-goatcounter-title="Google Play: Chess 7D: Battle Chess 3D"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>Get it on</small>Google Play</span></a></div>
+  <p class="olang"><b>This page in other languages:</b> <a href="../vi/chess7d/" hreflang="vi" lang="vi">Tiếng Việt</a></p>
  </div>
 </section>
 
 <section class="sec sec-alt">
  <div class="wrap">
-  <div class="sec-h"><h2><span class="t" lang="vi">Có thể bạn cũng thích</span><span class="t" lang="en">You may also like</span></h2><a class="more" href="../#games"><span class="t" lang="vi">Tất cả trò chơi</span><span class="t" lang="en">All games</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-  <div class="grid grid-3"><a class="card" href="../hollowgate/" data-cat="strategy" data-name="hollowgate: tower defense hollowgate: thủ thành">
- <div class="card-img"><img src="../assets/games/hollowgate/feature-en-640.webp" alt="Hollowgate: Tower Defense" width="640" height="312" loading="lazy" decoding="async"><span class="pm"><span class="t" lang="vi">Chiến thuật &amp; Hành động</span><span class="t" lang="en">Strategy &amp; Action</span></span></div>
+  <div class="sec-h"><h2>You may also like</h2><a class="more" href="../#games">All games<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  <div class="grid grid-3"><a class="card" href="../lac-realms/">
+ <div class="card-img"><img src="../assets/games/lac-realms/feature-en-640.webp" alt="Lac Realms: Delta Strategy" width="640" height="312" loading="lazy" decoding="async"><span class="pm">Strategy &amp; Action</span></div>
  <div class="card-body">
-  <div class="card-tx">
-   <h3><span class="t" lang="vi">Hollowgate: Thủ Thành</span><span class="t" lang="en">Hollowgate: Tower Defense</span></h3>
-   <p class="card-tag"><span class="t" lang="vi">Giữ ngọn lửa cuối cùng trước bầy Hollow.</span><span class="t" lang="en">Hold the last light against the Hollow.</span></p>
-  </div>
-  <span class="stamp"><img src="../assets/games/hollowgate/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
- </div>
-</a>
-<a class="card" href="../lac-realms/" data-cat="strategy" data-name="lac realms: delta strategy đất lạc: chiến thuật châu thổ">
- <div class="card-img"><img src="../assets/games/lac-realms/feature-en-640.webp" alt="Lac Realms: Delta Strategy" width="640" height="312" loading="lazy" decoding="async"><span class="pm"><span class="t" lang="vi">Chiến thuật &amp; Hành động</span><span class="t" lang="en">Strategy &amp; Action</span></span></div>
- <div class="card-body">
-  <div class="card-tx">
-   <h3><span class="t" lang="vi">Đất Lạc: Chiến Thuật Châu Thổ</span><span class="t" lang="en">Lac Realms: Delta Strategy</span></h3>
-   <p class="card-tag"><span class="t" lang="vi">Chiến thuật thời gian thực nơi châu thổ thời đồ đồng.</span><span class="t" lang="en">Real-time strategy in a legendary bronze-age delta.</span></p>
-  </div>
+  <div class="card-tx"><h3>Lac Realms: Delta Strategy</h3><p class="card-tag">Real-time strategy in a legendary bronze-age delta.</p></div>
   <span class="stamp"><img src="../assets/games/lac-realms/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
  </div>
 </a>
-<a class="card" href="../quay-quan/" data-cat="strategy" data-name="spin army quay quân: binh đoàn dân gian">
- <div class="card-img"><img lang="en" data-t src="../assets/games/quay-quan/feature-en-640.webp" alt="Spin Army" width="640" height="312" loading="lazy" decoding="async"><img lang="vi" data-t src="../assets/games/quay-quan/feature-vi-640.webp" alt="Quay Quân: Binh Đoàn Dân Gian" width="640" height="312" loading="lazy" decoding="async"><span class="pm"><span class="t" lang="vi">Chiến thuật &amp; Hành động</span><span class="t" lang="en">Strategy &amp; Action</span></span></div>
+<a class="card" href="../ban-bi/">
+ <div class="card-img"><img src="../assets/games/ban-bi/feature-en-640.webp" alt="Marbles" width="640" height="312" loading="lazy" decoding="async"><span class="pm">Strategy &amp; Action</span></div>
  <div class="card-body">
-  <div class="card-tx">
-   <h3><span class="t" lang="vi">Quay Quân: Binh Đoàn Dân Gian</span><span class="t" lang="en">Spin Army</span></h3>
-   <p class="card-tag"><span class="t" lang="vi">Quay mâm gọi binh đoàn tranh dân gian.</span><span class="t" lang="en">Spin a folk-art army into battle.</span></p>
-  </div>
-  <span class="stamp"><img src="../assets/games/quay-quan/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+  <div class="card-tx"><h3>Marbles</h3><p class="card-tag">The childhood marble-flicking game.</p></div>
+  <span class="stamp"><img src="../assets/games/ban-bi/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+ </div>
+</a>
+<a class="card" href="../cong-lang/">
+ <div class="card-img"><img src="../assets/games/cong-lang/feature-en-640.webp" alt="Village Gate" width="640" height="312" loading="lazy" decoding="async"><span class="pm">Puzzle</span></div>
+ <div class="card-body">
+  <div class="card-tx"><h3>Village Gate</h3><p class="card-tag">A 3D push-the-jar puzzle in Đông Hồ woodblock style.</p></div>
+  <span class="stamp"><img src="../assets/games/cong-lang/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
  </div>
 </a></div>
  </div>
@@ -134,22 +153,22 @@
  <div class="wrap ftr-grid">
   <div class="ftr-brand">
    <a class="brand" href="../"><svg class="mark" viewBox="-14 -10 296 472" aria-hidden="true"><path d="M170 4C192 24 190 52 166 68C151 78 139 88 135 106C112 94 103 70 115 53C128 36 162 30 170 4Z" fill="var(--mk-g,#fdb827)"/><g stroke-linejoin="round"><path d="M14 175L190 106L254 138L254 171L14 264Z" fill="var(--mk-c,#fb664c)" stroke="var(--mk-c,#fb664c)" stroke-width="20"/><path d="M14 275L141 226L254 281L145 323Z" fill="var(--mk-g,#fdb827)" stroke="var(--mk-g,#fdb827)" stroke-width="16"/><path d="M14 366L254 293L254 364L78 436L14 412Z" fill="var(--mk-i,#302859)" stroke="var(--mk-i,#302859)" stroke-width="20"/></g></svg><span class="brand-tx"><b>STEAM</b><i>STUDIO</i></span></a>
-   <p><span class="t" lang="vi">Studio game độc lập. Chúng tôi làm những trò chơi nguyên bản cho mọi lứa tuổi.</span><span class="t" lang="en">An independent game studio making original games for every age.</span></p>
+   <p>An independent game studio making original games for every age.</p>
   </div>
-  <div><h4><span class="t" lang="vi">Trò chơi</span><span class="t" lang="en">Games</span></h4><ul><li><a href="../?cat=strategy#games" data-go-cat="strategy"><span class="t" lang="vi">Chiến thuật &amp; Hành động</span><span class="t" lang="en">Strategy &amp; Action</span></a></li><li><a href="../?cat=puzzle#games" data-go-cat="puzzle"><span class="t" lang="vi">Giải đố</span><span class="t" lang="en">Puzzle</span></a></li><li><a href="../?cat=cozy#games" data-go-cat="cozy"><span class="t" lang="vi">Thư giãn &amp; Mô phỏng</span><span class="t" lang="en">Cozy &amp; Simulation</span></a></li><li><a href="../?cat=learn#games" data-go-cat="learn"><span class="t" lang="vi">Học tập &amp; Gia đình</span><span class="t" lang="en">Learning &amp; Family</span></a></li></ul></div>
-  <div><h4>Studio</h4><ul>
-   <li><a href="../#studio"><span class="t" lang="vi">Về chúng tôi</span><span class="t" lang="en">About us</span></a></li>
-   <li><a href="../#process"><span class="t" lang="vi">Cách chúng tôi làm game</span><span class="t" lang="en">How we make games</span></a></li>
-   <li><a href="../#support"><span class="t" lang="vi">Hỗ trợ người chơi</span><span class="t" lang="en">Player support</span></a></li>
+  <div><h4>Games</h4><ul><li><a href="../lac-realms/">Lac Realms: Delta Strategy</a></li><li><a href="../chess7d/">Chess 7D: Battle Chess 3D</a></li><li><a href="../ban-bi/">Marbles</a></li><li><a href="../cong-lang/">Village Gate</a></li><li><a href="../ran-roi/">Snake Knots</a></li><li><a href="../quan-che/">Sweet Soup Shop</a></li><li><a href="../raindrop-garden/">Raindrop Garden</a></li><li><a href="../rule-garden/">Rule Garden</a></li><li><a href="../#games">All games →</a></li></ul></div>
+  <div><h4>Guides</h4><ul>
+   <li><a href="../guides/">Guides &amp; tips</a></li>
+   <li><a href="../#studio">About us</a></li>
+   <li><a href="../#support">Support</a></li>
   </ul></div>
-  <div><h4><span class="t" lang="vi">Pháp lý</span><span class="t" lang="en">Legal</span></h4><ul>
-   <li><a href="../#legal"><span class="t" lang="vi">Quyền riêng tư & Điều khoản</span><span class="t" lang="en">Privacy & Terms</span></a></li>
+  <div><h4>Legal</h4><ul>
+   <li><a href="../#legal">Privacy policy · Terms of use</a></li>
    <li><a href="../app-ads.txt">app-ads.txt</a></li>
   </ul></div>
  </div>
  <div class="wrap ftr-base">
-  <span>© 2026 STEAM Studio. <span class="t" lang="vi">Bảo lưu mọi quyền.</span><span class="t" lang="en">All rights reserved.</span></span>
-  <span class="muted"><span class="t" lang="vi">Google Play là thương hiệu của Google LLC.</span><span class="t" lang="en">Google Play is a trademark of Google LLC.</span></span>
+  <span>© 2026 STEAM Studio. All rights reserved.</span>
+  <span class="muted">Google Play is a trademark of Google LLC.</span>
  </div>
 </footer>
 <dialog class="lb" id="lb"><button class="lb-x" type="button" aria-label="Close">×</button><button class="lb-p" type="button" aria-label="Previous">‹</button><img alt=""><button class="lb-n" type="button" aria-label="Next">›</button></dialog>

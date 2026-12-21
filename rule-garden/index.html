@@ -1,16 +1,21 @@
 <!doctype html>
-<html lang="en" data-lang="en">
+<html lang="en" data-lang="en" data-fixed-lang>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Rule Garden — STEAM Studio</title>
-<meta name="description" content="Seeds that spread by their own simple rules. Plant seeds that spread by their own simple rules, cover the marked cells before the days run out, and breed new species. 36 plants to discover.">
+<title>Garden Puzzle Game: Rule Garden – Logic Puzzles Offline</title>
+<meta name="description" content="Rule Garden is a garden puzzle game for Android where every seed spreads by its own rule. 160 logic puzzles, 36 plant species to breed, plays offline.">
 <meta name="theme-color" content="#f2e8d5">
 <link rel="canonical" href="https://steam-studio.github.io/rule-garden/">
+<link rel="alternate" hreflang="en" href="https://steam-studio.github.io/rule-garden/">
+<link rel="alternate" hreflang="vi" href="https://steam-studio.github.io/vi/rule-garden/">
+<link rel="alternate" hreflang="x-default" href="https://steam-studio.github.io/rule-garden/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="STEAM Studio">
-<meta property="og:title" content="Rule Garden — STEAM Studio">
-<meta property="og:description" content="Seeds that spread by their own simple rules. Plant seeds that spread by their own simple rules, cover the marked cells before the days run out, and breed new species. 36 plants to discover.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:title" content="Garden Puzzle Game: Rule Garden – Logic Puzzles Offline">
+<meta property="og:description" content="Rule Garden is a garden puzzle game for Android where every seed spreads by its own rule. 160 logic puzzles, 36 plant species to breed, plays offline.">
 <meta property="og:url" content="https://steam-studio.github.io/rule-garden/">
 <meta property="og:image" content="https://steam-studio.github.io/assets/games/rule-garden/feature-en.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -21,110 +26,124 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css?v=20261220a">
-<script>(function(){var l;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang')}catch(e){}if(l!=='vi'&&l!=='en'){l=(navigator.language||'').toLowerCase().indexOf('vi')===0?'vi':'en'}document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "@id": "https://steam-studio.github.io/rule-garden/#app", "name": "Rule Garden", "alternateName": "Vườn Luật", "url": "https://steam-studio.github.io/rule-garden/", "description": "Plant seeds that spread by their own simple rules, cover the marked cells before the days run out, and breed new species. 36 plants to discover.", "operatingSystem": "Android", "applicationCategory": "GameApplication", "image": "https://steam-studio.github.io/assets/games/rule-garden/feature-en.webp", "screenshot": ["https://steam-studio.github.io/assets/games/rule-garden/shot-en-1.webp", "https://steam-studio.github.io/assets/games/rule-garden/shot-en-2.webp", "https://steam-studio.github.io/assets/games/rule-garden/shot-en-3.webp", "https://steam-studio.github.io/assets/games/rule-garden/shot-en-4.webp", "https://steam-studio.github.io/assets/games/rule-garden/shot-en-5.webp"], "downloadUrl": "https://play.google.com/store/apps/details?id=com.steamstudio.rulegarden", "installUrl": "https://play.google.com/store/apps/details?id=com.steamstudio.rulegarden", "inLanguage": "Vietnamese, English", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/PreOrder"}, "author": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/"}, "publisher": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/", "logo": "https://steam-studio.github.io/assets/apple-touch-icon.png", "sameAs": ["https://play.google.com/store/apps/dev?id=7527133195911276148", "https://www.youtube.com/@IndieDevPicks"]}, "gamePlatform": "Android", "genre": "Puzzle"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I play it offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can play without an internet connection. When you are online, the game can show ads and check for updates."}}, {"@type": "Question", "name": "Is Rule Garden free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is free to download on Google Play. It shows ads; any in-app purchases are optional and listed on its Google Play page."}}, {"@type": "Question", "name": "Which languages does it support?", "acceptedAnswer": {"@type": "Answer", "text": "Vietnamese, English."}}, {"@type": "Question", "name": "Which devices can I play on?", "acceptedAnswer": {"@type": "Answer", "text": "Android phones and tablets, from Google Play. There is no iPhone, iPad or PC version at the moment."}}, {"@type": "Question", "name": "Is it out yet?", "acceptedAnswer": {"@type": "Answer", "text": "It is in early access (closed testing) on Google Play. Testers can install it now; the public launch comes later."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "@id": "https://steam-studio.github.io/rule-garden/#app", "name": "Rule Garden", "url": "https://steam-studio.github.io/rule-garden/", "description": "Rule Garden is a garden puzzle game for Android where every seed spreads by its own rule. 160 logic puzzles, 36 plant species to breed, plays offline.", "inLanguage": "en", "operatingSystem": "Android 7.0+", "applicationCategory": "GameApplication", "image": "https://steam-studio.github.io/assets/games/rule-garden/feature-en.webp", "screenshot": ["https://steam-studio.github.io/assets/games/rule-garden/shot-en-1.webp", "https://steam-studio.github.io/assets/games/rule-garden/shot-en-2.webp", "https://steam-studio.github.io/assets/games/rule-garden/shot-en-3.webp", "https://steam-studio.github.io/assets/games/rule-garden/shot-en-4.webp", "https://steam-studio.github.io/assets/games/rule-garden/shot-en-5.webp"], "downloadUrl": "https://play.google.com/store/apps/details?id=com.steamstudio.rulegarden", "installUrl": "https://play.google.com/store/apps/details?id=com.steamstudio.rulegarden", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}, "author": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/"}, "publisher": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/", "logo": "https://steam-studio.github.io/assets/apple-touch-icon.png", "sameAs": ["https://play.google.com/store/apps/dev?id=7527133195911276148", "https://www.youtube.com/@IndieDevPicks"]}, "gamePlatform": "Android", "genre": "Puzzle"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://steam-studio.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://steam-studio.github.io/#games"}, {"@type": "ListItem", "position": 3, "name": "Rule Garden", "item": "https://steam-studio.github.io/rule-garden/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What kind of game is Rule Garden?", "acceptedAnswer": {"@type": "Answer", "text": "A garden puzzle game for Android. You plant a few seeds on a grid, each species spreads by its own fixed rule, and you must cover the marked cells before the days run out."}}, {"@type": "Question", "name": "Is Rule Garden free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All 160 adventure levels, 84 hybrid challenges, the Daily Garden and the Free Garden are free. The game is supported by ads and has no in-app purchases."}}, {"@type": "Question", "name": "Can I play offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, every puzzle works without internet. A connection is only used for ads, including the optional rewarded ones, and for the notice that a new version is on Google Play."}}, {"@type": "Question", "name": "How do I earn 3 stars?", "acceptedAnswer": {"@type": "Answer", "text": "Finish the garden within 2 presses of Grow and without a hint. Up to 5 presses with at most 1 hint gives 2 stars; anything more gives 1 star."}}, {"@type": "Question", "name": "What does a hint do?", "acceptedAnswer": {"@type": "Answer", "text": "A hint plants one seed of the solution in its correct cell. You start with 3 hints; after that each costs 50 coins, or you can watch an optional ad for a free one."}}, {"@type": "Question", "name": "How does breeding work?", "acceptedAnswer": {"@type": "Answer", "text": "The Breeding Lab opens at level 41 and your first cross, Bamboo × Pumpkin, is free. After that a cross costs 80 coins, is free once you have seen that pair's pollen, and a pair that doesn't cross refunds half."}}, {"@type": "Question", "name": "Which phones can run it?", "acceptedAnswer": {"@type": "Answer", "text": "Android 7.0 or newer, through Google Play. There is no iPhone version. The game is available in English and Vietnamese."}}, {"@type": "Question", "name": "Do I need an account?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no sign-in; your levels, coins and species are saved on your phone."}}]}</script>
 </head>
 <body>
-<a class="skip" href="#main"><span class="t" lang="vi">Bỏ qua đến nội dung</span><span class="t" lang="en">Skip to content</span></a><header class="hdr" id="top">
+<a class="skip" href="#main">Skip to content</a><header class="hdr" id="top">
  <div class="wrap hdr-in">
   <a class="brand" href="../" aria-label="STEAM Studio"><svg class="mark" viewBox="-14 -10 296 472" aria-hidden="true"><path d="M170 4C192 24 190 52 166 68C151 78 139 88 135 106C112 94 103 70 115 53C128 36 162 30 170 4Z" fill="var(--mk-g,#fdb827)"/><g stroke-linejoin="round"><path d="M14 175L190 106L254 138L254 171L14 264Z" fill="var(--mk-c,#fb664c)" stroke="var(--mk-c,#fb664c)" stroke-width="20"/><path d="M14 275L141 226L254 281L145 323Z" fill="var(--mk-g,#fdb827)" stroke="var(--mk-g,#fdb827)" stroke-width="16"/><path d="M14 366L254 293L254 364L78 436L14 412Z" fill="var(--mk-i,#302859)" stroke="var(--mk-i,#302859)" stroke-width="20"/></g></svg><span class="brand-tx"><b>STEAM</b><i>STUDIO</i></span></a>
   <nav class="nav" id="nav" aria-label="Main">
-   <a href="../#games"><span class="t" lang="vi">Trò chơi</span><span class="t" lang="en">Games</span></a>
-   <a href="../#studio"><span class="t" lang="vi">Studio</span><span class="t" lang="en">Studio</span></a>
-   <a href="../#support"><span class="t" lang="vi">Hỗ trợ</span><span class="t" lang="en">Support</span></a>
+   <a href="../#games">Games</a>
+   <a href="../guides/">Guides</a>
+   <a href="../#support">Support</a>
   </nav>
   <div class="hdr-r">
-   <div class="lang" role="group" aria-label="Language">
-    <button type="button" data-set-lang="vi" aria-label="Tiếng Việt">VI</button><button type="button" data-set-lang="en" aria-label="English">EN</button>
-   </div>
+   <details class="ldd"><summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9S14.6 18.4 12 21c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><b>EN</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><ul><li><a href="../rule-garden/" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="../vi/rule-garden/" hreflang="vi" lang="vi">Tiếng Việt</a></li></ul></details>
    <button class="menu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
   </div>
  </div>
 </header>
-<main id="main" class="game">
+<main id="main" class="game gp">
 <section class="g-hero">
  <div class="g-bg" style="background-image:url('../assets/games/rule-garden/feature-en-640.webp')" aria-hidden="true"></div>
  <div class="wrap g-hero-in">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="../">STEAM Studio</a><span>/</span><a href="../#games"><span class="t" lang="vi">Trò chơi</span><span class="t" lang="en">Games</span></a><span>/</span><span aria-current="page"><span class="t" lang="vi">Vườn Luật</span><span class="t" lang="en">Rule Garden</span></span></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a><span>/</span><a href="../#games">Games</a><span>/</span><span aria-current="page">Rule Garden</span></nav>
   <div class="g-head">
-   <span class="stamp stamp-lg"><img src="../assets/games/rule-garden/icon.webp" alt="Rule Garden icon" width="128" height="128" class="g-ic" fetchpriority="high"></span>
+   <span class="stamp stamp-lg"><img src="../assets/games/rule-garden/icon.webp" alt="Rule Garden" width="128" height="128" class="g-ic" fetchpriority="high"></span>
    <div>
-    <div class="chips"><span class="chip"><span class="t" lang="vi">Giải đố</span><span class="t" lang="en">Puzzle</span></span><span class="chip">Android</span><span class="chip chip-soon"><span class="t" lang="vi">Thử nghiệm sớm</span><span class="t" lang="en">Early access</span></span></div>
-    <h1><span class="t" lang="vi">Vườn Luật</span><span class="t" lang="en">Rule Garden</span></h1>
-    <p class="g-tag"><span class="t" lang="vi">Mỗi hạt giống lan theo luật riêng.</span><span class="t" lang="en">Seeds that spread by their own simple rules.</span></p>
+    <div class="chips"><span class="chip">Puzzle</span><span class="chip">Android</span><span class="chip chip-live">Out now</span><span class="chip chip-rate" data-rating-for="com.steamstudio.rulegarden" data-tpl="{r}★ on Google Play" hidden></span></div>
+    <p class="g-name">Rule Garden</p>
+    <h1>A garden puzzle game where every seed follows its own rule</h1>
+    <p class="g-tag">Rule Garden is a logic puzzle played on a small garden grid. Moss spreads to its four neighbours, Bamboo only grows upward, Dandelion seeds jump exactly two cells: you decide where to sow, press Grow and watch your plan unfold day by day. It is made for players who enjoy calm, thoughtful puzzles with clear rules and no timer.</p>
    </div>
   </div>
-  <div class="g-cta"><span class="btn btn-soon" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small><span class="t" lang="vi">Sắp ra mắt trên</span><span class="t" lang="en">Coming soon to</span></small>Google Play</span></span><p class="tester"><span class="t" lang="vi">Bạn đã là người thử nghiệm?</span><span class="t" lang="en">Already a tester?</span> <a href="https://play.google.com/store/apps/details?id=com.steamstudio.rulegarden&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Drule-garden" rel="noopener" data-goatcounter-click="play-rule-garden-tester" data-goatcounter-title="Google Play: Rule Garden"><span class="t" lang="vi">Mở trên Google Play</span><span class="t" lang="en">Open on Google Play</span> →</a></p></div>
+  <div class="g-cta"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.rulegarden&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Drule-garden" rel="noopener" data-goatcounter-click="play-rule-garden-hero" data-goatcounter-title="Google Play: Rule Garden"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>Get it on</small>Google Play</span></a></div>
  </div>
- <div class="wrap"><div class="g-feature"><span class="tape t1"></span><span class="tape t2"></span><img lang="en" data-t src="../assets/games/rule-garden/feature-en.webp" alt="Rule Garden" width="1024" height="500" class="g-feat-img" fetchpriority="high"><img lang="vi" data-t src="../assets/games/rule-garden/feature-vi.webp" alt="Vườn Luật" width="1024" height="500" class="g-feat-img" fetchpriority="high"></div></div>
+ <div class="wrap"><div class="g-feature"><span class="tape t1"></span><span class="tape t2"></span><img src="../assets/games/rule-garden/feature-en.webp" alt="Rule Garden" width="1024" height="500" class="g-feat-img" fetchpriority="high"></div></div>
 </section>
 
-<section class="sec sec-tight" aria-labelledby="shots-h">
+<div class="wrap gp-grid">
+<aside class="toc" aria-label="On this page"><details open><summary>On this page<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><ol><li><a href="#how">How to play</a></li><li><a href="#shots">Screenshots</a></li><li><a href="#features">Features</a></li><li><a href="#tips">Quick tips</a></li><li><a href="#money">Price &amp; in-app purchases</a></li><li><a href="#req">Requirements &amp; availability</a></li><li><a href="#guides">Guides</a></li><li><a href="#faq">Frequently asked questions</a></li></ol></details></aside>
+<div class="gp-main">
+
+<section class="gp-sec" id="how" aria-labelledby="how-h">
+ <h2 id="how-h">How to play</h2>
+ <ol class="steps steps-in"><li><span class="step-n">01</span><h3>Plant</h3><p>Pick a seed packet from your pouch and tap a glowing cell. Rocks, the wrong terrain and the marked goal cells can&#x27;t be planted, so the plants have to grow into them.</p></li><li><span class="step-n">02</span><h3>Grow</h3><p>Press Grow. Each day thorns strike first, thirsty plants drink, then every plant spreads at the same moment while the sky dial counts the days.</p></li><li><span class="step-n">03</span><h3>Meet every goal</h3><p>You win on the first day every dashed cell is covered, every stepping stone is bare and, where asked, every weed is gone. Out of days? Move your seeds and try again.</p></li></ol>
+</section>
+
+<section class="gp-sec" id="shots" aria-labelledby="shots-h">
+ <h2 id="shots-h">Screenshots</h2>
+ <div class="gallery"><button type="button" class="shot" data-full="../assets/games/rule-garden/shot-en-1.webp"><img src="../assets/games/rule-garden/shot-en-1.webp" alt="Rule Garden – Screenshots 1" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/rule-garden/shot-en-2.webp"><img src="../assets/games/rule-garden/shot-en-2.webp" alt="Rule Garden – Screenshots 2" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/rule-garden/shot-en-3.webp"><img src="../assets/games/rule-garden/shot-en-3.webp" alt="Rule Garden – Screenshots 3" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/rule-garden/shot-en-4.webp"><img src="../assets/games/rule-garden/shot-en-4.webp" alt="Rule Garden – Screenshots 4" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/rule-garden/shot-en-5.webp"><img src="../assets/games/rule-garden/shot-en-5.webp" alt="Rule Garden – Screenshots 5" width="506" height="900" loading="lazy" decoding="async"></button></div>
+ 
+</section>
+
+<section class="gp-sec" id="features" aria-labelledby="feat-h">
+ <h2 id="feat-h">Features</h2>
+ <div class="pillars feats"><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Rules you can read</h3><p>Plants spread in 10 different patterns, from 4-cell crosses and diagonals to 2-cell jumps and the full 8-cell ring. Traits change everything: Hungry plants grow over others, Thorns kill neighbours, Thirsty plants dry water, Slow plants move only on even days.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>160 adventure gardens</h3><p>8 chapters of 20 levels, from Backyard and Bamboo Grove to Desert Dunes and Mangrove Delta, each adding one new wild species. Gardens run from 4×4 to 7×8 cells with 2 to 6 days to finish.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Breeding Lab</h3><p>Cross two species to create one of 24 hybrids that mix their parents&#x27; rules, then pair hybrids for 4 legendary plants. A cross costs 80 coins, or nothing once you have spotted pollen in a garden.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>84 hybrid challenges</h3><p>Every hybrid and legendary plant unlocks 3 challenge gardens built around its own rule, played in order.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Daily Garden and Free Garden</h3><p>From level 10 a new Daily Garden appears every day, with bigger coin rewards for a longer streak. From level 6 the Free Garden sandbox lets you paint soil, water and rocks and test any plant you know.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Stars, medals and gifts</h3><p>Win within 2 tries and without hints for 3 stars. 9 medals with 3 tiers each and a 7-day gift calendar keep the coins coming.</p></div></div>
+</section>
+
+<section class="gp-sec" id="tips" aria-labelledby="tips-h">
+ <h2 id="tips-h">Quick tips</h2>
+ <ol class="tips"><li>Slow plants and Weeds rest on odd days. On day 1 they do not move at all, so in a 2-day garden a Slow plant spreads exactly once.</li><li>Thorns strike at the start of each day, before anything spreads. A plant that grows beside a Cactus today is gone tomorrow morning; plants of the same species are safe.</li><li>Thirsty plants such as Mangrove dry the empty water next to them before plants spread, so a soil plant beside that cell can grow into it the very same day.</li><li>Two different species reaching the same empty cell on the same day block it and nothing grows there. Use that collision on purpose to keep a stepping stone bare.</li><li>Plant two species you know side by side in the Free Garden and press Grow. If they can cross, pollen appears and that breeding in the Lab is free instead of 80 coins.</li></ol>
+</section>
+
+<section class="gp-band" aria-label="Google Play">
+ <span class="stamp"><img src="../assets/games/rule-garden/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+ <div><h2>Ready to play Rule Garden?</h2><p>Free on Google Play for Android phones and tablets.</p></div>
+ <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.rulegarden&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Drule-garden" rel="noopener" data-goatcounter-click="play-rule-garden-mid" data-goatcounter-title="Google Play: Rule Garden"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>Get it on</small>Google Play</span></a>
+</section>
+
+<section class="gp-sec" id="money" aria-labelledby="money-h">
+ <h2 id="money-h">Price &amp; in-app purchases</h2>
+ <div class="money"><div class="money-c money-free"><h3>Free to play</h3><p>Every level, species and mode is free. The game shows occasional ads between levels and offers optional rewarded ads for a free hint or 50 coins. Hints can also be paid for with coins you earn by playing. There are no in-app purchases.</p></div></div>
+</section>
+
+<section class="gp-sec" id="req" aria-labelledby="req-h">
+ <h2 id="req-h">Requirements &amp; availability</h2>
+ <div class="g-info"><dl><div><dt>Developer</dt><dd>STEAM Studio</dd></div><div><dt>Genre</dt><dd>Puzzle</dd></div><div><dt>Platform</dt><dd>Android 7.0 or newer</dd></div><div><dt>Languages in the app</dt><dd>English, Vietnamese</dd></div><div><dt>Internet</dt><dd>Plays fully offline</dd></div><div><dt>Ads</dt><dd>Contains ads</dd></div><div><dt>In-app purchases</dt><dd>None</dd></div><div><dt>Account</dt><dd>Not needed</dd></div><div><dt>Permissions</dt><dd>Internet and network state (ads, new-version notice), Vibration (tap feedback), Advertising ID (ads)</dd></div><div><dt>Does not use</dt><dd>camera, microphone, photos, contacts, location</dd></div><div><dt>Availability</dt><dd>Google Play, most countries (not Vietnam)</dd></div></dl><div class="g-legal"><a href="../rule-garden/privacy/">Privacy policy</a><a href="../rule-garden/terms/">Terms of use</a></div></div>
+</section>
+</div>
+</div>
+
+<section class="sec sec-tight" id="guides" aria-labelledby="guides-h">
  <div class="wrap">
-  <div class="sec-h"><h2 id="shots-h"><span class="t" lang="vi">Hình ảnh trong game</span><span class="t" lang="en">Screenshots</span></h2></div>
-  <div class="gallery t" lang="en"><button type="button" class="shot" data-full="../assets/games/rule-garden/shot-en-1.webp"><img src="../assets/games/rule-garden/shot-en-1.webp" alt="Rule Garden screenshot 1" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/rule-garden/shot-en-2.webp"><img src="../assets/games/rule-garden/shot-en-2.webp" alt="Rule Garden screenshot 2" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/rule-garden/shot-en-3.webp"><img src="../assets/games/rule-garden/shot-en-3.webp" alt="Rule Garden screenshot 3" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/rule-garden/shot-en-4.webp"><img src="../assets/games/rule-garden/shot-en-4.webp" alt="Rule Garden screenshot 4" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/rule-garden/shot-en-5.webp"><img src="../assets/games/rule-garden/shot-en-5.webp" alt="Rule Garden screenshot 5" width="506" height="900" loading="lazy" decoding="async"></button></div><div class="gallery t" lang="vi"><button type="button" class="shot" data-full="../assets/games/rule-garden/shot-vi-1.webp"><img src="../assets/games/rule-garden/shot-vi-1.webp" alt="Vườn Luật screenshot 1" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/rule-garden/shot-vi-2.webp"><img src="../assets/games/rule-garden/shot-vi-2.webp" alt="Vườn Luật screenshot 2" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/rule-garden/shot-vi-3.webp"><img src="../assets/games/rule-garden/shot-vi-3.webp" alt="Vườn Luật screenshot 3" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/rule-garden/shot-vi-4.webp"><img src="../assets/games/rule-garden/shot-vi-4.webp" alt="Vườn Luật screenshot 4" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/rule-garden/shot-vi-5.webp"><img src="../assets/games/rule-garden/shot-vi-5.webp" alt="Vườn Luật screenshot 5" width="506" height="900" loading="lazy" decoding="async"></button></div>
+  <div class="sec-h"><h2 id="guides-h">Guides for Rule Garden</h2></div>
+  <div class="gcards"><a class="gcard" href="../guides/rule-garden-how-to-play/"><span class="gcard-k"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.8.6 1.1 1.4 1.1 2.2h5c0-.8.3-1.6 1.1-2.2A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>6 min read</span><h3>How to play Rule Garden: a beginner&#x27;s guide</h3><p>Learn how to play Rule Garden: where to plant, the 3 steps of every day, the 8 wild species and their rules, stars, hints and unlocks at levels 6, 10 and 41.</p><span class="more">Read the guide<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="gcard" href="../guides/rule-garden-tips/"><span class="gcard-k"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.8.6 1.1 1.4 1.1 2.2h5c0-.8.3-1.6 1.1-2.2A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>7 min read</span><h3>Rule Garden tips: 10 tricks for 3 stars and free breeding</h3><p>10 Rule Garden tips built on the game&#x27;s real rules: count days backwards, use thorns and collisions, keep 3 stars, find pollen and breed hybrids for free.</p><span class="more">Read the guide<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div>
  </div>
 </section>
-
-<section class="sec sec-tight">
- <div class="wrap g-body">
-  <article class="g-about">
-   <h2><span class="t" lang="vi">Giới thiệu</span><span class="t" lang="en">About the game</span></h2>
-   <p class="t" lang="vi">Gieo hạt, cây tự lan theo luật riêng, phủ kín các ô đánh dấu trước khi hết ngày và lai ra giống cây mới. 36 loài cây để khám phá.</p><p class="t" lang="en">Plant seeds that spread by their own simple rules, cover the marked cells before the days run out, and breed new species. 36 plants to discover.</p>
-   
-  </article>
-  <aside class="g-info" aria-label="Info">
-   <dl>
-    <div><dt><span class="t" lang="vi">Nhà phát triển</span><span class="t" lang="en">Developer</span></dt><dd>STEAM Studio</dd></div>
-    <div><dt><span class="t" lang="vi">Thể loại</span><span class="t" lang="en">Genre</span></dt><dd><span class="t" lang="vi">Giải đố</span><span class="t" lang="en">Puzzle</span></dd></div>
-    <div><dt><span class="t" lang="vi">Nền tảng</span><span class="t" lang="en">Platform</span></dt><dd>Android · Google Play</dd></div>
-    <div><dt><span class="t" lang="vi">Ngôn ngữ</span><span class="t" lang="en">Languages</span></dt><dd><span class="t" lang="vi">Tiếng Việt, English</span><span class="t" lang="en">Vietnamese, English</span></dd></div>
-    <div><dt><span class="t" lang="vi">Trạng thái</span><span class="t" lang="en">Status</span></dt><dd><span class="t" lang="vi">Thử nghiệm sớm</span><span class="t" lang="en">Early access</span></dd></div>
-   </dl>
-   <div class="g-legal"><a href="privacy/"><span class="t" lang="vi">Chính sách quyền riêng tư</span><span class="t" lang="en">Privacy policy</span></a><a href="terms/"><span class="t" lang="vi">Điều khoản sử dụng</span><span class="t" lang="en">Terms of use</span></a></div>
-  </aside>
- </div>
-</section>
-
-<section class="sec sec-tight" aria-labelledby="faq-h">
+<section class="sec sec-tight" id="faq" aria-labelledby="faq-h">
  <div class="wrap faq">
-  <h2 id="faq-h"><span class="t" lang="vi">Câu hỏi thường gặp</span><span class="t" lang="en">Frequently asked questions</span></h2>
-  <details class="faq-q"><summary><span class="t" lang="vi">Có chơi được khi không có mạng không?</span><span class="t" lang="en">Can I play it offline?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p class="t" lang="vi">Có. Bạn chơi được khi không có mạng. Khi có mạng, game có thể hiện quảng cáo và kiểm tra bản cập nhật.</p><p class="t" lang="en">Yes. You can play without an internet connection. When you are online, the game can show ads and check for updates.</p></details><details class="faq-q"><summary><span class="t" lang="vi">Vườn Luật có miễn phí không?</span><span class="t" lang="en">Is Rule Garden free?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p class="t" lang="vi">Có. Tải miễn phí trên Google Play. Trò chơi có quảng cáo; các gói mua trong ứng dụng (nếu có) đều là tuỳ chọn và được ghi rõ trên trang Google Play.</p><p class="t" lang="en">Yes. It is free to download on Google Play. It shows ads; any in-app purchases are optional and listed on its Google Play page.</p></details><details class="faq-q"><summary><span class="t" lang="vi">Trò chơi hỗ trợ những ngôn ngữ nào?</span><span class="t" lang="en">Which languages does it support?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p class="t" lang="vi">Tiếng Việt, English.</p><p class="t" lang="en">Vietnamese, English.</p></details><details class="faq-q"><summary><span class="t" lang="vi">Chơi trên thiết bị nào?</span><span class="t" lang="en">Which devices can I play on?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p class="t" lang="vi">Điện thoại và máy tính bảng Android, tải từ Google Play. Hiện chưa có bản cho iPhone/iPad hay máy tính.</p><p class="t" lang="en">Android phones and tablets, from Google Play. There is no iPhone, iPad or PC version at the moment.</p></details><details class="faq-q"><summary><span class="t" lang="vi">Trò chơi đã phát hành chưa?</span><span class="t" lang="en">Is it out yet?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p class="t" lang="vi">Trò chơi đang thử nghiệm sớm (thử nghiệm kín) trên Google Play. Người thử nghiệm đã có thể cài; bản phát hành rộng rãi sẽ ra sau.</p><p class="t" lang="en">It is in early access (closed testing) on Google Play. Testers can install it now; the public launch comes later.</p></details>
+  <h2 id="faq-h">Frequently asked questions</h2>
+  <details class="faq-q"><summary>What kind of game is Rule Garden?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>A garden puzzle game for Android. You plant a few seeds on a grid, each species spreads by its own fixed rule, and you must cover the marked cells before the days run out.</p></details><details class="faq-q"><summary>Is Rule Garden free?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Yes. All 160 adventure levels, 84 hybrid challenges, the Daily Garden and the Free Garden are free. The game is supported by ads and has no in-app purchases.</p></details><details class="faq-q"><summary>Can I play offline?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Yes, every puzzle works without internet. A connection is only used for ads, including the optional rewarded ones, and for the notice that a new version is on Google Play.</p></details><details class="faq-q"><summary>How do I earn 3 stars?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Finish the garden within 2 presses of Grow and without a hint. Up to 5 presses with at most 1 hint gives 2 stars; anything more gives 1 star.</p></details><details class="faq-q"><summary>What does a hint do?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>A hint plants one seed of the solution in its correct cell. You start with 3 hints; after that each costs 50 coins, or you can watch an optional ad for a free one.</p></details><details class="faq-q"><summary>How does breeding work?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>The Breeding Lab opens at level 41 and your first cross, Bamboo × Pumpkin, is free. After that a cross costs 80 coins, is free once you have seen that pair&#x27;s pollen, and a pair that doesn&#x27;t cross refunds half.</p></details><details class="faq-q"><summary>Which phones can run it?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Android 7.0 or newer, through Google Play. There is no iPhone version. The game is available in English and Vietnamese.</p></details><details class="faq-q"><summary>Do I need an account?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>No. There is no sign-in; your levels, coins and species are saved on your phone.</p></details>
+  <div class="faq-cta"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.rulegarden&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Drule-garden" rel="noopener" data-goatcounter-click="play-rule-garden-faq" data-goatcounter-title="Google Play: Rule Garden"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>Get it on</small>Google Play</span></a></div>
+  <p class="olang"><b>This page in other languages:</b> <a href="../vi/rule-garden/" hreflang="vi" lang="vi">Tiếng Việt</a></p>
  </div>
 </section>
 
 <section class="sec sec-alt">
  <div class="wrap">
-  <div class="sec-h"><h2><span class="t" lang="vi">Có thể bạn cũng thích</span><span class="t" lang="en">You may also like</span></h2><a class="more" href="../#games"><span class="t" lang="vi">Tất cả trò chơi</span><span class="t" lang="en">All games</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-  <div class="grid grid-3"><a class="card" href="../blinkmuseum/" data-cat="puzzle" data-name="blink museum: statue puzzle bảo tàng chớp mắt: giải đố tượng">
- <div class="card-img"><img lang="en" data-t src="../assets/games/blinkmuseum/feature-en-640.webp" alt="Blink Museum: Statue Puzzle" width="640" height="312" loading="lazy" decoding="async"><img lang="vi" data-t src="../assets/games/blinkmuseum/feature-vi-640.webp" alt="Bảo Tàng Chớp Mắt: Giải Đố Tượng" width="640" height="312" loading="lazy" decoding="async"><span class="pm"><span class="t" lang="vi">Giải đố</span><span class="t" lang="en">Puzzle</span></span></div>
+  <div class="sec-h"><h2>You may also like</h2><a class="more" href="../#games">All games<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  <div class="grid grid-3"><a class="card" href="../cong-lang/">
+ <div class="card-img"><img src="../assets/games/cong-lang/feature-en-640.webp" alt="Village Gate" width="640" height="312" loading="lazy" decoding="async"><span class="pm">Puzzle</span></div>
  <div class="card-body">
-  <div class="card-tx">
-   <h3><span class="t" lang="vi">Bảo Tàng Chớp Mắt: Giải Đố Tượng</span><span class="t" lang="en">Blink Museum: Statue Puzzle</span></h3>
-   <p class="card-tag"><span class="t" lang="vi">Bạn chớp mắt là tượng nhúc nhích. Thứ bạn đang nhìn thì đứng yên.</span><span class="t" lang="en">Statues move when you blink. Whatever you look at stays still.</span></p>
-  </div>
-  <span class="stamp"><img src="../assets/games/blinkmuseum/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
- </div>
-</a>
-<a class="card" href="../inkroll/" data-cat="puzzle" data-name="ink roll lăn mực">
- <div class="card-img"><img lang="en" data-t src="../assets/games/inkroll/feature-en-640.webp" alt="Ink Roll" width="640" height="312" loading="lazy" decoding="async"><img lang="vi" data-t src="../assets/games/inkroll/feature-vi-640.webp" alt="Lăn Mực" width="640" height="312" loading="lazy" decoding="async"><span class="pm"><span class="t" lang="vi">Giải đố</span><span class="t" lang="en">Puzzle</span></span></div>
- <div class="card-body">
-  <div class="card-tx">
-   <h3><span class="t" lang="vi">Lăn Mực</span><span class="t" lang="en">Ink Roll</span></h3>
-   <p class="card-tag"><span class="t" lang="vi">Nét mực khô thành đường đi.</span><span class="t" lang="en">Your ink trail dries into solid ground.</span></p>
-  </div>
-  <span class="stamp"><img src="../assets/games/inkroll/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
- </div>
-</a>
-<a class="card" href="../cong-lang/" data-cat="puzzle" data-name="village gate cổng làng: trâu đẩy chum">
- <div class="card-img"><img lang="en" data-t src="../assets/games/cong-lang/feature-en-640.webp" alt="Village Gate" width="640" height="312" loading="lazy" decoding="async"><img lang="vi" data-t src="../assets/games/cong-lang/feature-vi-640.webp" alt="Cổng Làng: Trâu Đẩy Chum" width="640" height="312" loading="lazy" decoding="async"><span class="pm"><span class="t" lang="vi">Giải đố</span><span class="t" lang="en">Puzzle</span></span></div>
- <div class="card-body">
-  <div class="card-tx">
-   <h3><span class="t" lang="vi">Cổng Làng: Trâu Đẩy Chum</span><span class="t" lang="en">Village Gate</span></h3>
-   <p class="card-tag"><span class="t" lang="vi">Đẩy chum 3D mang hồn tranh Đông Hồ.</span><span class="t" lang="en">A 3D push-the-jar puzzle in Đông Hồ woodblock style.</span></p>
-  </div>
+  <div class="card-tx"><h3>Village Gate</h3><p class="card-tag">A 3D push-the-jar puzzle in Đông Hồ woodblock style.</p></div>
   <span class="stamp"><img src="../assets/games/cong-lang/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+ </div>
+</a>
+<a class="card" href="../ran-roi/">
+ <div class="card-img"><img src="../assets/games/ran-roi/feature-en-640.webp" alt="Snake Knots" width="640" height="312" loading="lazy" decoding="async"><span class="pm">Puzzle</span></div>
+ <div class="card-body">
+  <div class="card-tx"><h3>Snake Knots</h3><p class="card-tag">Send every snake home, in the right order.</p></div>
+  <span class="stamp"><img src="../assets/games/ran-roi/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+ </div>
+</a>
+<a class="card" href="../quan-che/">
+ <div class="card-img"><img src="../assets/games/quan-che/feature-en-640.webp" alt="Sweet Soup Shop" width="640" height="312" loading="lazy" decoding="async"><span class="pm">Puzzle</span></div>
+ <div class="card-body">
+  <div class="card-tx"><h3>Sweet Soup Shop</h3><p class="card-tag">Layer every glass exactly as ordered.</p></div>
+  <span class="stamp"><img src="../assets/games/quan-che/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
  </div>
 </a></div>
  </div>
@@ -134,22 +153,22 @@
  <div class="wrap ftr-grid">
   <div class="ftr-brand">
    <a class="brand" href="../"><svg class="mark" viewBox="-14 -10 296 472" aria-hidden="true"><path d="M170 4C192 24 190 52 166 68C151 78 139 88 135 106C112 94 103 70 115 53C128 36 162 30 170 4Z" fill="var(--mk-g,#fdb827)"/><g stroke-linejoin="round"><path d="M14 175L190 106L254 138L254 171L14 264Z" fill="var(--mk-c,#fb664c)" stroke="var(--mk-c,#fb664c)" stroke-width="20"/><path d="M14 275L141 226L254 281L145 323Z" fill="var(--mk-g,#fdb827)" stroke="var(--mk-g,#fdb827)" stroke-width="16"/><path d="M14 366L254 293L254 364L78 436L14 412Z" fill="var(--mk-i,#302859)" stroke="var(--mk-i,#302859)" stroke-width="20"/></g></svg><span class="brand-tx"><b>STEAM</b><i>STUDIO</i></span></a>
-   <p><span class="t" lang="vi">Studio game độc lập. Chúng tôi làm những trò chơi nguyên bản cho mọi lứa tuổi.</span><span class="t" lang="en">An independent game studio making original games for every age.</span></p>
+   <p>An independent game studio making original games for every age.</p>
   </div>
-  <div><h4><span class="t" lang="vi">Trò chơi</span><span class="t" lang="en">Games</span></h4><ul><li><a href="../?cat=strategy#games" data-go-cat="strategy"><span class="t" lang="vi">Chiến thuật &amp; Hành động</span><span class="t" lang="en">Strategy &amp; Action</span></a></li><li><a href="../?cat=puzzle#games" data-go-cat="puzzle"><span class="t" lang="vi">Giải đố</span><span class="t" lang="en">Puzzle</span></a></li><li><a href="../?cat=cozy#games" data-go-cat="cozy"><span class="t" lang="vi">Thư giãn &amp; Mô phỏng</span><span class="t" lang="en">Cozy &amp; Simulation</span></a></li><li><a href="../?cat=learn#games" data-go-cat="learn"><span class="t" lang="vi">Học tập &amp; Gia đình</span><span class="t" lang="en">Learning &amp; Family</span></a></li></ul></div>
-  <div><h4>Studio</h4><ul>
-   <li><a href="../#studio"><span class="t" lang="vi">Về chúng tôi</span><span class="t" lang="en">About us</span></a></li>
-   <li><a href="../#process"><span class="t" lang="vi">Cách chúng tôi làm game</span><span class="t" lang="en">How we make games</span></a></li>
-   <li><a href="../#support"><span class="t" lang="vi">Hỗ trợ người chơi</span><span class="t" lang="en">Player support</span></a></li>
+  <div><h4>Games</h4><ul><li><a href="../lac-realms/">Lac Realms: Delta Strategy</a></li><li><a href="../chess7d/">Chess 7D: Battle Chess 3D</a></li><li><a href="../ban-bi/">Marbles</a></li><li><a href="../cong-lang/">Village Gate</a></li><li><a href="../ran-roi/">Snake Knots</a></li><li><a href="../quan-che/">Sweet Soup Shop</a></li><li><a href="../raindrop-garden/">Raindrop Garden</a></li><li><a href="../rule-garden/">Rule Garden</a></li><li><a href="../#games">All games →</a></li></ul></div>
+  <div><h4>Guides</h4><ul>
+   <li><a href="../guides/">Guides &amp; tips</a></li>
+   <li><a href="../#studio">About us</a></li>
+   <li><a href="../#support">Support</a></li>
   </ul></div>
-  <div><h4><span class="t" lang="vi">Pháp lý</span><span class="t" lang="en">Legal</span></h4><ul>
-   <li><a href="../#legal"><span class="t" lang="vi">Quyền riêng tư & Điều khoản</span><span class="t" lang="en">Privacy & Terms</span></a></li>
+  <div><h4>Legal</h4><ul>
+   <li><a href="../#legal">Privacy policy · Terms of use</a></li>
    <li><a href="../app-ads.txt">app-ads.txt</a></li>
   </ul></div>
  </div>
  <div class="wrap ftr-base">
-  <span>© 2026 STEAM Studio. <span class="t" lang="vi">Bảo lưu mọi quyền.</span><span class="t" lang="en">All rights reserved.</span></span>
-  <span class="muted"><span class="t" lang="vi">Google Play là thương hiệu của Google LLC.</span><span class="t" lang="en">Google Play is a trademark of Google LLC.</span></span>
+  <span>© 2026 STEAM Studio. All rights reserved.</span>
+  <span class="muted">Google Play is a trademark of Google LLC.</span>
  </div>
 </footer>
 <dialog class="lb" id="lb"><button class="lb-x" type="button" aria-label="Close">×</button><button class="lb-p" type="button" aria-label="Previous">‹</button><img alt=""><button class="lb-n" type="button" aria-label="Next">›</button></dialog>

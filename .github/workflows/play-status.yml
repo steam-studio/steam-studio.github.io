@@ -1,0 +1,48 @@
+# Daily Google Play check (22/12/2026): which apps are public, and their real Play rating.
+# Writes status.json; the game pages read it to turn "Coming soon" into a Play button.
+# Generated pages come from G2026/store/site_build (build.py also refreshes status.json).
+name: play-status
+on:
+  schedule: [{cron: "17 */6 * * *"}]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check Google Play
+        run: |
+          python3 - <<'PY'
+          import json, re, urllib.request, urllib.error
+          st = json.load(open("status.json"))
+          changed = False
+          for pkg, a in st["apps"].items():
+              req = urllib.request.Request(f"https://play.google.com/store/apps/details?id={pkg}&hl=en&gl=US",
+                                           headers={"User-Agent": "Mozilla/5.0 (status check)"})
+              try:
+                  h = urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "ignore")
+                  r = re.search(r"Rated ([0-9.]+) stars out of five stars", h)
+                  new = {"live": True, **({"rating": float(r.group(1))} if r else {})}
+              except urllib.error.HTTPError as e:
+                  if e.code != 404:
+                      continue
+                  new = {"live": False}
+              except Exception:
+                  continue
+              new["slug"] = a["slug"]
+              if new != a:
+                  st["apps"][pkg] = new; changed = True
+          if changed:
+              import datetime
+              st["updated"] = datetime.date.today().isoformat()
+              json.dump(st, open("status.json", "w"), indent=1, sort_keys=True)
+          print("changed" if changed else "no change")
+          PY
+      - name: Commit
+        run: |
+          git config user.name "STEAM Studio"
+          git config user.email "hvanphucs@users.noreply.github.com"
+          git add status.json
+          git diff --cached --quiet || (git commit -m "Play status update" && git push)

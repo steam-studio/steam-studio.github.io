@@ -1,16 +1,21 @@
 <!doctype html>
-<html lang="en" data-lang="en">
+<html lang="en" data-lang="en" data-fixed-lang>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Marbles — STEAM Studio</title>
-<meta name="description" content="The childhood marble-flicking game. Pull back and flick glass marbles out of the chalk ring. Adventure through 4 neighborhoods, duel 12 rivals, solve 50 hole puzzles, take the daily chal">
+<title>Marbles: Classic Marble Game for Android, Offline</title>
+<meta name="description" content="A classic marble game for Android: flick glass marbles out of the chalk ring, duel 12 rivals, solve 50 hole puzzles and collect 36 marbles. Plays offline.">
 <meta name="theme-color" content="#f2e8d5">
 <link rel="canonical" href="https://steam-studio.github.io/ban-bi/">
+<link rel="alternate" hreflang="en" href="https://steam-studio.github.io/ban-bi/">
+<link rel="alternate" hreflang="vi" href="https://steam-studio.github.io/vi/ban-bi/">
+<link rel="alternate" hreflang="x-default" href="https://steam-studio.github.io/ban-bi/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="STEAM Studio">
-<meta property="og:title" content="Marbles — STEAM Studio">
-<meta property="og:description" content="The childhood marble-flicking game. Pull back and flick glass marbles out of the chalk ring. Adventure through 4 neighborhoods, duel 12 rivals, solve 50 hole puzzles, take the daily chal">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:title" content="Marbles: Classic Marble Game for Android, Offline">
+<meta property="og:description" content="A classic marble game for Android: flick glass marbles out of the chalk ring, duel 12 rivals, solve 50 hole puzzles and collect 36 marbles. Plays offline.">
 <meta property="og:url" content="https://steam-studio.github.io/ban-bi/">
 <meta property="og:image" content="https://steam-studio.github.io/assets/games/ban-bi/feature-en.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -21,110 +26,124 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css?v=20261220a">
-<script>(function(){var l;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang')}catch(e){}if(l!=='vi'&&l!=='en'){l=(navigator.language||'').toLowerCase().indexOf('vi')===0?'vi':'en'}document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "@id": "https://steam-studio.github.io/ban-bi/#app", "name": "Marbles", "alternateName": "Bắn Bi: Búng Bi Tuổi Thơ", "url": "https://steam-studio.github.io/ban-bi/", "description": "Pull back and flick glass marbles out of the chalk ring. Adventure through 4 neighborhoods, duel 12 rivals, solve 50 hole puzzles, take the daily challenge and collect 36 marbles.", "operatingSystem": "Android", "applicationCategory": "GameApplication", "image": "https://steam-studio.github.io/assets/games/ban-bi/feature-en.webp", "screenshot": ["https://steam-studio.github.io/assets/games/ban-bi/shot-en-1.webp", "https://steam-studio.github.io/assets/games/ban-bi/shot-en-2.webp", "https://steam-studio.github.io/assets/games/ban-bi/shot-en-3.webp", "https://steam-studio.github.io/assets/games/ban-bi/shot-en-4.webp", "https://steam-studio.github.io/assets/games/ban-bi/shot-en-5.webp"], "downloadUrl": "https://play.google.com/store/apps/details?id=com.steamstudio.banbi", "installUrl": "https://play.google.com/store/apps/details?id=com.steamstudio.banbi", "inLanguage": "Vietnamese, English", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}, "author": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/"}, "publisher": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/", "logo": "https://steam-studio.github.io/assets/apple-touch-icon.png", "sameAs": ["https://play.google.com/store/apps/dev?id=7527133195911276148", "https://www.youtube.com/@IndieDevPicks"]}, "gamePlatform": "Android", "genre": "Strategy & Action"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I play it offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can play without an internet connection. When you are online, the game can show ads and check for updates."}}, {"@type": "Question", "name": "Is Marbles free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is free to download on Google Play. It shows ads; any in-app purchases are optional and listed on its Google Play page."}}, {"@type": "Question", "name": "Which languages does it support?", "acceptedAnswer": {"@type": "Answer", "text": "Vietnamese, English."}}, {"@type": "Question", "name": "Which devices can I play on?", "acceptedAnswer": {"@type": "Answer", "text": "Android phones and tablets, from Google Play. There is no iPhone, iPad or PC version at the moment."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "@id": "https://steam-studio.github.io/ban-bi/#app", "name": "Marbles", "url": "https://steam-studio.github.io/ban-bi/", "description": "A classic marble game for Android: flick glass marbles out of the chalk ring, duel 12 rivals, solve 50 hole puzzles and collect 36 marbles. Plays offline.", "inLanguage": "en", "operatingSystem": "Android 7.0+", "applicationCategory": "GameApplication", "image": "https://steam-studio.github.io/assets/games/ban-bi/feature-en.webp", "screenshot": ["https://steam-studio.github.io/assets/games/ban-bi/shot-en-1.webp", "https://steam-studio.github.io/assets/games/ban-bi/shot-en-2.webp", "https://steam-studio.github.io/assets/games/ban-bi/shot-en-3.webp", "https://steam-studio.github.io/assets/games/ban-bi/shot-en-4.webp", "https://steam-studio.github.io/assets/games/ban-bi/shot-en-5.webp"], "downloadUrl": "https://play.google.com/store/apps/details?id=com.steamstudio.banbi", "installUrl": "https://play.google.com/store/apps/details?id=com.steamstudio.banbi", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "description": "Free download with optional in-app purchases"}, "author": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/"}, "publisher": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/", "logo": "https://steam-studio.github.io/assets/apple-touch-icon.png", "sameAs": ["https://play.google.com/store/apps/dev?id=7527133195911276148", "https://www.youtube.com/@IndieDevPicks"]}, "gamePlatform": "Android", "genre": "Strategy & Action"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://steam-studio.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://steam-studio.github.io/#games"}, {"@type": "ListItem", "position": 3, "name": "Marbles", "item": "https://steam-studio.github.io/ban-bi/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Marbles free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every mode is free to play with ads. Optional purchases include a one-time Remove Ads pack, a Lifetime VIP pack and coin bags."}}, {"@type": "Question", "name": "Can I play Marbles offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Adventure, Duels, hole puzzles and the Daily Challenge all work without internet. Ads, reward videos and purchases need a connection."}}, {"@type": "Question", "name": "Which devices does it run on?", "acceptedAnswer": {"@type": "Answer", "text": "Android phones and tablets with Android 7.0 or newer, through Google Play. There is no iPhone version."}}, {"@type": "Question", "name": "Do I need an account?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no sign-in, and your progress, coins and marbles are saved on your device."}}, {"@type": "Question", "name": "Which languages does the game support?", "acceptedAnswer": {"@type": "Answer", "text": "English and Vietnamese. You can switch at any time under Settings, Language."}}, {"@type": "Question", "name": "Do shooter marbles play differently?", "acceptedAnswer": {"@type": "Answer", "text": "No. Shooters from the collection only change the look. Power, size and weight change through Adventure upgrades such as Big Shooter, Steel Marble and Iron Thumb."}}, {"@type": "Question", "name": "How do I unlock the special marbles?", "acceptedAnswer": {"@type": "Answer", "text": "Golden Dragon is for winning the Adventure, Diamond for 90 hole-puzzle stars, Lucky Cat for a 7-day Daily Challenge streak and Rose Gold for beating all 12 rivals."}}, {"@type": "Question", "name": "What permissions does Marbles use?", "acceptedAnswer": {"@type": "Answer", "text": "Internet and network state for ads, purchases and the update notice, plus vibration for hit feedback. It does not use the camera, microphone, location, contacts or your photos."}}]}</script>
 </head>
 <body>
-<a class="skip" href="#main"><span class="t" lang="vi">Bỏ qua đến nội dung</span><span class="t" lang="en">Skip to content</span></a><header class="hdr" id="top">
+<a class="skip" href="#main">Skip to content</a><header class="hdr" id="top">
  <div class="wrap hdr-in">
   <a class="brand" href="../" aria-label="STEAM Studio"><svg class="mark" viewBox="-14 -10 296 472" aria-hidden="true"><path d="M170 4C192 24 190 52 166 68C151 78 139 88 135 106C112 94 103 70 115 53C128 36 162 30 170 4Z" fill="var(--mk-g,#fdb827)"/><g stroke-linejoin="round"><path d="M14 175L190 106L254 138L254 171L14 264Z" fill="var(--mk-c,#fb664c)" stroke="var(--mk-c,#fb664c)" stroke-width="20"/><path d="M14 275L141 226L254 281L145 323Z" fill="var(--mk-g,#fdb827)" stroke="var(--mk-g,#fdb827)" stroke-width="16"/><path d="M14 366L254 293L254 364L78 436L14 412Z" fill="var(--mk-i,#302859)" stroke="var(--mk-i,#302859)" stroke-width="20"/></g></svg><span class="brand-tx"><b>STEAM</b><i>STUDIO</i></span></a>
   <nav class="nav" id="nav" aria-label="Main">
-   <a href="../#games"><span class="t" lang="vi">Trò chơi</span><span class="t" lang="en">Games</span></a>
-   <a href="../#studio"><span class="t" lang="vi">Studio</span><span class="t" lang="en">Studio</span></a>
-   <a href="../#support"><span class="t" lang="vi">Hỗ trợ</span><span class="t" lang="en">Support</span></a>
+   <a href="../#games">Games</a>
+   <a href="../guides/">Guides</a>
+   <a href="../#support">Support</a>
   </nav>
   <div class="hdr-r">
-   <div class="lang" role="group" aria-label="Language">
-    <button type="button" data-set-lang="vi" aria-label="Tiếng Việt">VI</button><button type="button" data-set-lang="en" aria-label="English">EN</button>
-   </div>
+   <details class="ldd"><summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9S14.6 18.4 12 21c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><b>EN</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><ul><li><a href="../ban-bi/" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="../vi/ban-bi/" hreflang="vi" lang="vi">Tiếng Việt</a></li></ul></details>
    <button class="menu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
   </div>
  </div>
 </header>
-<main id="main" class="game">
+<main id="main" class="game gp">
 <section class="g-hero">
  <div class="g-bg" style="background-image:url('../assets/games/ban-bi/feature-en-640.webp')" aria-hidden="true"></div>
  <div class="wrap g-hero-in">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="../">STEAM Studio</a><span>/</span><a href="../#games"><span class="t" lang="vi">Trò chơi</span><span class="t" lang="en">Games</span></a><span>/</span><span aria-current="page"><span class="t" lang="vi">Bắn Bi: Búng Bi Tuổi Thơ</span><span class="t" lang="en">Marbles</span></span></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a><span>/</span><a href="../#games">Games</a><span>/</span><span aria-current="page">Marbles</span></nav>
   <div class="g-head">
-   <span class="stamp stamp-lg"><img src="../assets/games/ban-bi/icon.webp" alt="Marbles icon" width="128" height="128" class="g-ic" fetchpriority="high"></span>
+   <span class="stamp stamp-lg"><img src="../assets/games/ban-bi/icon.webp" alt="Marbles" width="128" height="128" class="g-ic" fetchpriority="high"></span>
    <div>
-    <div class="chips"><span class="chip"><span class="t" lang="vi">Chiến thuật &amp; Hành động</span><span class="t" lang="en">Strategy &amp; Action</span></span><span class="chip">Android</span><span class="chip chip-live"><span class="t" lang="vi">Đã phát hành</span><span class="t" lang="en">Out now</span></span></div>
-    <h1><span class="t" lang="vi">Bắn Bi: Búng Bi Tuổi Thơ</span><span class="t" lang="en">Marbles</span></h1>
-    <p class="g-tag"><span class="t" lang="vi">Trò búng bi tuổi thơ trên điện thoại.</span><span class="t" lang="en">The childhood marble-flicking game.</span></p>
+    <div class="chips"><span class="chip">Strategy &amp; Action</span><span class="chip">Android</span><span class="chip chip-live">Out now</span><span class="chip chip-rate" data-rating-for="com.steamstudio.banbi" data-tpl="{r}★ on Google Play" hidden></span></div>
+    <p class="g-name">Marbles</p>
+    <h1>The classic marble game: flick them out of the chalk ring</h1>
+    <p class="g-tag">Marbles puts the schoolyard ring game on your phone with real collision physics: pull back, let go, and hear the glassy click as marbles fly over the chalk line. It is a one-handed skill game for quick sessions that still rewards careful aim. A 12-round adventure with upgrades and bosses, 12 rivals to duel, 50 hole puzzles and a new board every day, all playable offline.</p>
    </div>
   </div>
-  <div class="g-cta"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.banbi&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Dban-bi" rel="noopener" data-goatcounter-click="play-ban-bi-cta" data-goatcounter-title="Google Play: Marbles"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small><span class="t" lang="vi">Tải trên</span><span class="t" lang="en">Get it on</span></small>Google Play</span></a></div>
+  <div class="g-cta"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.banbi&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Dban-bi" rel="noopener" data-goatcounter-click="play-ban-bi-hero" data-goatcounter-title="Google Play: Marbles"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>Get it on</small>Google Play</span></a></div>
  </div>
- <div class="wrap"><div class="g-feature"><span class="tape t1"></span><span class="tape t2"></span><img lang="en" data-t src="../assets/games/ban-bi/feature-en.webp" alt="Marbles" width="1024" height="500" class="g-feat-img" fetchpriority="high"><img lang="vi" data-t src="../assets/games/ban-bi/feature-vi.webp" alt="Bắn Bi: Búng Bi Tuổi Thơ" width="1024" height="500" class="g-feat-img" fetchpriority="high"></div></div>
+ <div class="wrap"><div class="g-feature"><span class="tape t1"></span><span class="tape t2"></span><img src="../assets/games/ban-bi/feature-en.webp" alt="Marbles" width="1024" height="500" class="g-feat-img" fetchpriority="high"></div></div>
 </section>
 
-<section class="sec sec-tight" aria-labelledby="shots-h">
+<div class="wrap gp-grid">
+<aside class="toc" aria-label="On this page"><details open><summary>On this page<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><ol><li><a href="#how">How to play</a></li><li><a href="#shots">Screenshots</a></li><li><a href="#features">Features</a></li><li><a href="#tips">Quick tips</a></li><li><a href="#money">Price &amp; in-app purchases</a></li><li><a href="#req">Requirements &amp; availability</a></li><li><a href="#guides">Guides</a></li><li><a href="#faq">Frequently asked questions</a></li></ol></details></aside>
+<div class="gp-main">
+
+<section class="gp-sec" id="how" aria-labelledby="how-h">
+ <h2 id="how-h">How to play</h2>
+ <ol class="steps steps-in"><li><span class="step-n">01</span><h3>Pull back to aim</h3><p>Touch the field and drag backwards. A dotted line shows where your shooter will travel and which marble it hits first, and the ring around your marble turns from green to red as the power builds.</p></li><li><span class="step-n">02</span><h3>Release to flick</h3><p>Let go and your shooter rolls. Every marble that ends up outside the chalk ring scores, and knocking out several in one shot multiplies the points as a combo.</p></li><li><span class="step-n">03</span><h3>Play it where it lies</h3><p>Your next shot starts wherever your shooter stopped. Leave it inside the ring and it goes back to the line, costing a shot in Adventure or your turn in a Duel.</p></li></ol>
+</section>
+
+<section class="gp-sec" id="shots" aria-labelledby="shots-h">
+ <h2 id="shots-h">Screenshots</h2>
+ <div class="gallery"><button type="button" class="shot" data-full="../assets/games/ban-bi/shot-en-1.webp"><img src="../assets/games/ban-bi/shot-en-1.webp" alt="Marbles – Screenshots 1" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/ban-bi/shot-en-2.webp"><img src="../assets/games/ban-bi/shot-en-2.webp" alt="Marbles – Screenshots 2" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/ban-bi/shot-en-3.webp"><img src="../assets/games/ban-bi/shot-en-3.webp" alt="Marbles – Screenshots 3" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/ban-bi/shot-en-4.webp"><img src="../assets/games/ban-bi/shot-en-4.webp" alt="Marbles – Screenshots 4" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/ban-bi/shot-en-5.webp"><img src="../assets/games/ban-bi/shot-en-5.webp" alt="Marbles – Screenshots 5" width="506" height="900" loading="lazy" decoding="async"></button></div>
+ 
+</section>
+
+<section class="gp-sec" id="features" aria-labelledby="feat-h">
+ <h2 id="feat-h">Features</h2>
+ <div class="pillars feats"><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>12-round Adventure</h3><p>Four neighborhoods, from Alley End to Village Market, with a boss in every third round. After each win you pick 1 of 3 upgrades, such as Chain, Split Shot or Iron Thumb, so every run builds differently.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Duel 12 rivals</h3><p>Take turns against neighborhood kids, a black cat called Inky and, last of all, Grandpa Ba, the old Marble King. Knock a marble out to shoot again, or hit your rival&#x27;s shooter to send it back to the line.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>50 hole puzzles</h3><p>Sink your marble in as few shots as possible across 5 chapters, from Little Alley to Dike Path. Walls, puddles, sand and blocker marbles stand in the way, and a marble that is too fast rolls straight over the hole.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Daily Challenge</h3><p>Everyone gets the same board each day, with 7 shots and up to 3 random upgrades. Score enough for Bronze, Silver or Gold, and a 7-day streak unlocks the Lucky Cat marble.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>7 marble types in the ring</h3><p>Heavy steel and stone, coin-rich gold, slippery ice, exploding firecrackers and pearls that give you a shot back. Each one changes how you plan the next flick.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>36 marbles and 5 fields</h3><p>Earn or buy shooters from Cat&#x27;s Eye to Golden Dragon and Diamond; they change the look, not the power. Fields like Brick Court and Beach roll differently in Duels and the Daily Challenge.</p></div></div>
+</section>
+
+<section class="gp-sec" id="tips" aria-labelledby="tips-h">
+ <h2 id="tips-h">Quick tips</h2>
+ <ol class="tips"><li>From round 8 of Adventure the target is higher than the value of every marble in the ring (round 12 asks for 1,500 points from about 600), so take Chain early and line up multi-marble shots.</li><li>Knock the pearl marble out whenever you can: it gives you an extra shot, which is worth more than its 25 points.</li><li>Firecracker marbles only explode when hit hard. Smash one that sits next to a cluster and the blast shoves its neighbours toward the chalk line.</li><li>In hole puzzles, aim at the centre of the hole at a medium pace. The rim pulls a slow marble in, but a fast one skips right across.</li><li>In a Duel the gold marble is worth 2 points and the match ends the moment one side can no longer be caught, so grab the gold early against the top rivals.</li></ol>
+</section>
+
+<section class="gp-band" aria-label="Google Play">
+ <span class="stamp"><img src="../assets/games/ban-bi/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+ <div><h2>Ready to play Marbles?</h2><p>Free on Google Play for Android phones and tablets.</p></div>
+ <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.banbi&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Dban-bi" rel="noopener" data-goatcounter-click="play-ban-bi-mid" data-goatcounter-title="Google Play: Marbles"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>Get it on</small>Google Play</span></a>
+</section>
+
+<section class="gp-sec" id="money" aria-labelledby="money-h">
+ <h2 id="money-h">Price &amp; in-app purchases</h2>
+ <div class="money"><div class="money-c money-free"><h3>Free to play</h3><p>Every mode is free. The game shows banner, between-level and app-open ads. Reward videos are always your choice and give things like double coins, 3 extra shots or an aim hint.</p></div><div class="money-c"><h3>Optional purchases</h3><p>A one-time Remove Ads pack turns off banner, between-level and app-open ads. There is also a Lifetime VIP pack, a Starter Pack offered only in your first 72 hours, and coin bags. Every mode, rival and level can be finished without paying; only 3 exclusive marbles come from packs.</p></div></div>
+</section>
+
+<section class="gp-sec" id="req" aria-labelledby="req-h">
+ <h2 id="req-h">Requirements &amp; availability</h2>
+ <div class="g-info"><dl><div><dt>Developer</dt><dd>STEAM Studio</dd></div><div><dt>Genre</dt><dd>Strategy &amp; Action</dd></div><div><dt>Platform</dt><dd>Android 7.0 or newer</dd></div><div><dt>Languages in the app</dt><dd>English, Vietnamese</dd></div><div><dt>Internet</dt><dd>Plays fully offline</dd></div><div><dt>Ads</dt><dd>Contains ads</dd></div><div><dt>In-app purchases</dt><dd>Optional: one-time Remove Ads pack, Lifetime VIP, a Starter Pack offered only in your first 72 hours, and coin bags</dd></div><div><dt>Account</dt><dd>Not needed</dd></div><div><dt>Permissions</dt><dd>Internet and network state (ads, purchases, update notice), Vibration (feedback when marbles collide; can be turned off in Settings), Advertising ID (ads), Google Play Billing (optional in-app purchases)</dd></div><div><dt>Does not use</dt><dd>camera, microphone, photos, contacts, location</dd></div><div><dt>Availability</dt><dd>Google Play, most countries (not Vietnam)</dd></div></dl><div class="g-legal"><a href="../ban-bi/privacy/">Privacy policy</a><a href="../ban-bi/terms/">Terms of use</a></div></div>
+</section>
+</div>
+</div>
+
+<section class="sec sec-tight" id="guides" aria-labelledby="guides-h">
  <div class="wrap">
-  <div class="sec-h"><h2 id="shots-h"><span class="t" lang="vi">Hình ảnh trong game</span><span class="t" lang="en">Screenshots</span></h2></div>
-  <div class="gallery t" lang="en"><button type="button" class="shot" data-full="../assets/games/ban-bi/shot-en-1.webp"><img src="../assets/games/ban-bi/shot-en-1.webp" alt="Marbles screenshot 1" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/ban-bi/shot-en-2.webp"><img src="../assets/games/ban-bi/shot-en-2.webp" alt="Marbles screenshot 2" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/ban-bi/shot-en-3.webp"><img src="../assets/games/ban-bi/shot-en-3.webp" alt="Marbles screenshot 3" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/ban-bi/shot-en-4.webp"><img src="../assets/games/ban-bi/shot-en-4.webp" alt="Marbles screenshot 4" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/ban-bi/shot-en-5.webp"><img src="../assets/games/ban-bi/shot-en-5.webp" alt="Marbles screenshot 5" width="506" height="900" loading="lazy" decoding="async"></button></div><div class="gallery t" lang="vi"><button type="button" class="shot" data-full="../assets/games/ban-bi/shot-vi-1.webp"><img src="../assets/games/ban-bi/shot-vi-1.webp" alt="Bắn Bi: Búng Bi Tuổi Thơ screenshot 1" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/ban-bi/shot-vi-2.webp"><img src="../assets/games/ban-bi/shot-vi-2.webp" alt="Bắn Bi: Búng Bi Tuổi Thơ screenshot 2" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/ban-bi/shot-vi-3.webp"><img src="../assets/games/ban-bi/shot-vi-3.webp" alt="Bắn Bi: Búng Bi Tuổi Thơ screenshot 3" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/ban-bi/shot-vi-4.webp"><img src="../assets/games/ban-bi/shot-vi-4.webp" alt="Bắn Bi: Búng Bi Tuổi Thơ screenshot 4" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../assets/games/ban-bi/shot-vi-5.webp"><img src="../assets/games/ban-bi/shot-vi-5.webp" alt="Bắn Bi: Búng Bi Tuổi Thơ screenshot 5" width="506" height="900" loading="lazy" decoding="async"></button></div>
+  <div class="sec-h"><h2 id="guides-h">Guides for Marbles</h2></div>
+  <div class="gcards"><a class="gcard" href="../guides/ban-bi-how-to-play/"><span class="gcard-k"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.8.6 1.1 1.4 1.1 2.2h5c0-.8.3-1.6 1.1-2.2A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>7 min read</span><h3>How to play Marbles: rules, controls and every mode</h3><p>How to play Marbles on Android: the ring marble game rules, how to aim and flick, scoring and combos, plus the Adventure, Duel, 50 hole puzzles and Daily modes.</p><span class="more">Read the guide<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="gcard" href="../guides/ban-bi-tips/"><span class="gcard-k"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.8.6 1.1 1.4 1.1 2.2h5c0-.8.3-1.6 1.1-2.2A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>7 min read</span><h3>Marbles tips: how to win more duels, holes and runs</h3><p>Marbles tips: the upgrades to pick first, how to beat Grandpa Ba the Marble King, how to clear hole puzzles under par and score Gold in the Daily mode.</p><span class="more">Read the guide<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div>
  </div>
 </section>
-
-<section class="sec sec-tight">
- <div class="wrap g-body">
-  <article class="g-about">
-   <h2><span class="t" lang="vi">Giới thiệu</span><span class="t" lang="en">About the game</span></h2>
-   <p class="t" lang="vi">Kéo lùi để búng bi ve văng khỏi vòng phấn. Phiêu lưu qua 4 xóm, đấu bi với 12 đối thủ, 50 màn Bi Lỗ, thử thách mỗi ngày và 36 viên bi để sưu tập.</p><p class="t" lang="en">Pull back and flick glass marbles out of the chalk ring. Adventure through 4 neighborhoods, duel 12 rivals, solve 50 hole puzzles, take the daily challenge and collect 36 marbles.</p>
-   
-  </article>
-  <aside class="g-info" aria-label="Info">
-   <dl>
-    <div><dt><span class="t" lang="vi">Nhà phát triển</span><span class="t" lang="en">Developer</span></dt><dd>STEAM Studio</dd></div>
-    <div><dt><span class="t" lang="vi">Thể loại</span><span class="t" lang="en">Genre</span></dt><dd><span class="t" lang="vi">Chiến thuật &amp; Hành động</span><span class="t" lang="en">Strategy &amp; Action</span></dd></div>
-    <div><dt><span class="t" lang="vi">Nền tảng</span><span class="t" lang="en">Platform</span></dt><dd>Android · Google Play</dd></div>
-    <div><dt><span class="t" lang="vi">Ngôn ngữ</span><span class="t" lang="en">Languages</span></dt><dd><span class="t" lang="vi">Tiếng Việt, English</span><span class="t" lang="en">Vietnamese, English</span></dd></div>
-    <div><dt><span class="t" lang="vi">Trạng thái</span><span class="t" lang="en">Status</span></dt><dd><span class="t" lang="vi">Đã phát hành</span><span class="t" lang="en">Released</span></dd></div>
-   </dl>
-   <div class="g-legal"><a href="privacy/"><span class="t" lang="vi">Chính sách quyền riêng tư</span><span class="t" lang="en">Privacy policy</span></a><a href="terms/"><span class="t" lang="vi">Điều khoản sử dụng</span><span class="t" lang="en">Terms of use</span></a></div>
-  </aside>
- </div>
-</section>
-
-<section class="sec sec-tight" aria-labelledby="faq-h">
+<section class="sec sec-tight" id="faq" aria-labelledby="faq-h">
  <div class="wrap faq">
-  <h2 id="faq-h"><span class="t" lang="vi">Câu hỏi thường gặp</span><span class="t" lang="en">Frequently asked questions</span></h2>
-  <details class="faq-q"><summary><span class="t" lang="vi">Có chơi được khi không có mạng không?</span><span class="t" lang="en">Can I play it offline?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p class="t" lang="vi">Có. Bạn chơi được khi không có mạng. Khi có mạng, game có thể hiện quảng cáo và kiểm tra bản cập nhật.</p><p class="t" lang="en">Yes. You can play without an internet connection. When you are online, the game can show ads and check for updates.</p></details><details class="faq-q"><summary><span class="t" lang="vi">Bắn Bi: Búng Bi Tuổi Thơ có miễn phí không?</span><span class="t" lang="en">Is Marbles free?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p class="t" lang="vi">Có. Tải miễn phí trên Google Play. Trò chơi có quảng cáo; các gói mua trong ứng dụng (nếu có) đều là tuỳ chọn và được ghi rõ trên trang Google Play.</p><p class="t" lang="en">Yes. It is free to download on Google Play. It shows ads; any in-app purchases are optional and listed on its Google Play page.</p></details><details class="faq-q"><summary><span class="t" lang="vi">Trò chơi hỗ trợ những ngôn ngữ nào?</span><span class="t" lang="en">Which languages does it support?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p class="t" lang="vi">Tiếng Việt, English.</p><p class="t" lang="en">Vietnamese, English.</p></details><details class="faq-q"><summary><span class="t" lang="vi">Chơi trên thiết bị nào?</span><span class="t" lang="en">Which devices can I play on?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p class="t" lang="vi">Điện thoại và máy tính bảng Android, tải từ Google Play. Hiện chưa có bản cho iPhone/iPad hay máy tính.</p><p class="t" lang="en">Android phones and tablets, from Google Play. There is no iPhone, iPad or PC version at the moment.</p></details>
+  <h2 id="faq-h">Frequently asked questions</h2>
+  <details class="faq-q"><summary>Is Marbles free?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Yes. Every mode is free to play with ads. Optional purchases include a one-time Remove Ads pack, a Lifetime VIP pack and coin bags.</p></details><details class="faq-q"><summary>Can I play Marbles offline?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Yes. Adventure, Duels, hole puzzles and the Daily Challenge all work without internet. Ads, reward videos and purchases need a connection.</p></details><details class="faq-q"><summary>Which devices does it run on?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Android phones and tablets with Android 7.0 or newer, through Google Play. There is no iPhone version.</p></details><details class="faq-q"><summary>Do I need an account?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>No. There is no sign-in, and your progress, coins and marbles are saved on your device.</p></details><details class="faq-q"><summary>Which languages does the game support?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>English and Vietnamese. You can switch at any time under Settings, Language.</p></details><details class="faq-q"><summary>Do shooter marbles play differently?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>No. Shooters from the collection only change the look. Power, size and weight change through Adventure upgrades such as Big Shooter, Steel Marble and Iron Thumb.</p></details><details class="faq-q"><summary>How do I unlock the special marbles?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Golden Dragon is for winning the Adventure, Diamond for 90 hole-puzzle stars, Lucky Cat for a 7-day Daily Challenge streak and Rose Gold for beating all 12 rivals.</p></details><details class="faq-q"><summary>What permissions does Marbles use?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Internet and network state for ads, purchases and the update notice, plus vibration for hit feedback. It does not use the camera, microphone, location, contacts or your photos.</p></details>
+  <div class="faq-cta"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.banbi&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Dban-bi" rel="noopener" data-goatcounter-click="play-ban-bi-faq" data-goatcounter-title="Google Play: Marbles"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>Get it on</small>Google Play</span></a></div>
+  <p class="olang"><b>This page in other languages:</b> <a href="../vi/ban-bi/" hreflang="vi" lang="vi">Tiếng Việt</a></p>
  </div>
 </section>
 
 <section class="sec sec-alt">
  <div class="wrap">
-  <div class="sec-h"><h2><span class="t" lang="vi">Có thể bạn cũng thích</span><span class="t" lang="en">You may also like</span></h2><a class="more" href="../#games"><span class="t" lang="vi">Tất cả trò chơi</span><span class="t" lang="en">All games</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-  <div class="grid grid-3"><a class="card" href="../hollowgate/" data-cat="strategy" data-name="hollowgate: tower defense hollowgate: thủ thành">
- <div class="card-img"><img src="../assets/games/hollowgate/feature-en-640.webp" alt="Hollowgate: Tower Defense" width="640" height="312" loading="lazy" decoding="async"><span class="pm"><span class="t" lang="vi">Chiến thuật &amp; Hành động</span><span class="t" lang="en">Strategy &amp; Action</span></span></div>
+  <div class="sec-h"><h2>You may also like</h2><a class="more" href="../#games">All games<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  <div class="grid grid-3"><a class="card" href="../lac-realms/">
+ <div class="card-img"><img src="../assets/games/lac-realms/feature-en-640.webp" alt="Lac Realms: Delta Strategy" width="640" height="312" loading="lazy" decoding="async"><span class="pm">Strategy &amp; Action</span></div>
  <div class="card-body">
-  <div class="card-tx">
-   <h3><span class="t" lang="vi">Hollowgate: Thủ Thành</span><span class="t" lang="en">Hollowgate: Tower Defense</span></h3>
-   <p class="card-tag"><span class="t" lang="vi">Giữ ngọn lửa cuối cùng trước bầy Hollow.</span><span class="t" lang="en">Hold the last light against the Hollow.</span></p>
-  </div>
-  <span class="stamp"><img src="../assets/games/hollowgate/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
- </div>
-</a>
-<a class="card" href="../lac-realms/" data-cat="strategy" data-name="lac realms: delta strategy đất lạc: chiến thuật châu thổ">
- <div class="card-img"><img src="../assets/games/lac-realms/feature-en-640.webp" alt="Lac Realms: Delta Strategy" width="640" height="312" loading="lazy" decoding="async"><span class="pm"><span class="t" lang="vi">Chiến thuật &amp; Hành động</span><span class="t" lang="en">Strategy &amp; Action</span></span></div>
- <div class="card-body">
-  <div class="card-tx">
-   <h3><span class="t" lang="vi">Đất Lạc: Chiến Thuật Châu Thổ</span><span class="t" lang="en">Lac Realms: Delta Strategy</span></h3>
-   <p class="card-tag"><span class="t" lang="vi">Chiến thuật thời gian thực nơi châu thổ thời đồ đồng.</span><span class="t" lang="en">Real-time strategy in a legendary bronze-age delta.</span></p>
-  </div>
+  <div class="card-tx"><h3>Lac Realms: Delta Strategy</h3><p class="card-tag">Real-time strategy in a legendary bronze-age delta.</p></div>
   <span class="stamp"><img src="../assets/games/lac-realms/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
  </div>
 </a>
-<a class="card" href="../chess7d/" data-cat="strategy" data-name="chess 7d: battle chess 3d chess 7d: cờ vua đại chiến 3d">
- <div class="card-img"><img src="../assets/games/chess7d/feature-en-640.webp" alt="Chess 7D: Battle Chess 3D" width="640" height="312" loading="lazy" decoding="async"><span class="pm"><span class="t" lang="vi">Chiến thuật &amp; Hành động</span><span class="t" lang="en">Strategy &amp; Action</span></span></div>
+<a class="card" href="../chess7d/">
+ <div class="card-img"><img src="../assets/games/chess7d/feature-en-640.webp" alt="Chess 7D: Battle Chess 3D" width="640" height="312" loading="lazy" decoding="async"><span class="pm">Strategy &amp; Action</span></div>
  <div class="card-body">
-  <div class="card-tx">
-   <h3><span class="t" lang="vi">Chess 7D: Cờ Vua Đại Chiến 3D</span><span class="t" lang="en">Chess 7D: Battle Chess 3D</span></h3>
-   <p class="card-tag"><span class="t" lang="vi">Mỗi nước ăn quân là một trận đấu điện ảnh 3D.</span><span class="t" lang="en">Every capture is a cinematic 3D duel.</span></p>
-  </div>
+  <div class="card-tx"><h3>Chess 7D: Battle Chess 3D</h3><p class="card-tag">Every capture is a cinematic 3D duel.</p></div>
   <span class="stamp"><img src="../assets/games/chess7d/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+ </div>
+</a>
+<a class="card" href="../cong-lang/">
+ <div class="card-img"><img src="../assets/games/cong-lang/feature-en-640.webp" alt="Village Gate" width="640" height="312" loading="lazy" decoding="async"><span class="pm">Puzzle</span></div>
+ <div class="card-body">
+  <div class="card-tx"><h3>Village Gate</h3><p class="card-tag">A 3D push-the-jar puzzle in Đông Hồ woodblock style.</p></div>
+  <span class="stamp"><img src="../assets/games/cong-lang/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
  </div>
 </a></div>
  </div>
@@ -134,22 +153,22 @@
  <div class="wrap ftr-grid">
   <div class="ftr-brand">
    <a class="brand" href="../"><svg class="mark" viewBox="-14 -10 296 472" aria-hidden="true"><path d="M170 4C192 24 190 52 166 68C151 78 139 88 135 106C112 94 103 70 115 53C128 36 162 30 170 4Z" fill="var(--mk-g,#fdb827)"/><g stroke-linejoin="round"><path d="M14 175L190 106L254 138L254 171L14 264Z" fill="var(--mk-c,#fb664c)" stroke="var(--mk-c,#fb664c)" stroke-width="20"/><path d="M14 275L141 226L254 281L145 323Z" fill="var(--mk-g,#fdb827)" stroke="var(--mk-g,#fdb827)" stroke-width="16"/><path d="M14 366L254 293L254 364L78 436L14 412Z" fill="var(--mk-i,#302859)" stroke="var(--mk-i,#302859)" stroke-width="20"/></g></svg><span class="brand-tx"><b>STEAM</b><i>STUDIO</i></span></a>
-   <p><span class="t" lang="vi">Studio game độc lập. Chúng tôi làm những trò chơi nguyên bản cho mọi lứa tuổi.</span><span class="t" lang="en">An independent game studio making original games for every age.</span></p>
+   <p>An independent game studio making original games for every age.</p>
   </div>
-  <div><h4><span class="t" lang="vi">Trò chơi</span><span class="t" lang="en">Games</span></h4><ul><li><a href="../?cat=strategy#games" data-go-cat="strategy"><span class="t" lang="vi">Chiến thuật &amp; Hành động</span><span class="t" lang="en">Strategy &amp; Action</span></a></li><li><a href="../?cat=puzzle#games" data-go-cat="puzzle"><span class="t" lang="vi">Giải đố</span><span class="t" lang="en">Puzzle</span></a></li><li><a href="../?cat=cozy#games" data-go-cat="cozy"><span class="t" lang="vi">Thư giãn &amp; Mô phỏng</span><span class="t" lang="en">Cozy &amp; Simulation</span></a></li><li><a href="../?cat=learn#games" data-go-cat="learn"><span class="t" lang="vi">Học tập &amp; Gia đình</span><span class="t" lang="en">Learning &amp; Family</span></a></li></ul></div>
-  <div><h4>Studio</h4><ul>
-   <li><a href="../#studio"><span class="t" lang="vi">Về chúng tôi</span><span class="t" lang="en">About us</span></a></li>
-   <li><a href="../#process"><span class="t" lang="vi">Cách chúng tôi làm game</span><span class="t" lang="en">How we make games</span></a></li>
-   <li><a href="../#support"><span class="t" lang="vi">Hỗ trợ người chơi</span><span class="t" lang="en">Player support</span></a></li>
+  <div><h4>Games</h4><ul><li><a href="../lac-realms/">Lac Realms: Delta Strategy</a></li><li><a href="../chess7d/">Chess 7D: Battle Chess 3D</a></li><li><a href="../ban-bi/">Marbles</a></li><li><a href="../cong-lang/">Village Gate</a></li><li><a href="../ran-roi/">Snake Knots</a></li><li><a href="../quan-che/">Sweet Soup Shop</a></li><li><a href="../raindrop-garden/">Raindrop Garden</a></li><li><a href="../rule-garden/">Rule Garden</a></li><li><a href="../#games">All games →</a></li></ul></div>
+  <div><h4>Guides</h4><ul>
+   <li><a href="../guides/">Guides &amp; tips</a></li>
+   <li><a href="../#studio">About us</a></li>
+   <li><a href="../#support">Support</a></li>
   </ul></div>
-  <div><h4><span class="t" lang="vi">Pháp lý</span><span class="t" lang="en">Legal</span></h4><ul>
-   <li><a href="../#legal"><span class="t" lang="vi">Quyền riêng tư & Điều khoản</span><span class="t" lang="en">Privacy & Terms</span></a></li>
+  <div><h4>Legal</h4><ul>
+   <li><a href="../#legal">Privacy policy · Terms of use</a></li>
    <li><a href="../app-ads.txt">app-ads.txt</a></li>
   </ul></div>
  </div>
  <div class="wrap ftr-base">
-  <span>© 2026 STEAM Studio. <span class="t" lang="vi">Bảo lưu mọi quyền.</span><span class="t" lang="en">All rights reserved.</span></span>
-  <span class="muted"><span class="t" lang="vi">Google Play là thương hiệu của Google LLC.</span><span class="t" lang="en">Google Play is a trademark of Google LLC.</span></span>
+  <span>© 2026 STEAM Studio. All rights reserved.</span>
+  <span class="muted">Google Play is a trademark of Google LLC.</span>
  </div>
 </footer>
 <dialog class="lb" id="lb"><button class="lb-x" type="button" aria-label="Close">×</button><button class="lb-p" type="button" aria-label="Previous">‹</button><img alt=""><button class="lb-n" type="button" aria-label="Next">›</button></dialog>
