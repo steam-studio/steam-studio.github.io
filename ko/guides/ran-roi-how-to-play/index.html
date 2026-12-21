@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ko" data-lang="ko" data-fixed-lang>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Snake Knots 하는 법: 뱀 퍼즐 게임 규칙 가이드</title>
+<meta name="description" content="오프라인 뱀 퍼즐 게임 Snake Knots 하는 법. 뱀을 같은 색 굴로 탭해 보내고, 굴을 닫아 길을 만들며, 하트 3개로 별 3개를 얻는 규칙을 설명해요.">
+<meta name="theme-color" content="#f2e8d5">
+<link rel="canonical" href="https://steam-studio.github.io/ko/guides/ran-roi-how-to-play/">
+<link rel="alternate" hreflang="en" href="https://steam-studio.github.io/guides/ran-roi-how-to-play/">
+<link rel="alternate" hreflang="vi" href="https://steam-studio.github.io/vi/guides/ran-roi-how-to-play/">
+<link rel="alternate" hreflang="es" href="https://steam-studio.github.io/es/guides/ran-roi-how-to-play/">
+<link rel="alternate" hreflang="pt-BR" href="https://steam-studio.github.io/pt/guides/ran-roi-how-to-play/">
+<link rel="alternate" hreflang="id" href="https://steam-studio.github.io/id/guides/ran-roi-how-to-play/">
+<link rel="alternate" hreflang="ja" href="https://steam-studio.github.io/ja/guides/ran-roi-how-to-play/">
+<link rel="alternate" hreflang="ko" href="https://steam-studio.github.io/ko/guides/ran-roi-how-to-play/">
+<link rel="alternate" hreflang="de" href="https://steam-studio.github.io/de/guides/ran-roi-how-to-play/">
+<link rel="alternate" hreflang="x-default" href="https://steam-studio.github.io/guides/ran-roi-how-to-play/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="STEAM Studio">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="es_LA">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:title" content="Snake Knots 하는 법: 뱀 퍼즐 게임 규칙 가이드">
+<meta property="og:description" content="오프라인 뱀 퍼즐 게임 Snake Knots 하는 법. 뱀을 같은 색 굴로 탭해 보내고, 굴을 닫아 길을 만들며, 하트 3개로 별 3개를 얻는 규칙을 설명해요.">
+<meta property="og:url" content="https://steam-studio.github.io/ko/guides/ran-roi-how-to-play/">
+<meta property="og:image" content="https://steam-studio.github.io/assets/games/ran-roi/feature-en.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/site.css?v=20261220a">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Snake Knots 하는 법: 뱀 퍼즐 초보자 가이드", "description": "오프라인 뱀 퍼즐 게임 Snake Knots 하는 법. 뱀을 같은 색 굴로 탭해 보내고, 굴을 닫아 길을 만들며, 하트 3개로 별 3개를 얻는 규칙을 설명해요.", "inLanguage": "ko", "datePublished": "2026-12-22", "dateModified": "2026-12-22", "mainEntityOfPage": "https://steam-studio.github.io/ko/guides/ran-roi-how-to-play/", "image": "https://steam-studio.github.io/assets/games/ran-roi/feature-en.webp", "author": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/"}, "publisher": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/", "logo": "https://steam-studio.github.io/assets/apple-touch-icon.png", "sameAs": ["https://play.google.com/store/apps/dev?id=7527133195911276148", "https://www.youtube.com/@IndieDevPicks"]}, "about": {"@type": "VideoGame", "name": "Snake Knots", "url": "https://steam-studio.github.io/ko/ran-roi/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://steam-studio.github.io/"}, {"@type": "ListItem", "position": 2, "name": "가이드", "item": "https://steam-studio.github.io/ko/guides/"}, {"@type": "ListItem", "position": 3, "name": "Snake Knots 하는 법: 뱀 퍼즐 초보자 가이드", "item": "https://steam-studio.github.io/ko/guides/ran-roi-how-to-play/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "잘못된 수를 두면 레벨이 불가능해질 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 색마다 굴이 하나이고 그 색의 뱀 수에 딱 맞는 크기라서, 뱀을 집에 보내면 공간이 늘어날 뿐이에요. 막힌 탭은 하트를 잃게 하지만 판을 바꾸지는 않아요."}}, {"@type": "Question", "name": "플레이하려면 인터넷이 필요한가요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 모든 레벨과 데일리 챌린지는 휴대폰에서 만들어져요. 새 버전을 확인할 때와 선택 광고를 볼 때만 온라인에 연결돼요."}}, {"@type": "Question", "name": "별 3개는 어떻게 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "막힌 탭 없이 레벨을 클리어하면 돼요. 실수했다면 다시 시작을 누르세요. 무료이고 같은 판이 다시 나와요."}}, {"@type": "Question", "name": "얼어붙은 뱀의 숫자는 무슨 뜻인가요?", "acceptedAnswer": {"@type": "Answer", "text": "녹기 전에 몇 마리가 더 집에 들어가야 하는지를 뜻해요. 어느 굴이든 뱀이 들어갈 때마다 줄어들어요."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a><header class="hdr" id="top">
+ <div class="wrap hdr-in">
+  <a class="brand" href="../../../" aria-label="STEAM Studio"><svg class="mark" viewBox="-14 -10 296 472" aria-hidden="true"><path d="M170 4C192 24 190 52 166 68C151 78 139 88 135 106C112 94 103 70 115 53C128 36 162 30 170 4Z" fill="var(--mk-g,#fdb827)"/><g stroke-linejoin="round"><path d="M14 175L190 106L254 138L254 171L14 264Z" fill="var(--mk-c,#fb664c)" stroke="var(--mk-c,#fb664c)" stroke-width="20"/><path d="M14 275L141 226L254 281L145 323Z" fill="var(--mk-g,#fdb827)" stroke="var(--mk-g,#fdb827)" stroke-width="16"/><path d="M14 366L254 293L254 364L78 436L14 412Z" fill="var(--mk-i,#302859)" stroke="var(--mk-i,#302859)" stroke-width="20"/></g></svg><span class="brand-tx"><b>STEAM</b><i>STUDIO</i></span></a>
+  <nav class="nav" id="nav" aria-label="Main">
+   <a href="../../../#games">게임</a>
+   <a href="../../../ko/guides/">가이드</a>
+   <a href="../../../#support">지원</a>
+  </nav>
+  <div class="hdr-r">
+   <details class="ldd"><summary aria-label="언어"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9S14.6 18.4 12 21c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><b>KO</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><ul><li><a href="../../../guides/ran-roi-how-to-play/" hreflang="en" lang="en">English</a></li><li><a href="../../../vi/guides/ran-roi-how-to-play/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../../es/guides/ran-roi-how-to-play/" hreflang="es" lang="es">Español</a></li><li><a href="../../../pt/guides/ran-roi-how-to-play/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../../id/guides/ran-roi-how-to-play/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../../ja/guides/ran-roi-how-to-play/" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../../ko/guides/ran-roi-how-to-play/" hreflang="ko" lang="ko" aria-current="true">한국어</a></li><li><a href="../../../de/guides/ran-roi-how-to-play/" hreflang="de" lang="de">Deutsch</a></li></ul></details>
+   <button class="menu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
+  </div>
+ </div>
+</header>
+<main id="main" class="guide">
+<header class="gd-hero">
+ <div class="wrap gd-in">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">홈</a><span>/</span><a href="../../../ko/guides/">가이드</a><span>/</span><a href="../../../ko/ran-roi/">Snake Knots</a><span>/</span><span aria-current="page">Snake Knots 하는 법: 뱀 퍼즐 초보자 가이드</span></nav>
+  <h1>Snake Knots 하는 법: 뱀 퍼즐 초보자 가이드</h1>
+  <p class="gd-meta"><span>STEAM Studio</span><span>2026년 12월 22일 업데이트</span><span>6분 분량</span></p>
+ </div>
+</header>
+<div class="wrap gd-grid">
+ <article class="gd-body">
+  <p class="gd-lead">Snake Knots는 겉보기엔 간단해요. 알록달록한 뱀이 가득한 판, 숫자가 적힌 둥근 굴 몇 개, 위쪽의 하트 3개가 전부거든요. 그런데 눈치채지 못한 굴에 뱀이 부딪혀 튕겨 나오면 하트가 하나 사라져요. 처음 몇 레벨에서는 짧은 팁으로 규칙을 알려 주지만, 깔끔하게 클리어하는 사고방식은 직접 익혀야 해요.</p><p class="gd-lead">이 가이드는 뱀이 움직이는 방식, 무엇이 길을 막는지, 굴이 닫히는 이유, 레벨 10·14·18에 등장하는 판 구성 요소, 그리고 별·코인·힌트·데일리 챌린지가 어떻게 이어지는지를 만나는 순서대로 설명해요. 다 읽고 나면 탭하기 전에 어떤 일이 일어날지 정확히 알 수 있어요.</p>
+  <div class="quick"><h2>빠른 단계</h2><ol><li>뱀 한 마리를 골라 머리가 향한 방향의 직선을 따라가 보세요.</li><li>그 선이 막힘없이 같은 색 굴에 닿을 때만 탭하세요.</li><li>굴의 숫자를 확인하세요. 0이 되면 굴이 닫혀서 다른 뱀이 지나갈 수 있는 바닥이 돼요.</li><li>막힌 탭은 한 번마다 하트 1개(총 3개)와 별 1개를 잃어요.</li><li>모든 뱀을 보내면 최대 별 3개와 코인을 받고, 코인은 힌트·부활·스킨에 쓸 수 있어요.</li></ol></div>
+  <nav class="toc toc-in" aria-label="목차"><details open><summary>목차<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><ol><li><a href="#s1">규칙은 하나: 모든 뱀은 자기 색의 굴로 돌아가요</a></li><li><a href="#s2">뱀을 막는 것과 실수의 대가</a></li><li><a href="#s3">가득 찬 굴은 닫혀요, 그래서 순서가 중요해요</a></li><li><a href="#s4">새로운 판 구성 요소: 화살표, 사과, 얼어붙은 뱀</a></li><li><a href="#s5">별, 코인, 메달</a></li><li><a href="#s6">힌트, 부활, 다시 시작, 레벨 해금</a></li><li><a href="#s7">데일리 챌린지, 뱀 카드, 스킨</a></li><li><a href="#faq">자주 묻는 질문</a></li></ol></details></nav>
+  <section id="s1"><h2>규칙은 하나: 모든 뱀은 자기 색의 굴로 돌아가요</h2><p>판 위의 뱀은 저마다 색이 있고, 색마다 굴이 정확히 하나씩 있어요. 굴에 적힌 숫자는 그 색의 뱀이 아직 몇 마리 더 들어가야 하는지를 뜻해요. 판이 빌 때까지 모든 뱀을 집으로 보내는 것이 목표예요.</p><p>뱀은 언제나 머리가 향한 방향으로 움직여요. 탭하면 머리가 곧게 앞으로 미끄러지고 몸이 뒤따르며, 꼬리는 원래 덮고 있던 칸에서 벗어나요. 그 선이 같은 색의 굴로 곧장 이어지면 뱀이 퐁 소리와 함께 안으로 들어가고, 굴의 숫자가 하나 줄어요.</p><figure class="fig-p"><img src="../../../assets/games/ran-roi/shot-en-2.webp" alt="Snake Knots 레벨 12: 어두운 판 위의 색색 뱀, 숫자 굴, 화살표 타일" width="506" height="900" loading="lazy" decoding="async"><figcaption>Snake Knots 레벨 12: 어두운 판 위의 색색 뱀, 숫자 굴, 화살표 타일</figcaption></figure></section><section id="s2"><h2>뱀을 막는 것과 실수의 대가</h2><p>판의 가장자리는 벽이라서 뱀이 판 밖으로 나갈 수 없어요. 길을 막는 것은 세 가지예요. 벽, 다른 뱀의 몸, 그리고 다른 색의 열린 굴이에요. 경로가 자기 몸으로 되돌아오면 뱀이 스스로를 막기도 해요.</p><p>막힌 뱀을 탭하면 장애물에 부딪힐 때까지 미끄러졌다가 원래 자리로 튕겨 돌아와요. 판이 흔들리고 하트가 하나 줄어요. 레벨마다 하트는 3개예요. 모두 잃으면 레벨이 끝나고, 무료로 다시 하거나 80코인으로 하트 1개를 받고 부활할 수 있어요.</p><ul><li>판 가장자리의 벽: 막힘</li><li>다른 뱀의 몸: 막힘</li><li>다른 색의 열린 굴: 막힘</li><li>같은 색의 굴: 뱀이 집으로 들어감</li><li>닫힌 굴, 사과, 화살표 타일: 뱀이 그 위를 지나감</li></ul></section><aside class="gcta"><span class="stamp"><img src="../../../assets/games/ran-roi/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+<div><b>Snake Knots</b><span>뱀을 탭해 같은 색 굴로 보내요. 오프라인으로 즐기는 퍼즐.</span></div><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.ranroi&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Dran-roi" rel="noopener" data-goatcounter-click="play-ran-roi-guide" data-goatcounter-title="Google Play: Snake Knots"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>다운로드</small>Google Play</span></a></aside><section id="s3"><h2>가득 찬 굴은 닫혀요, 그래서 순서가 중요해요</h2><p>굴의 숫자가 0이 되면 굴이 닫혀서 평범한 바닥이 돼요. 그 뒤로는 어떤 뱀이든 그 위를 곧장 지나갈 수 있어요. 이것이 이 퍼즐의 핵심이에요. 오늘 빨간 뱀을 막고 있는 굴도, 자기 색이 모두 들어가는 순간 더는 막지 않아요.</p><p>그래서 움직일 수 있는 뱀만 찾으면 안 돼요. 다른 뱀의 길을 막고 있는 굴, 그리고 그 굴을 채울 수 있는 뱀을 찾아야 해요. 그것들을 먼저 보내면 나머지 판이 열려요. 게임은 레벨 3에서 가득 찬 굴이 닫혀 다른 뱀이 지나갈 수 있다는 팁으로 이 개념을 알려 줘요.</p><p>한 가지 규칙이 게임을 공정하게 만들어요. 색마다 굴이 하나뿐이고 그 색의 뱀 수만큼 정확히 들어가기 때문에, 뱀을 집에 보내면 공간이 늘어날 뿐이에요. 레벨이 꼬여서 막히는 일은 없어요. 막혔다면 이전 수 때문이 아니라 움직일 수 있는 뱀을 아직 못 찾은 거예요.</p><figure class="fig-p"><img src="../../../assets/games/ran-roi/shot-en-3.webp" alt="Snake Knots 보스 레벨 30: 화살표 타일, 사과, 숫자가 적힌 얼어붙은 뱀" width="506" height="900" loading="lazy" decoding="async"><figcaption>Snake Knots 보스 레벨 30: 화살표 타일, 사과, 숫자가 적힌 얼어붙은 뱀</figcaption></figure></section><section id="s4"><h2>새로운 판 구성 요소: 화살표, 사과, 얼어붙은 뱀</h2><p>첫 레벨들은 작은 판에 2가지 색만 나와요. 레벨 4부터 3가지 색, 레벨 10부터 4가지, 레벨 20부터 5가지, 레벨 40부터 6가지 색이 나와요. 판은 커지고, 뱀은 최대 7칸까지 길어지며, 처음부터 막혀 있는 뱀도 늘어나요.</p><p>진행하면서 세 가지 요소가 추가되고, 처음 나올 때 한 줄 팁으로 알려 줘요.</p><ul><li>레벨 10, 화살표 타일: 뱀의 머리가 화살표를 지나면 화살표 방향으로 몸을 틀어 계속 나아가요.</li><li>레벨 14, 사과: 집으로 가는 길에 사과 위를 지나면 먹고 추가로 5코인을 얻어요. 사과는 길을 막지 않아요.</li><li>레벨 18, 얼어붙은 뱀: 머리에 숫자가 적힌 얼음 뱀은 아직 움직일 수 없어요. 어떤 뱀이든 집에 들어갈 때마다 숫자가 줄고, 0이 되면 녹아요. 얼어 있을 때 탭해도 하트는 줄지 않아요.</li><li>5번째 레벨마다 하드 레벨이에요. 처음부터 막힌 뱀이 더 많아요.</li><li>10번째 레벨마다 보스 레벨이에요. 판이 더 세로로 길고 코인이 2배예요.</li></ul></section><section id="s5"><h2>별, 코인, 메달</h2><p>별은 오직 실수 횟수로만 정해져요. 막힌 탭 없이 클리어하면 별 3개, 한 번이면 별 2개, 두 번 이상이면 별 1개예요. 승리 화면에는 그에 맞춰 NICE!, GREAT!, AWESOME!이 표시돼요.</p><p>승리할 때마다 20코인에 별 하나당 10코인이 더해져 30~50코인을 받고, 먹은 사과 하나마다 5코인이 추가돼요. 보스 레벨은 전체 금액이 2배예요. 최고 기록은 레벨 지도에 동메달, 은메달, 금메달로 표시되고, 클리어한 레벨은 지도에서 언제든 다시 해서 기록을 올릴 수 있어요.</p><figure class="fig-p"><img src="../../../assets/games/ran-roi/shot-en-4.webp" alt="Snake Knots 승리 화면: 금색 별 3개와 AWESOME 문구" width="506" height="900" loading="lazy" decoding="async"><figcaption>Snake Knots 승리 화면: 금색 별 3개와 AWESOME 문구</figcaption></figure></section><section id="s6"><h2>힌트, 부활, 다시 시작, 레벨 해금</h2><p>힌트 버튼을 누르면 길이 열려 있는 뱀 한 마리가 약 4초 동안 빛나요. 처음에는 무료 힌트 3개가 있어요. 그 뒤로는 힌트 하나에 60코인이에요. 옆에 있는 둥근 다시 시작 버튼은 하트를 가득 채우고 같은 판을 무료로 다시 불러와요.</p><p>레벨이 계속 안 풀리면 지도에서 150코인으로 다음 레벨을 해금할 수 있어요. 진행 상황 바로 다음 레벨만 이렇게 해금할 수 있어요. 게임을 시작할 때 코인이 100개라서, 실수 없이 몇 번 이기면 건너뛸 코인이 모여요.</p></section><section id="s7"><h2>데일리 챌린지, 뱀 카드, 스킨</h2><p>홈 화면의 데일리 챌린지 버튼을 누르면 하루에 새 판 하나가 열려요. 레벨 36과 같은 설정으로, 5가지 색에 화살표, 사과, 얼어붙은 뱀이 나와요. 매일 첫 클리어에 보너스 100코인을 받고, 연속으로 클리어하면 버튼에 연속 기록이 표시돼요.</p><p>10번째 레벨마다 클리어하면 컬렉션에 뱀 카드가 한 장 추가돼요. 레벨 10의 Sleepy Snake부터 레벨 240의 Lucky Snake까지 모두 24장이에요. 코인으로 스킨도 살 수 있어요. 색 세트 5종(Classic, Cotton Candy, Neon, Jewels, Lunar New Year)과 패턴 5종(Polka Dots, Plain, Stripes, Dragon Scales, Stars)이 있어요. 모든 색 세트는 확실히 구분되는 8가지 색을 유지해서 뱀과 굴을 맞추기 쉬워요.</p><figure class="fig-p"><img src="../../../assets/games/ran-roi/shot-en-5.webp" alt="Snake Knots 스킨 화면: Classic, Cotton Candy, Neon, Jewels, Lunar New Year 색 세트" width="506" height="900" loading="lazy" decoding="async"><figcaption>Snake Knots 스킨 화면: Classic, Cotton Candy, Neon, Jewels, Lunar New Year 색 세트</figcaption></figure></section>
+  <section id="faq"><h2>자주 묻는 질문</h2><details class="faq-q"><summary>잘못된 수를 두면 레벨이 불가능해질 수 있나요?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>아니요. 색마다 굴이 하나이고 그 색의 뱀 수에 딱 맞는 크기라서, 뱀을 집에 보내면 공간이 늘어날 뿐이에요. 막힌 탭은 하트를 잃게 하지만 판을 바꾸지는 않아요.</p></details><details class="faq-q"><summary>플레이하려면 인터넷이 필요한가요?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>아니요. 모든 레벨과 데일리 챌린지는 휴대폰에서 만들어져요. 새 버전을 확인할 때와 선택 광고를 볼 때만 온라인에 연결돼요.</p></details><details class="faq-q"><summary>별 3개는 어떻게 받나요?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>막힌 탭 없이 레벨을 클리어하면 돼요. 실수했다면 다시 시작을 누르세요. 무료이고 같은 판이 다시 나와요.</p></details><details class="faq-q"><summary>얼어붙은 뱀의 숫자는 무슨 뜻인가요?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>녹기 전에 몇 마리가 더 집에 들어가야 하는지를 뜻해요. 어느 굴이든 뱀이 들어갈 때마다 줄어들어요.</p></details></section>
+ </article>
+ <aside class="gd-side">
+  <a class="gd-game" href="../../../ko/ran-roi/"><img src="../../../assets/games/ran-roi/feature-en-640.webp" alt="Snake Knots" width="640" height="312" loading="lazy" decoding="async"><b>Snake Knots</b><span>뱀을 탭해 같은 색 굴로 보내요. 오프라인으로 즐기는 퍼즐.</span></a>
+  <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.ranroi&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Dran-roi" rel="noopener" data-goatcounter-click="play-ran-roi-guide-side" data-goatcounter-title="Google Play: Snake Knots"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>다운로드</small>Google Play</span></a>
+  <div class="gd-rel"><h3>다른 가이드</h3><ul><li><a href="../../../ko/guides/ran-roi-tips/">Snake Knots 공략: 모든 판을 별 3개로 클리어하는 10가지 방법</a></li><li><a href="../../../ko/guides/lac-realms-how-to-play/">Lac Realms 하는 법: 오프라인 RTS 초보자 가이드</a></li><li><a href="../../../ko/guides/lac-realms-tips/">Lac Realms 팁: 모든 웨이브를 막고 별 30개 모으기</a></li><li><a href="../../../ko/guides/ban-bi-how-to-play/">Marbles 구슬치기 방법: 규칙, 조작, 모든 모드</a></li><li><a href="../../../ko/guides/ban-bi-tips/">Marbles 공략: Duel, Holes, Adventure에서 더 많이 이기는 법</a></li><li><a href="../../../ko/guides/cong-lang-how-to-play/">마을 대문 하는 법: 초보자 가이드</a></li></ul></div>
+ </aside>
+</div>
+<section class="sec sec-alt"><div class="wrap gp-band gp-band-end">
+ <span class="stamp"><img src="../../../assets/games/ran-roi/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+ <div><h2>Snake Knots, 지금 플레이해 보세요</h2><p>Android 휴대폰과 태블릿용, Google Play에서 무료.</p></div>
+ <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.ranroi&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Dran-roi" rel="noopener" data-goatcounter-click="play-ran-roi-guide-end" data-goatcounter-title="Google Play: Snake Knots"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>다운로드</small>Google Play</span></a>
+</div></section>
+</main>
+<footer class="ftr">
+ <div class="wrap ftr-grid">
+  <div class="ftr-brand">
+   <a class="brand" href="../../../"><svg class="mark" viewBox="-14 -10 296 472" aria-hidden="true"><path d="M170 4C192 24 190 52 166 68C151 78 139 88 135 106C112 94 103 70 115 53C128 36 162 30 170 4Z" fill="var(--mk-g,#fdb827)"/><g stroke-linejoin="round"><path d="M14 175L190 106L254 138L254 171L14 264Z" fill="var(--mk-c,#fb664c)" stroke="var(--mk-c,#fb664c)" stroke-width="20"/><path d="M14 275L141 226L254 281L145 323Z" fill="var(--mk-g,#fdb827)" stroke="var(--mk-g,#fdb827)" stroke-width="16"/><path d="M14 366L254 293L254 364L78 436L14 412Z" fill="var(--mk-i,#302859)" stroke="var(--mk-i,#302859)" stroke-width="20"/></g></svg><span class="brand-tx"><b>STEAM</b><i>STUDIO</i></span></a>
+   <p>모든 연령을 위한 오리지널 게임을 만드는 인디 스튜디오.</p>
+  </div>
+  <div><h4>게임</h4><ul><li><a href="../../../hollowgate/">Hollowgate: Tower Defense</a></li><li><a href="../../../lac-realms/">Lac Realms: Delta Strategy</a></li><li><a href="../../../ko/chess7d/">Chess 7D: 3D 체스 오프라인</a></li><li><a href="../../../ban-bi/">Marbles</a></li><li><a href="../../../cong-lang/">Village Gate</a></li><li><a href="../../../ko/ran-roi/">Snake Knots</a></li><li><a href="../../../ko/quan-che/">디저트 가게: 정렬 퍼즐</a></li><li><a href="../../../raindrop-garden/">Raindrop Garden</a></li><li><a href="../../../#games">모든 게임 →</a></li></ul></div>
+  <div><h4>가이드</h4><ul>
+   <li><a href="../../../ko/guides/">가이드 &amp; 팁</a></li>
+   <li><a href="../../../#studio">스튜디오 소개</a></li>
+   <li><a href="../../../#support">지원</a></li>
+  </ul></div>
+  <div><h4>법적 고지</h4><ul>
+   <li><a href="../../../#legal">개인정보처리방침 · 이용약관</a></li>
+   <li><a href="../../../app-ads.txt">app-ads.txt</a></li>
+  </ul></div>
+ </div>
+ <div class="wrap ftr-base">
+  <span>© 2026 STEAM Studio. All rights reserved.</span>
+  <span class="muted">Google Play는 Google LLC의 상표입니다.</span>
+ </div>
+</footer>
+<dialog class="lb" id="lb"><button class="lb-x" type="button" aria-label="Close">×</button><button class="lb-p" type="button" aria-label="Previous">‹</button><img alt=""><button class="lb-n" type="button" aria-label="Next">›</button></dialog>
+<script src="../../../assets/site.js?v=20261220a" defer></script>
+<script data-goatcounter="https://steamstudio.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>

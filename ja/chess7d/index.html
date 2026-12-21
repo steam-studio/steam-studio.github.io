@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ja" data-lang="ja" data-fixed-lang>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>3Dチェス オフライン｜Chess 7D CPU対戦・2人対戦</title>
+<meta name="description" content="オフラインで遊べる3Dチェス「Chess 7D」。駒を取るたびに騎士の決闘が始まります。CPUの武将5人、5つの門を越えるキャンペーン、1台での2人対戦に対応しています。">
+<meta name="theme-color" content="#f2e8d5">
+<link rel="canonical" href="https://steam-studio.github.io/ja/chess7d/">
+<link rel="alternate" hreflang="en" href="https://steam-studio.github.io/chess7d/">
+<link rel="alternate" hreflang="vi" href="https://steam-studio.github.io/vi/chess7d/">
+<link rel="alternate" hreflang="es" href="https://steam-studio.github.io/es/chess7d/">
+<link rel="alternate" hreflang="pt-BR" href="https://steam-studio.github.io/pt/chess7d/">
+<link rel="alternate" hreflang="id" href="https://steam-studio.github.io/id/chess7d/">
+<link rel="alternate" hreflang="ja" href="https://steam-studio.github.io/ja/chess7d/">
+<link rel="alternate" hreflang="ko" href="https://steam-studio.github.io/ko/chess7d/">
+<link rel="alternate" hreflang="de" href="https://steam-studio.github.io/de/chess7d/">
+<link rel="alternate" hreflang="fr" href="https://steam-studio.github.io/fr/chess7d/">
+<link rel="alternate" hreflang="x-default" href="https://steam-studio.github.io/chess7d/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="STEAM Studio">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="es_LA">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:title" content="3Dチェス オフライン｜Chess 7D CPU対戦・2人対戦">
+<meta property="og:description" content="オフラインで遊べる3Dチェス「Chess 7D」。駒を取るたびに騎士の決闘が始まります。CPUの武将5人、5つの門を越えるキャンペーン、1台での2人対戦に対応しています。">
+<meta property="og:url" content="https://steam-studio.github.io/ja/chess7d/">
+<meta property="og:image" content="https://steam-studio.github.io/assets/games/chess7d/feature-en.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css?v=20261220a">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "@id": "https://steam-studio.github.io/ja/chess7d/#app", "name": "Chess 7D：オフライン3Dチェス", "url": "https://steam-studio.github.io/ja/chess7d/", "description": "オフラインで遊べる3Dチェス「Chess 7D」。駒を取るたびに騎士の決闘が始まります。CPUの武将5人、5つの門を越えるキャンペーン、1台での2人対戦に対応しています。", "inLanguage": "ja", "operatingSystem": "Android 7.0+", "applicationCategory": "GameApplication", "image": "https://steam-studio.github.io/assets/games/chess7d/feature-en.webp", "screenshot": ["https://steam-studio.github.io/assets/games/chess7d/shot-en-1.webp", "https://steam-studio.github.io/assets/games/chess7d/shot-en-2.webp", "https://steam-studio.github.io/assets/games/chess7d/shot-en-3.webp", "https://steam-studio.github.io/assets/games/chess7d/shot-en-4.webp", "https://steam-studio.github.io/assets/games/chess7d/shot-en-5.webp"], "downloadUrl": "https://play.google.com/store/apps/details?id=com.steamstudio.chess7d", "installUrl": "https://play.google.com/store/apps/details?id=com.steamstudio.chess7d", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "description": "Free download with optional in-app purchases"}, "author": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/"}, "publisher": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/", "logo": "https://steam-studio.github.io/assets/apple-touch-icon.png", "sameAs": ["https://play.google.com/store/apps/dev?id=7527133195911276148", "https://www.youtube.com/@IndieDevPicks"]}, "alternateName": "Chess 7D: Battle Chess 3D", "gamePlatform": "Android", "genre": "Strategy & Action"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://steam-studio.github.io/"}, {"@type": "ListItem", "position": 2, "name": "ゲーム", "item": "https://steam-studio.github.io/#games"}, {"@type": "ListItem", "position": 3, "name": "Chess 7D：オフライン3Dチェス", "item": "https://steam-studio.github.io/ja/chess7d/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Chess 7Dはオフラインで遊べますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。キャンペーン、5人の武将、2 Playersのすべてがネット接続なしで遊べます。通信を使うのは広告、アップデートのお知らせ、購入のときだけです。"}}, {"@type": "Question", "name": "CPUはどれくらい強いですか？", "acceptedAnswer": {"@type": "Answer", "text": "相手は5人で、Red Fox（星1）からEmperor Blackflame（星5）までです。下位の武将はわざとミスをしますが、Emperor Blackflameはいちばん長く考え、わざとのミスはしません。"}}, {"@type": "Question", "name": "1台のスマホで2人対戦できますか？", "acceptedAnswer": {"@type": "Answer", "text": "できます。ホーム画面で「2 Players」を選ぶと、白と黒が同じ端末で交互に指します。"}}, {"@type": "Question", "name": "バトル演出は飛ばしたりオフにしたりできますか？", "acceptedAnswer": {"@type": "Answer", "text": "できます。決闘中に画面をタップすると飛ばせます。SettingsでBattleをQuickかOffにすることもできます。チェスのルールは変わりません。"}}, {"@type": "Question", "name": "Chess 7Dは無料ですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい、基本プレイ無料で広告があります。Remove Ads、King Pack、Starter Packは任意の買い切り購入で、再インストール後に復元できます。"}}, {"@type": "Question", "name": "HintとUndoはどう使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "Hintは1日3回、Undoは1局3回使えます。使い切ったら任意の短い動画で3回分追加でき、King Packなら両方とも無制限です。"}}, {"@type": "Question", "name": "日本語に対応していますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。ゲーム内の言語は英語とベトナム語です。スマホの言語がベトナム語以外なら英語で表示されます。"}}, {"@type": "Question", "name": "どの端末で遊べますか？", "acceptedAnswer": {"@type": "Answer", "text": "Android 7.0以降のAndroid端末で、Google Playから入手できます。iOS版はなく、プレイにアカウントは不要です。"}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a><header class="hdr" id="top">
+ <div class="wrap hdr-in">
+  <a class="brand" href="../../" aria-label="STEAM Studio"><svg class="mark" viewBox="-14 -10 296 472" aria-hidden="true"><path d="M170 4C192 24 190 52 166 68C151 78 139 88 135 106C112 94 103 70 115 53C128 36 162 30 170 4Z" fill="var(--mk-g,#fdb827)"/><g stroke-linejoin="round"><path d="M14 175L190 106L254 138L254 171L14 264Z" fill="var(--mk-c,#fb664c)" stroke="var(--mk-c,#fb664c)" stroke-width="20"/><path d="M14 275L141 226L254 281L145 323Z" fill="var(--mk-g,#fdb827)" stroke="var(--mk-g,#fdb827)" stroke-width="16"/><path d="M14 366L254 293L254 364L78 436L14 412Z" fill="var(--mk-i,#302859)" stroke="var(--mk-i,#302859)" stroke-width="20"/></g></svg><span class="brand-tx"><b>STEAM</b><i>STUDIO</i></span></a>
+  <nav class="nav" id="nav" aria-label="Main">
+   <a href="../../#games">ゲーム</a>
+   <a href="../../ja/guides/">攻略ガイド</a>
+   <a href="../../#support">サポート</a>
+  </nav>
+  <div class="hdr-r">
+   <details class="ldd"><summary aria-label="言語"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9S14.6 18.4 12 21c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><b>JA</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><ul><li><a href="../../chess7d/" hreflang="en" lang="en">English</a></li><li><a href="../../vi/chess7d/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../es/chess7d/" hreflang="es" lang="es">Español</a></li><li><a href="../../pt/chess7d/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../id/chess7d/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../ja/chess7d/" hreflang="ja" lang="ja" aria-current="true">日本語</a></li><li><a href="../../ko/chess7d/" hreflang="ko" lang="ko">한국어</a></li><li><a href="../../de/chess7d/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../fr/chess7d/" hreflang="fr" lang="fr">Français</a></li></ul></details>
+   <button class="menu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
+  </div>
+ </div>
+</header>
+<main id="main" class="game gp">
+<section class="g-hero">
+ <div class="g-bg" style="background-image:url('../../assets/games/chess7d/feature-en-640.webp')" aria-hidden="true"></div>
+ <div class="wrap g-hero-in">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">ホーム</a><span>/</span><a href="../../#games">ゲーム</a><span>/</span><span aria-current="page">Chess 7D：オフライン3Dチェス</span></nav>
+  <div class="g-head">
+   <span class="stamp stamp-lg"><img src="../../assets/games/chess7d/icon.webp" alt="Chess 7D：オフライン3Dチェス" width="128" height="128" class="g-ic" fetchpriority="high"></span>
+   <div>
+    <div class="chips"><span class="chip">ストラテジー・アクション</span><span class="chip">Android</span><span class="chip chip-live">配信中</span><span class="chip chip-rate" data-rating-for="com.steamstudio.chess7d" data-tpl="Google Play で {r}★" hidden></span></div>
+    <p class="g-name">Chess 7D：オフライン3Dチェス</p>
+    <h1>駒を取るたびに決闘が始まる、オフライン3Dチェス</h1>
+    <p class="g-tag">Chess 7Dは、3Dの戦場で指す本格ルールのチェスです。駒はすべて鎧をまとった中世の戦士で、駒を取るたびに短い映画のような決闘が入ってから対局が続きます。5段階のCPU、5つの門を進むキャンペーン、友だちとの1台2人対戦を、アカウントなし・通信なしで楽しめます。</p>
+   </div>
+  </div>
+  <div class="g-cta"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.chess7d&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Dchess7d" rel="noopener" data-goatcounter-click="play-chess7d-hero" data-goatcounter-title="Google Play: Chess 7D: Battle Chess 3D"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>ダウンロード</small>Google Play</span></a></div>
+ </div>
+ <div class="wrap"><div class="g-feature"><span class="tape t1"></span><span class="tape t2"></span><img src="../../assets/games/chess7d/feature-en.webp" alt="Chess 7D：オフライン3Dチェス" width="1024" height="500" class="g-feat-img" fetchpriority="high"></div></div>
+</section>
+
+<div class="wrap gp-grid">
+<aside class="toc" aria-label="このページの内容"><details open><summary>このページの内容<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><ol><li><a href="#how">遊び方</a></li><li><a href="#shots">スクリーンショット</a></li><li><a href="#features">主な特徴</a></li><li><a href="#tips">攻略のコツ</a></li><li><a href="#money">料金とアプリ内課金</a></li><li><a href="#req">動作環境と配信状況</a></li><li><a href="#guides">攻略ガイド</a></li><li><a href="#faq">よくある質問</a></li></ol></details></aside>
+<div class="gp-main">
+
+<section class="gp-sec" id="how" aria-labelledby="how-h">
+ <h2 id="how-h">遊び方</h2>
+ <ol class="steps steps-in"><li><span class="step-n">01</span><h3>モードを選ぶ</h3><p>キャンペーン「Legend of the Golden Relic」を始めるか、星1〜5の武将5人から1人を選んで挑戦します。「2 Players」なら1台のスマホを2人で使って対戦できます。</p></li><li><span class="step-n">02</span><h3>タップで動かす</h3><p>自分の戦士をタップすると、動けるマスに点が表示され、取れる敵の駒には輪が付きます。印の付いたマスをタップすれば移動します。</p></li><li><span class="step-n">03</span><h3>決闘に勝ち、対局に勝つ</h3><p>駒を取るたびに3Dの決闘が始まり、最後まで見ることも、タップで飛ばすこともできます。相手のキングをチェックメイトすれば勝ち。チェック、ステイルメイト、ルール上の引き分けはすべて自動で判定されます。</p></li></ol>
+</section>
+
+<section class="gp-sec" id="shots" aria-labelledby="shots-h">
+ <h2 id="shots-h">スクリーンショット</h2>
+ <div class="gallery"><button type="button" class="shot" data-full="../../assets/games/chess7d/shot-en-1.webp"><img src="../../assets/games/chess7d/shot-en-1.webp" alt="Chess 7D：オフライン3Dチェス – スクリーンショット 1" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../../assets/games/chess7d/shot-en-2.webp"><img src="../../assets/games/chess7d/shot-en-2.webp" alt="Chess 7D：オフライン3Dチェス – スクリーンショット 2" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../../assets/games/chess7d/shot-en-3.webp"><img src="../../assets/games/chess7d/shot-en-3.webp" alt="Chess 7D：オフライン3Dチェス – スクリーンショット 3" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../../assets/games/chess7d/shot-en-4.webp"><img src="../../assets/games/chess7d/shot-en-4.webp" alt="Chess 7D：オフライン3Dチェス – スクリーンショット 4" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../../assets/games/chess7d/shot-en-5.webp"><img src="../../assets/games/chess7d/shot-en-5.webp" alt="Chess 7D：オフライン3Dチェス – スクリーンショット 5" width="506" height="900" loading="lazy" decoding="async"></button></div>
+ 
+</section>
+
+<section class="gp-sec" id="features" aria-labelledby="feat-h">
+ <h2 id="feat-h">主な特徴</h2>
+ <div class="pillars feats"><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>駒を取れば3Dの決闘</h3><p>槍と盾の歩兵、騎馬の騎士、戦う司祭、塔の衛兵、剣を持つクイーン、冠をいただくキングが突進し、打ち合い、とどめの一撃を放ちます。取られた駒は煙と星になって消え、流血表現はありません。</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>倒すべき5人の武将</h3><p>Red Fox、Marquis Flamehoof、The Frost General、The Red Sand Warlord、Emperor Blackflameの5人で、強さは星1〜5です。それぞれ軍の色と紋章が違い、勝ったときと負けたときのセリフがあります。</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>キャンペーン「Legend of the Golden Relic」</h3><p>Azure GateからCrimson Throne Gateまで、5つの門を越えていきます。門ごとにアリーナと天候が変わります。各門でメダルを獲得し、最後にGolden Relic、Crown、Knighthoodが手に入ります。</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>名前の「7」は7つのアリーナ</h3><p>Chess 7Dの7は7つのアリーナのことです。Sunset Fortress、Ancient Battlefield、Castle Courtyard、Sunset Meadow、Frozen Citadel、Red Rock Desert、Crimson Throneがあり、ドラッグでカメラを回し、ピンチでズームできます。</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>本格的なチェスのルール</h3><p>キャスリング、アンパッサン、クイーン・ルーク・ビショップ・ナイトへのプロモーション、チェック、ステイルメイト、50手ルール、同一局面3回、戦力不足による引き分けまで対応しています。途中の対局は自動で保存されます。</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>自分のペースで</h3><p>バトル演出はCinematic、Quick、Off、グラフィックはSmoothとBeautifulから選べます。Hintはおすすめの一手を青く示し、Undoで直前の手を取り消せます。</p></div></div>
+</section>
+
+<section class="gp-sec" id="tips" aria-labelledby="tips-h">
+ <h2 id="tips-h">攻略のコツ</h2>
+ <ol class="tips"><li>CPU戦でUndoを1回使うと、自分の手とCPUの応手がまとめて戻り、ミスする前の自分の手番にそのまま戻れます。</li><li>無料のHintは1日3回、無料のUndoは1局3回です。動画で増やしたHintは翌日に持ち越せますが、Undoは新しい対局ごとに3回に戻ります。</li><li>Red FoxとMarquis Flamehoofは、わざと弱い手を選ぶことがあります。The Frost General以降の武将に挑む前に、この2人で序盤の定跡を練習しましょう。</li><li>キャンペーンで次の門が開くのは勝ったときだけです。ステイルメイトなどの引き分けは「Try again」になるので、大きく優勢なときは、メイトできるまで相手のキングに必ず指せる手を残しておきましょう。</li><li>カメラを回しすぎたら、盤の外の何もない所をダブルタップすると標準の視点に戻ります。テンポよく指したいときはBattleをQuickかOffにしましょう。</li></ol>
+</section>
+
+<section class="gp-band" aria-label="Google Play">
+ <span class="stamp"><img src="../../assets/games/chess7d/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+ <div><h2>Chess 7D：オフライン3Dチェスをプレイしよう</h2><p>Android のスマートフォン・タブレット向けに Google Play で無料配信中。</p></div>
+ <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.chess7d&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Dchess7d" rel="noopener" data-goatcounter-click="play-chess7d-mid" data-goatcounter-title="Google Play: Chess 7D: Battle Chess 3D"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>ダウンロード</small>Google Play</span></a>
+</section>
+
+<section class="gp-sec" id="money" aria-labelledby="money-h">
+ <h2 id="money-h">料金とアプリ内課金</h2>
+ <div class="money"><div class="money-c money-free"><h3>基本プレイ無料</h3><p>すべてのモード、武将、アリーナ、キャンペーン全編を無料で遊べます。バナー広告と対局の合間の広告が表示されます。リワード動画は常に任意で、1本見るごとにHintかUndoが3回分増えます。</p></div><div class="money-c"><h3>任意の買い切りパック</h3><p>Remove Adsはバナーと対局間の広告をオフにします。King Packはさらに、HintとUndoが無制限になり、金の鎧の軍団Golden Guardも付きます。新規プレイヤーには最初の72時間だけStarter Pack（Hint 30回とGolden Guard）が表示されます。購入は復元できます。</p></div></div>
+</section>
+
+<section class="gp-sec" id="req" aria-labelledby="req-h">
+ <h2 id="req-h">動作環境と配信状況</h2>
+ <div class="g-info"><dl><div><dt>開発</dt><dd>STEAM Studio</dd></div><div><dt>ジャンル</dt><dd>ストラテジー・アクション</dd></div><div><dt>プラットフォーム</dt><dd>Android 7.0 以上</dd></div><div><dt>対応言語</dt><dd>英語、ベトナム語</dd></div><div><dt>インターネット</dt><dd>完全オフラインでプレイ可能</dd></div><div><dt>広告</dt><dd>広告あり</dd></div><div><dt>アプリ内課金</dt><dd>Optional one-time packs: Remove Ads; King Pack (no ads, unlimited hints and undos, Golden Guard army); Starter Pack (30 hints and the Golden Guard army, sold only in a new player&#x27;s first 72 hours)</dd></div><div><dt>アカウント</dt><dd>不要</dd></div><div><dt>権限</dt><dd>インターネット（広告、広告頻度の設定、アップデートのお知らせ、購入）, ネットワーク状態（広告を読み込む前に接続を確認）, バイブレーション（決闘で戦士が攻撃したときの短い振動）</dd></div><div><dt>使用しない権限</dt><dd>カメラ, マイク, 写真, 連絡先, 位置情報</dd></div><div><dt>配信地域</dt><dd>Google Play(ベトナムを除く多くの国)</dd></div></dl><div class="g-legal"><a href="../../chess7d/privacy/">プライバシーポリシー</a><a href="../../chess7d/terms/">利用規約</a></div></div>
+</section>
+</div>
+</div>
+
+<section class="sec sec-tight" id="guides" aria-labelledby="guides-h">
+ <div class="wrap">
+  <div class="sec-h"><h2 id="guides-h">Chess 7D：オフライン3Dチェス のガイド</h2></div>
+  <div class="gcards"><a class="gcard" href="../../guides/chess7d-how-to-play/" hreflang=en><span class="gcard-k"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.8.6 1.1 1.4 1.1 2.2h5c0-.8.3-1.6 1.1-2.2A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>約6分で読めます</span><h3>How to play chess in Chess 7D: a beginner&#x27;s guide</h3><p>Learn how to play chess in Chess 7D: how each warrior moves, check and checkmate, castling and promotion, the 5 lords and the controls for the 3D board.</p><span class="more">ガイドを読む<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="gcard" href="../../guides/chess7d-tips/" hreflang=en><span class="gcard-k"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.8.6 1.1 1.4 1.1 2.2h5c0-.8.3-1.6 1.1-2.2A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>約7分で読めます</span><h3>How to beat the chess computer in Chess 7D</h3><p>How to beat the chess computer in Chess 7D: opening principles, smart use of 3 daily hints and undo, and a plan for all 5 lords up to Emperor Blackflame.</p><span class="more">ガイドを読む<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div>
+ </div>
+</section>
+<section class="sec sec-tight" id="faq" aria-labelledby="faq-h">
+ <div class="wrap faq">
+  <h2 id="faq-h">よくある質問</h2>
+  <details class="faq-q"><summary>Chess 7Dはオフラインで遊べますか？<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>はい。キャンペーン、5人の武将、2 Playersのすべてがネット接続なしで遊べます。通信を使うのは広告、アップデートのお知らせ、購入のときだけです。</p></details><details class="faq-q"><summary>CPUはどれくらい強いですか？<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>相手は5人で、Red Fox（星1）からEmperor Blackflame（星5）までです。下位の武将はわざとミスをしますが、Emperor Blackflameはいちばん長く考え、わざとのミスはしません。</p></details><details class="faq-q"><summary>1台のスマホで2人対戦できますか？<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>できます。ホーム画面で「2 Players」を選ぶと、白と黒が同じ端末で交互に指します。</p></details><details class="faq-q"><summary>バトル演出は飛ばしたりオフにしたりできますか？<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>できます。決闘中に画面をタップすると飛ばせます。SettingsでBattleをQuickかOffにすることもできます。チェスのルールは変わりません。</p></details><details class="faq-q"><summary>Chess 7Dは無料ですか？<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>はい、基本プレイ無料で広告があります。Remove Ads、King Pack、Starter Packは任意の買い切り購入で、再インストール後に復元できます。</p></details><details class="faq-q"><summary>HintとUndoはどう使えますか？<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Hintは1日3回、Undoは1局3回使えます。使い切ったら任意の短い動画で3回分追加でき、King Packなら両方とも無制限です。</p></details><details class="faq-q"><summary>日本語に対応していますか？<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>いいえ。ゲーム内の言語は英語とベトナム語です。スマホの言語がベトナム語以外なら英語で表示されます。</p></details><details class="faq-q"><summary>どの端末で遊べますか？<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Android 7.0以降のAndroid端末で、Google Playから入手できます。iOS版はなく、プレイにアカウントは不要です。</p></details>
+  <div class="faq-cta"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.chess7d&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Dchess7d" rel="noopener" data-goatcounter-click="play-chess7d-faq" data-goatcounter-title="Google Play: Chess 7D: Battle Chess 3D"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>ダウンロード</small>Google Play</span></a></div>
+  <p class="olang"><b>他の言語で見る:</b> <a href="../../chess7d/" hreflang="en" lang="en">English</a><a href="../../vi/chess7d/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="../../es/chess7d/" hreflang="es" lang="es">Español</a><a href="../../pt/chess7d/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="../../id/chess7d/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="../../ko/chess7d/" hreflang="ko" lang="ko">한국어</a><a href="../../de/chess7d/" hreflang="de" lang="de">Deutsch</a><a href="../../fr/chess7d/" hreflang="fr" lang="fr">Français</a></p>
+ </div>
+</section>
+
+<section class="sec sec-alt">
+ <div class="wrap">
+  <div class="sec-h"><h2>こちらもおすすめ</h2><a class="more" href="../../#games">すべてのゲーム<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  <div class="grid grid-3"><a class="card" href="../../hollowgate/">
+ <div class="card-img"><img src="../../assets/games/hollowgate/feature-en-640.webp" alt="Hollowgate: Tower Defense" width="640" height="312" loading="lazy" decoding="async"><span class="pm">ストラテジー・アクション</span></div>
+ <div class="card-body">
+  <div class="card-tx"><h3>Hollowgate: Tower Defense</h3><p class="card-tag">Hold the last light against the Hollow.</p></div>
+  <span class="stamp"><img src="../../assets/games/hollowgate/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+ </div>
+</a>
+<a class="card" href="../../lac-realms/">
+ <div class="card-img"><img src="../../assets/games/lac-realms/feature-en-640.webp" alt="Lac Realms: Delta Strategy" width="640" height="312" loading="lazy" decoding="async"><span class="pm">ストラテジー・アクション</span></div>
+ <div class="card-body">
+  <div class="card-tx"><h3>Lac Realms: Delta Strategy</h3><p class="card-tag">Real-time strategy in a legendary bronze-age delta.</p></div>
+  <span class="stamp"><img src="../../assets/games/lac-realms/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+ </div>
+</a>
+<a class="card" href="../../ban-bi/">
+ <div class="card-img"><img lang="en" data-t src="../../assets/games/ban-bi/feature-en-640.webp" alt="Marbles" width="640" height="312" loading="lazy" decoding="async"><img lang="vi" data-t src="../../assets/games/ban-bi/feature-vi-640.webp" alt="Bắn Bi: Búng Bi Tuổi Thơ" width="640" height="312" loading="lazy" decoding="async"><span class="pm">ストラテジー・アクション</span></div>
+ <div class="card-body">
+  <div class="card-tx"><h3>Marbles</h3><p class="card-tag">The childhood marble-flicking game.</p></div>
+  <span class="stamp"><img src="../../assets/games/ban-bi/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+ </div>
+</a></div>
+ </div>
+</section>
+</main>
+<footer class="ftr">
+ <div class="wrap ftr-grid">
+  <div class="ftr-brand">
+   <a class="brand" href="../../"><svg class="mark" viewBox="-14 -10 296 472" aria-hidden="true"><path d="M170 4C192 24 190 52 166 68C151 78 139 88 135 106C112 94 103 70 115 53C128 36 162 30 170 4Z" fill="var(--mk-g,#fdb827)"/><g stroke-linejoin="round"><path d="M14 175L190 106L254 138L254 171L14 264Z" fill="var(--mk-c,#fb664c)" stroke="var(--mk-c,#fb664c)" stroke-width="20"/><path d="M14 275L141 226L254 281L145 323Z" fill="var(--mk-g,#fdb827)" stroke="var(--mk-g,#fdb827)" stroke-width="16"/><path d="M14 366L254 293L254 364L78 436L14 412Z" fill="var(--mk-i,#302859)" stroke="var(--mk-i,#302859)" stroke-width="20"/></g></svg><span class="brand-tx"><b>STEAM</b><i>STUDIO</i></span></a>
+   <p>すべての年齢に向けてオリジナルゲームを作るインディースタジオ。</p>
+  </div>
+  <div><h4>ゲーム</h4><ul><li><a href="../../hollowgate/">Hollowgate: Tower Defense</a></li><li><a href="../../lac-realms/">Lac Realms: Delta Strategy</a></li><li><a href="../../ja/chess7d/">Chess 7D：オフライン3Dチェス</a></li><li><a href="../../ban-bi/">Marbles</a></li><li><a href="../../cong-lang/">Village Gate</a></li><li><a href="../../ja/ran-roi/">Snake Knots</a></li><li><a href="../../ja/quan-che/">チェー屋さん：仕分けパズル</a></li><li><a href="../../raindrop-garden/">Raindrop Garden</a></li><li><a href="../../#games">すべてのゲーム →</a></li></ul></div>
+  <div><h4>攻略ガイド</h4><ul>
+   <li><a href="../../ja/guides/">攻略ガイド・コツ</a></li>
+   <li><a href="../../#studio">スタジオについて</a></li>
+   <li><a href="../../#support">サポート</a></li>
+  </ul></div>
+  <div><h4>規約</h4><ul>
+   <li><a href="../../#legal">プライバシーポリシー · 利用規約</a></li>
+   <li><a href="../../app-ads.txt">app-ads.txt</a></li>
+  </ul></div>
+ </div>
+ <div class="wrap ftr-base">
+  <span>© 2026 STEAM Studio. All rights reserved.</span>
+  <span class="muted">Google Play は Google LLC の商標です。</span>
+ </div>
+</footer>
+<dialog class="lb" id="lb"><button class="lb-x" type="button" aria-label="Close">×</button><button class="lb-p" type="button" aria-label="Previous">‹</button><img alt=""><button class="lb-n" type="button" aria-label="Next">›</button></dialog>
+<script src="../../assets/site.js?v=20261220a" defer></script>
+<script data-goatcounter="https://steamstudio.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
