@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="de" data-lang="de" data-fixed-lang>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Murmelspiel für Android: Murmeln offline spielen</title>
+<meta name="description" content="Das Murmelspiel für Android: Schnipp Glasmurmeln aus dem Kreidekreis, fordere 12 Rivalen heraus, löse 50 Lochrätsel und sammle 36 Murmeln. Spielt offline.">
+<meta name="theme-color" content="#f2e8d5">
+<link rel="canonical" href="https://steam-studio.github.io/de/ban-bi/">
+<link rel="alternate" hreflang="en" href="https://steam-studio.github.io/ban-bi/">
+<link rel="alternate" hreflang="vi" href="https://steam-studio.github.io/vi/ban-bi/">
+<link rel="alternate" hreflang="es" href="https://steam-studio.github.io/es/ban-bi/">
+<link rel="alternate" hreflang="pt-BR" href="https://steam-studio.github.io/pt/ban-bi/">
+<link rel="alternate" hreflang="id" href="https://steam-studio.github.io/id/ban-bi/">
+<link rel="alternate" hreflang="ja" href="https://steam-studio.github.io/ja/ban-bi/">
+<link rel="alternate" hreflang="ko" href="https://steam-studio.github.io/ko/ban-bi/">
+<link rel="alternate" hreflang="de" href="https://steam-studio.github.io/de/ban-bi/">
+<link rel="alternate" hreflang="fr" href="https://steam-studio.github.io/fr/ban-bi/">
+<link rel="alternate" hreflang="x-default" href="https://steam-studio.github.io/ban-bi/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="STEAM Studio">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="es_LA">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:title" content="Murmelspiel für Android: Murmeln offline spielen">
+<meta property="og:description" content="Das Murmelspiel für Android: Schnipp Glasmurmeln aus dem Kreidekreis, fordere 12 Rivalen heraus, löse 50 Lochrätsel und sammle 36 Murmeln. Spielt offline.">
+<meta property="og:url" content="https://steam-studio.github.io/de/ban-bi/">
+<meta property="og:image" content="https://steam-studio.github.io/assets/games/ban-bi/feature-en.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css?v=20261220a">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "@id": "https://steam-studio.github.io/de/ban-bi/#app", "name": "Murmeln: Das Murmelspiel", "url": "https://steam-studio.github.io/de/ban-bi/", "description": "Das Murmelspiel für Android: Schnipp Glasmurmeln aus dem Kreidekreis, fordere 12 Rivalen heraus, löse 50 Lochrätsel und sammle 36 Murmeln. Spielt offline.", "inLanguage": "de", "operatingSystem": "Android 7.0+", "applicationCategory": "GameApplication", "image": "https://steam-studio.github.io/assets/games/ban-bi/feature-en.webp", "screenshot": ["https://steam-studio.github.io/assets/games/ban-bi/shot-en-1.webp", "https://steam-studio.github.io/assets/games/ban-bi/shot-en-2.webp", "https://steam-studio.github.io/assets/games/ban-bi/shot-en-3.webp", "https://steam-studio.github.io/assets/games/ban-bi/shot-en-4.webp", "https://steam-studio.github.io/assets/games/ban-bi/shot-en-5.webp"], "downloadUrl": "https://play.google.com/store/apps/details?id=com.steamstudio.banbi", "installUrl": "https://play.google.com/store/apps/details?id=com.steamstudio.banbi", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "description": "Free download with optional in-app purchases"}, "author": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/"}, "publisher": {"@type": "Organization", "name": "STEAM Studio", "url": "https://steam-studio.github.io/", "logo": "https://steam-studio.github.io/assets/apple-touch-icon.png", "sameAs": ["https://play.google.com/store/apps/dev?id=7527133195911276148", "https://www.youtube.com/@IndieDevPicks"]}, "alternateName": "Marbles", "gamePlatform": "Android", "genre": "Strategy & Action"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://steam-studio.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Spiele", "item": "https://steam-studio.github.io/#games"}, {"@type": "ListItem", "position": 3, "name": "Murmeln: Das Murmelspiel", "item": "https://steam-studio.github.io/de/ban-bi/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ist Murmeln kostenlos?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Alle Modi sind kostenlos spielbar, mit Werbung. Optional gibt es ein einmaliges Remove-Ads-Paket, ein Lifetime-VIP-Paket und Münzbeutel."}}, {"@type": "Question", "name": "Kann ich Murmeln offline spielen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Adventure, Duelle, Lochrätsel und die Daily Challenge laufen ohne Internet. Werbung, Belohnungsvideos und Käufe brauchen eine Verbindung."}}, {"@type": "Question", "name": "Auf welchen Geräten läuft das Spiel?", "acceptedAnswer": {"@type": "Answer", "text": "Auf Android-Smartphones und -Tablets ab Android 7.0, über Google Play. Eine iPhone-Version gibt es nicht."}}, {"@type": "Question", "name": "Brauche ich ein Konto?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Es gibt keine Anmeldung; Fortschritt, Münzen und Murmeln werden auf deinem Gerät gespeichert."}}, {"@type": "Question", "name": "Gibt es das Spiel auf Deutsch?", "acceptedAnswer": {"@type": "Answer", "text": "Noch nicht. Im Spiel stehen Englisch und Vietnamesisch zur Wahl; du kannst jederzeit unter Settings, Language wechseln."}}, {"@type": "Question", "name": "Spielen sich die Schussmurmeln unterschiedlich?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Schussmurmeln aus der Sammlung ändern nur das Aussehen. Kraft, Größe und Gewicht ändern sich über Adventure-Upgrades wie Big Shooter, Steel Marble und Iron Thumb."}}, {"@type": "Question", "name": "Wie schalte ich die besonderen Murmeln frei?", "acceptedAnswer": {"@type": "Answer", "text": "Golden Dragon gibt es für den Sieg im Adventure, Diamond für 90 Sterne in den Lochrätseln, Lucky Cat für eine 7-Tage-Serie in der Daily Challenge und Rose Gold für Siege gegen alle 12 Rivalen."}}, {"@type": "Question", "name": "Welche Berechtigungen nutzt Murmeln?", "acceptedAnswer": {"@type": "Answer", "text": "Internet und Netzwerkstatus für Werbung, Käufe und den Update-Hinweis, dazu Vibration als Rückmeldung bei Treffern. Kamera, Mikrofon, Standort, Kontakte und deine Fotos nutzt das Spiel nicht."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a><header class="hdr" id="top">
+ <div class="wrap hdr-in">
+  <a class="brand" href="../../" aria-label="STEAM Studio"><svg class="mark" viewBox="-14 -10 296 472" aria-hidden="true"><path d="M170 4C192 24 190 52 166 68C151 78 139 88 135 106C112 94 103 70 115 53C128 36 162 30 170 4Z" fill="var(--mk-g,#fdb827)"/><g stroke-linejoin="round"><path d="M14 175L190 106L254 138L254 171L14 264Z" fill="var(--mk-c,#fb664c)" stroke="var(--mk-c,#fb664c)" stroke-width="20"/><path d="M14 275L141 226L254 281L145 323Z" fill="var(--mk-g,#fdb827)" stroke="var(--mk-g,#fdb827)" stroke-width="16"/><path d="M14 366L254 293L254 364L78 436L14 412Z" fill="var(--mk-i,#302859)" stroke="var(--mk-i,#302859)" stroke-width="20"/></g></svg><span class="brand-tx"><b>STEAM</b><i>STUDIO</i></span></a>
+  <nav class="nav" id="nav" aria-label="Main">
+   <a href="../../#games">Spiele</a>
+   <a href="../../de/guides/">Ratgeber</a>
+   <a href="../../#support">Hilfe</a>
+  </nav>
+  <div class="hdr-r">
+   <details class="ldd"><summary aria-label="Sprache"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9S14.6 18.4 12 21c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><b>DE</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><ul><li><a href="../../ban-bi/" hreflang="en" lang="en">English</a></li><li><a href="../../vi/ban-bi/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../es/ban-bi/" hreflang="es" lang="es">Español</a></li><li><a href="../../pt/ban-bi/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="../../id/ban-bi/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../ja/ban-bi/" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../ko/ban-bi/" hreflang="ko" lang="ko">한국어</a></li><li><a href="../../de/ban-bi/" hreflang="de" lang="de" aria-current="true">Deutsch</a></li><li><a href="../../fr/ban-bi/" hreflang="fr" lang="fr">Français</a></li></ul></details>
+   <button class="menu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
+  </div>
+ </div>
+</header>
+<main id="main" class="game gp">
+<section class="g-hero">
+ <div class="g-bg" style="background-image:url('../../assets/games/ban-bi/feature-en-640.webp')" aria-hidden="true"></div>
+ <div class="wrap g-hero-in">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Start</a><span>/</span><a href="../../#games">Spiele</a><span>/</span><span aria-current="page">Murmeln: Das Murmelspiel</span></nav>
+  <div class="g-head">
+   <span class="stamp stamp-lg"><img src="../../assets/games/ban-bi/icon.webp" alt="Murmeln: Das Murmelspiel" width="128" height="128" class="g-ic" fetchpriority="high"></span>
+   <div>
+    <div class="chips"><span class="chip">Strategie &amp; Action</span><span class="chip">Android</span><span class="chip chip-live">Jetzt erhältlich</span><span class="chip chip-rate" data-rating-for="com.steamstudio.banbi" data-tpl="{r}★ bei Google Play" hidden></span></div>
+    <p class="g-name">Murmeln: Das Murmelspiel</p>
+    <h1>Murmelspiel wie früher: Schnipp sie aus dem Kreidekreis</h1>
+    <p class="g-tag">Murmeln bringt das Kreidekreis-Spiel vom Schulhof auf dein Handy, mit echter Kollisionsphysik: zurückziehen, loslassen und das gläserne Klack hören, wenn die Murmeln über die Kreidelinie rollen. Ein Geschicklichkeitsspiel für eine Hand und kurze Runden, das genaues Zielen belohnt. Dazu kommen ein Abenteuer über 12 Runden mit Upgrades und Bossen, 12 Rivalen fürs Duell, 50 Lochrätsel und jeden Tag ein neues Spielfeld, alles offline spielbar.</p>
+   </div>
+  </div>
+  <div class="g-cta"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.banbi&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Dban-bi" rel="noopener" data-goatcounter-click="play-ban-bi-hero" data-goatcounter-title="Google Play: Marbles"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>Jetzt bei</small>Google Play</span></a></div>
+ </div>
+ <div class="wrap"><div class="g-feature"><span class="tape t1"></span><span class="tape t2"></span><img src="../../assets/games/ban-bi/feature-en.webp" alt="Murmeln: Das Murmelspiel" width="1024" height="500" class="g-feat-img" fetchpriority="high"></div></div>
+</section>
+
+<div class="wrap gp-grid">
+<aside class="toc" aria-label="Auf dieser Seite"><details open><summary>Auf dieser Seite<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><ol><li><a href="#how">So wird gespielt</a></li><li><a href="#shots">Screenshots</a></li><li><a href="#features">Funktionen</a></li><li><a href="#tips">Schnelle Tipps</a></li><li><a href="#money">Preis &amp; In-App-Käufe</a></li><li><a href="#req">Voraussetzungen &amp; Verfügbarkeit</a></li><li><a href="#guides">Ratgeber</a></li><li><a href="#faq">Häufige Fragen</a></li></ol></details></aside>
+<div class="gp-main">
+
+<section class="gp-sec" id="how" aria-labelledby="how-h">
+ <h2 id="how-h">So wird gespielt</h2>
+ <ol class="steps steps-in"><li><span class="step-n">01</span><h3>Zurückziehen zum Zielen</h3><p>Tipp aufs Spielfeld und zieh nach hinten. Eine gepunktete Linie zeigt, wohin deine Schussmurmel rollt und welche Murmel sie zuerst trifft; der Ring um deine Murmel wechselt mit wachsender Kraft von Grün zu Rot.</p></li><li><span class="step-n">02</span><h3>Loslassen zum Schnippen</h3><p>Lass los, und deine Schussmurmel rollt. Jede Murmel, die außerhalb des Kreidekreises liegen bleibt, bringt Punkte, und mehrere auf einen Schuss vervielfachen die Punkte als Combo.</p></li><li><span class="step-n">03</span><h3>Weiter, wo sie liegt</h3><p>Der nächste Schuss startet dort, wo deine Schussmurmel liegen geblieben ist. Bleibt sie im Kreis, muss sie zurück an die Linie: Im Adventure kostet das einen Schuss, im Duel deinen Zug.</p></li></ol>
+</section>
+
+<section class="gp-sec" id="shots" aria-labelledby="shots-h">
+ <h2 id="shots-h">Screenshots</h2>
+ <div class="gallery"><button type="button" class="shot" data-full="../../assets/games/ban-bi/shot-en-1.webp"><img src="../../assets/games/ban-bi/shot-en-1.webp" alt="Murmeln: Das Murmelspiel – Screenshots 1" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../../assets/games/ban-bi/shot-en-2.webp"><img src="../../assets/games/ban-bi/shot-en-2.webp" alt="Murmeln: Das Murmelspiel – Screenshots 2" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../../assets/games/ban-bi/shot-en-3.webp"><img src="../../assets/games/ban-bi/shot-en-3.webp" alt="Murmeln: Das Murmelspiel – Screenshots 3" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../../assets/games/ban-bi/shot-en-4.webp"><img src="../../assets/games/ban-bi/shot-en-4.webp" alt="Murmeln: Das Murmelspiel – Screenshots 4" width="506" height="900" loading="lazy" decoding="async"></button><button type="button" class="shot" data-full="../../assets/games/ban-bi/shot-en-5.webp"><img src="../../assets/games/ban-bi/shot-en-5.webp" alt="Murmeln: Das Murmelspiel – Screenshots 5" width="506" height="900" loading="lazy" decoding="async"></button></div>
+ 
+</section>
+
+<section class="gp-sec" id="features" aria-labelledby="feat-h">
+ <h2 id="feat-h">Funktionen</h2>
+ <div class="pillars feats"><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Adventure mit 12 Runden</h3><p>Vier Viertel von Alley End bis Village Market, mit einem Boss in jeder dritten Runde. Nach jedem Sieg wählst du 1 von 3 Upgrades wie Chain, Split Shot oder Iron Thumb, so baut sich jeder Durchgang anders auf.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Duelle gegen 12 Rivalen</h3><p>Spiel abwechselnd gegen Kinder aus der Nachbarschaft, eine schwarze Katze namens Inky und zuletzt Grandpa Ba, den alten Murmelkönig. Schießt du eine Murmel raus, bist du noch mal dran; triffst du die Schussmurmel deines Gegners, muss sie zurück an die Linie.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>50 Lochrätsel</h3><p>Versenk deine Murmel mit möglichst wenigen Schüssen, in 5 Kapiteln von Little Alley bis Dike Path. Wände, Pfützen, Sand und Blockermurmeln stehen im Weg, und eine zu schnelle Murmel rollt einfach übers Loch.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Daily Challenge</h3><p>Jeden Tag spielen alle dasselbe Spielfeld, mit 7 Schüssen und bis zu 3 zufälligen Upgrades. Hol Bronze, Silber oder Gold; eine Serie von 7 Tagen schaltet die Murmel Lucky Cat frei.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>7 Murmelarten im Kreis</h3><p>Schwerer Stahl und Stein, Gold mit vielen Münzen, rutschiges Eis, explodierende Knallermurmeln und Perlen, die dir einen Schuss zurückgeben. Jede Art verändert, wie du den nächsten Schuss planst.</p></div><div class="pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>36 Murmeln und 5 Spielfelder</h3><p>Verdien oder kauf Schussmurmeln von Cat&#x27;s Eye bis Golden Dragon und Diamond; sie ändern das Aussehen, nicht die Kraft. Felder wie Brick Court und Beach lassen die Murmeln in Duellen und in der Daily Challenge anders rollen.</p></div></div>
+</section>
+
+<section class="gp-sec" id="tips" aria-labelledby="tips-h">
+ <h2 id="tips-h">Schnelle Tipps</h2>
+ <ol class="tips"><li>Ab Runde 8 im Adventure liegt das Ziel über dem Wert aller Murmeln im Kreis (Runde 12 verlangt 1.500 Punkte bei etwa 600 im Kreis). Nimm Chain früh und bau dir Schüsse auf, die mehrere Murmeln treffen.</li><li>Schieß die Perlmurmel raus, wann immer es geht: Sie bringt dir einen Extra-Schuss, und der ist mehr wert als ihre 25 Punkte.</li><li>Knallermurmeln explodieren nur bei hartem Treffer. Triff eine neben einer Gruppe kräftig, und die Explosion schiebt die Nachbarn Richtung Kreidelinie.</li><li>Ziel in den Lochrätseln mit mittlerer Kraft auf die Mitte des Lochs. Der Rand zieht eine langsame Murmel hinein, eine schnelle springt einfach darüber.</li><li>Im Duel zählt die Goldmurmel 2 Punkte, und das Match endet, sobald eine Seite nicht mehr einzuholen ist. Gegen Rivalen der Stufen Hard und Master solltest du dir das Gold früh holen.</li></ol>
+</section>
+
+<section class="gp-band" aria-label="Google Play">
+ <span class="stamp"><img src="../../assets/games/ban-bi/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+ <div><h2>Bereit für Murmeln: Das Murmelspiel?</h2><p>Kostenlos bei Google Play für Android-Smartphones und -Tablets.</p></div>
+ <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.banbi&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Dban-bi" rel="noopener" data-goatcounter-click="play-ban-bi-mid" data-goatcounter-title="Google Play: Marbles"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>Jetzt bei</small>Google Play</span></a>
+</section>
+
+<section class="gp-sec" id="money" aria-labelledby="money-h">
+ <h2 id="money-h">Preis &amp; In-App-Käufe</h2>
+ <div class="money"><div class="money-c money-free"><h3>Kostenlos spielbar</h3><p>Alle Modi sind kostenlos. Das Spiel zeigt Banner, Werbung zwischen Levels und beim App-Start. Belohnungsvideos sind immer freiwillig und bringen zum Beispiel doppelte Münzen, 3 Extra-Schüsse oder einen Zielhinweis.</p></div><div class="money-c"><h3>Optionale Käufe</h3><p>Ein einmaliges Remove-Ads-Paket schaltet Banner, Werbung zwischen Levels und beim App-Start ab. Außerdem gibt es ein Lifetime-VIP-Paket, ein Starter Pack, das nur in deinen ersten 72 Stunden angeboten wird, und Münzbeutel. Alle Modi, Rivalen und Level lassen sich ohne Bezahlen schaffen; nur 3 exklusive Murmeln gibt es ausschließlich in Paketen.</p></div></div>
+</section>
+
+<section class="gp-sec" id="req" aria-labelledby="req-h">
+ <h2 id="req-h">Voraussetzungen &amp; Verfügbarkeit</h2>
+ <div class="g-info"><dl><div><dt>Entwickler</dt><dd>STEAM Studio</dd></div><div><dt>Genre</dt><dd>Strategie &amp; Action</dd></div><div><dt>Plattform</dt><dd>Android 7.0 oder neuer</dd></div><div><dt>Sprachen im Spiel</dt><dd>Englisch, Vietnamesisch</dd></div><div><dt>Internet</dt><dd>Komplett offline spielbar</dd></div><div><dt>Werbung</dt><dd>Enthält Werbung</dd></div><div><dt>In-App-Käufe</dt><dd>Optional: einmaliges Remove-Ads-Paket, Lifetime VIP, ein Starter Pack nur in deinen ersten 72 Stunden und Münzbeutel</dd></div><div><dt>Konto</dt><dd>Nicht nötig</dd></div><div><dt>Berechtigungen</dt><dd>Internet und Netzwerkstatus (Werbung, Käufe, Update-Hinweis), Vibration (bei Murmel-Treffern; in Settings abschaltbar), Werbe-ID (Werbung), Google Play Billing (optionale In-App-Käufe)</dd></div><div><dt>Nicht genutzt</dt><dd>Kamera, Mikrofon, Fotos, Kontakte, Standort</dd></div><div><dt>Verfügbarkeit</dt><dd>Google Play, in den meisten Ländern (nicht in Vietnam)</dd></div></dl><div class="g-legal"><a href="../../ban-bi/privacy/">Datenschutzerklärung</a><a href="../../ban-bi/terms/">Nutzungsbedingungen</a></div></div>
+</section>
+</div>
+</div>
+
+<section class="sec sec-tight" id="guides" aria-labelledby="guides-h">
+ <div class="wrap">
+  <div class="sec-h"><h2 id="guides-h">Ratgeber zu Murmeln: Das Murmelspiel</h2></div>
+  <div class="gcards"><a class="gcard" href="../../de/guides/ban-bi-how-to-play/"><span class="gcard-k"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.8.6 1.1 1.4 1.1 2.2h5c0-.8.3-1.6 1.1-2.2A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>7 Min. Lesezeit</span><h3>Marbles spielen: Regeln, Steuerung und alle Modi</h3><p>Marbles spielen auf Android: Regeln des Murmelspiels im Kreis, Zielen und Schnippen, Punkte und Kombos sowie Adventure, Duel, 50 Loch-Rätsel und Daily.</p><span class="more">Ratgeber lesen<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="gcard" href="../../de/guides/ban-bi-tips/"><span class="gcard-k"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.8.6 1.1 1.4 1.1 2.2h5c0-.8.3-1.6 1.1-2.2A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>7 Min. Lesezeit</span><h3>Marbles Tipps: So gewinnst du mehr Duelle, Löcher und Runs</h3><p>Marbles Tipps: Welche Upgrades du zuerst wählst, wie du Grandpa Ba schlägst, Loch-Rätsel unter Par löst und in der Daily Challenge Gold holst.</p><span class="more">Ratgeber lesen<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div>
+ </div>
+</section>
+<section class="sec sec-tight" id="faq" aria-labelledby="faq-h">
+ <div class="wrap faq">
+  <h2 id="faq-h">Häufige Fragen</h2>
+  <details class="faq-q"><summary>Ist Murmeln kostenlos?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Ja. Alle Modi sind kostenlos spielbar, mit Werbung. Optional gibt es ein einmaliges Remove-Ads-Paket, ein Lifetime-VIP-Paket und Münzbeutel.</p></details><details class="faq-q"><summary>Kann ich Murmeln offline spielen?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Ja. Adventure, Duelle, Lochrätsel und die Daily Challenge laufen ohne Internet. Werbung, Belohnungsvideos und Käufe brauchen eine Verbindung.</p></details><details class="faq-q"><summary>Auf welchen Geräten läuft das Spiel?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Auf Android-Smartphones und -Tablets ab Android 7.0, über Google Play. Eine iPhone-Version gibt es nicht.</p></details><details class="faq-q"><summary>Brauche ich ein Konto?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Nein. Es gibt keine Anmeldung; Fortschritt, Münzen und Murmeln werden auf deinem Gerät gespeichert.</p></details><details class="faq-q"><summary>Gibt es das Spiel auf Deutsch?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Noch nicht. Im Spiel stehen Englisch und Vietnamesisch zur Wahl; du kannst jederzeit unter Settings, Language wechseln.</p></details><details class="faq-q"><summary>Spielen sich die Schussmurmeln unterschiedlich?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Nein. Schussmurmeln aus der Sammlung ändern nur das Aussehen. Kraft, Größe und Gewicht ändern sich über Adventure-Upgrades wie Big Shooter, Steel Marble und Iron Thumb.</p></details><details class="faq-q"><summary>Wie schalte ich die besonderen Murmeln frei?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Golden Dragon gibt es für den Sieg im Adventure, Diamond für 90 Sterne in den Lochrätseln, Lucky Cat für eine 7-Tage-Serie in der Daily Challenge und Rose Gold für Siege gegen alle 12 Rivalen.</p></details><details class="faq-q"><summary>Welche Berechtigungen nutzt Murmeln?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><p>Internet und Netzwerkstatus für Werbung, Käufe und den Update-Hinweis, dazu Vibration als Rückmeldung bei Treffern. Kamera, Mikrofon, Standort, Kontakte und deine Fotos nutzt das Spiel nicht.</p></details>
+  <div class="faq-cta"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.steamstudio.banbi&amp;referrer=utm_source%3Dsteamstudio_site%26utm_medium%3Dwebsite%26utm_campaign%3Dban-bi" rel="noopener" data-goatcounter-click="play-ban-bi-faq" data-goatcounter-title="Google Play: Marbles"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg><span><small>Jetzt bei</small>Google Play</span></a></div>
+  <p class="olang"><b>Diese Seite in anderen Sprachen:</b> <a href="../../ban-bi/" hreflang="en" lang="en">English</a><a href="../../vi/ban-bi/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="../../es/ban-bi/" hreflang="es" lang="es">Español</a><a href="../../pt/ban-bi/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="../../id/ban-bi/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="../../ja/ban-bi/" hreflang="ja" lang="ja">日本語</a><a href="../../ko/ban-bi/" hreflang="ko" lang="ko">한국어</a><a href="../../fr/ban-bi/" hreflang="fr" lang="fr">Français</a></p>
+ </div>
+</section>
+
+<section class="sec sec-alt">
+ <div class="wrap">
+  <div class="sec-h"><h2>Das könnte dir auch gefallen</h2><a class="more" href="../../#games">Alle Spiele<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  <div class="grid grid-3"><a class="card" href="../../hollowgate/">
+ <div class="card-img"><img src="../../assets/games/hollowgate/feature-en-640.webp" alt="Hollowgate: Tower Defense" width="640" height="312" loading="lazy" decoding="async"><span class="pm">Strategie &amp; Action</span></div>
+ <div class="card-body">
+  <div class="card-tx"><h3>Hollowgate: Tower Defense</h3><p class="card-tag">Hold the last light against the Hollow.</p></div>
+  <span class="stamp"><img src="../../assets/games/hollowgate/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+ </div>
+</a>
+<a class="card" href="../../de/lac-realms/">
+ <div class="card-img"><img src="../../assets/games/lac-realms/feature-en-640.webp" alt="Lac Realms: Delta Strategy" width="640" height="312" loading="lazy" decoding="async"><span class="pm">Strategie &amp; Action</span></div>
+ <div class="card-body">
+  <div class="card-tx"><h3>Lac Realms: Echtzeit-Strategie</h3><p class="card-tag">Echtzeit-Strategiespiel offline: Dorf aufbauen, Rohstoffe sammeln, Armeen führen</p></div>
+  <span class="stamp"><img src="../../assets/games/lac-realms/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+ </div>
+</a>
+<a class="card" href="../../de/chess7d/">
+ <div class="card-img"><img src="../../assets/games/chess7d/feature-en-640.webp" alt="Chess 7D: Battle Chess 3D" width="640" height="312" loading="lazy" decoding="async"><span class="pm">Strategie &amp; Action</span></div>
+ <div class="card-body">
+  <div class="card-tx"><h3>Chess 7D: Schach 3D Offline</h3><p class="card-tag">3D-Schach offline: jeder Schlag wird zum Ritterduell. Gegen KI oder zu zweit</p></div>
+  <span class="stamp"><img src="../../assets/games/chess7d/icon-96.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+ </div>
+</a></div>
+ </div>
+</section>
+</main>
+<footer class="ftr">
+ <div class="wrap ftr-grid">
+  <div class="ftr-brand">
+   <a class="brand" href="../../"><svg class="mark" viewBox="-14 -10 296 472" aria-hidden="true"><path d="M170 4C192 24 190 52 166 68C151 78 139 88 135 106C112 94 103 70 115 53C128 36 162 30 170 4Z" fill="var(--mk-g,#fdb827)"/><g stroke-linejoin="round"><path d="M14 175L190 106L254 138L254 171L14 264Z" fill="var(--mk-c,#fb664c)" stroke="var(--mk-c,#fb664c)" stroke-width="20"/><path d="M14 275L141 226L254 281L145 323Z" fill="var(--mk-g,#fdb827)" stroke="var(--mk-g,#fdb827)" stroke-width="16"/><path d="M14 366L254 293L254 364L78 436L14 412Z" fill="var(--mk-i,#302859)" stroke="var(--mk-i,#302859)" stroke-width="20"/></g></svg><span class="brand-tx"><b>STEAM</b><i>STUDIO</i></span></a>
+   <p>Ein unabhängiges Studio, das originelle Spiele für jedes Alter entwickelt.</p>
+  </div>
+  <div><h4>Spiele</h4><ul><li><a href="../../hollowgate/">Hollowgate: Tower Defense</a></li><li><a href="../../de/lac-realms/">Lac Realms: Echtzeit-Strategie</a></li><li><a href="../../de/chess7d/">Chess 7D: Schach 3D Offline</a></li><li><a href="../../de/ban-bi/">Murmeln: Das Murmelspiel</a></li><li><a href="../../de/cong-lang/">Dorftor: Sokoban Kistenrätsel</a></li><li><a href="../../de/ran-roi/">Snake Knots</a></li><li><a href="../../de/quan-che/">Sweet Soup: Sortierspiel</a></li><li><a href="../../raindrop-garden/">Raindrop Garden</a></li><li><a href="../../#games">Alle Spiele →</a></li></ul></div>
+  <div><h4>Ratgeber</h4><ul>
+   <li><a href="../../de/guides/">Ratgeber &amp; Tipps</a></li>
+   <li><a href="../../#studio">Über uns</a></li>
+   <li><a href="../../#support">Hilfe</a></li>
+  </ul></div>
+  <div><h4>Rechtliches</h4><ul>
+   <li><a href="../../#legal">Datenschutzerklärung · Nutzungsbedingungen</a></li>
+   <li><a href="../../app-ads.txt">app-ads.txt</a></li>
+  </ul></div>
+ </div>
+ <div class="wrap ftr-base">
+  <span>© 2026 STEAM Studio. Alle Rechte vorbehalten.</span>
+  <span class="muted">Google Play ist eine Marke von Google LLC.</span>
+ </div>
+</footer>
+<dialog class="lb" id="lb"><button class="lb-x" type="button" aria-label="Close">×</button><button class="lb-p" type="button" aria-label="Previous">‹</button><img alt=""><button class="lb-n" type="button" aria-label="Next">›</button></dialog>
+<script src="../../assets/site.js?v=20261220a" defer></script>
+<script data-goatcounter="https://steamstudio.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
