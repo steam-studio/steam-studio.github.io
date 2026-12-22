@@ -38,6 +38,7 @@ https://kettlespark.com/puplodge/
 https://kettlespark.com/cloudlaundry/
 https://kettlespark.com/vuon-que/
 https://kettlespark.com/lang-cau/
+https://kettlespark.com/reef-tongs/
 https://kettlespark.com/engotter/
 https://kettlespark.com/hanotter/
 https://kettlespark.com/may-man/
@@ -130,6 +131,7 @@ https://kettlespark.com/ja/lang-cau/
 https://kettlespark.com/ko/lang-cau/
 https://kettlespark.com/de/lang-cau/
 https://kettlespark.com/fr/lang-cau/
+https://kettlespark.com/vi/reef-tongs/
 https://kettlespark.com/vi/may-man/
 https://kettlespark.com/es/may-man/
 https://kettlespark.com/pt/may-man/
@@ -504,12 +506,16 @@ https://kettlespark.com/quan-che/privacy/
 https://kettlespark.com/quan-che/terms/
 https://kettlespark.com/quay-quan/privacy/
 https://kettlespark.com/quay-quan/terms/
+https://kettlespark.com/raccoon-roll/privacy/
+https://kettlespark.com/raccoon-roll/terms/
 https://kettlespark.com/raindrop-garden/privacy/
 https://kettlespark.com/raindrop-garden/terms/
 https://kettlespark.com/rainloop/privacy/
 https://kettlespark.com/rainloop/terms/
 https://kettlespark.com/ran-roi/privacy/
 https://kettlespark.com/ran-roi/terms/
+https://kettlespark.com/reef-tongs/privacy/
+https://kettlespark.com/reef-tongs/terms/
 https://kettlespark.com/rule-garden/privacy/
 https://kettlespark.com/rule-garden/terms/
 https://kettlespark.com/save-the-sloth/privacy/
