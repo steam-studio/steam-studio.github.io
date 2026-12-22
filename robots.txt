@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://steam-studio.github.io/sitemap.xml
-Sitemap: https://steam-studio.github.io/sitemap.txt
+Sitemap: https://kettlespark.com/sitemap.xml
+Sitemap: https://kettlespark.com/sitemap.txt
