@@ -122,8 +122,8 @@
   if (lb && lb.showModal) {
     var li = lb.querySelector('img'), list = [], at = 0;
     function show(i) { at = (i + list.length) % list.length; li.src = list[at].getAttribute('data-full'); li.alt = list[at].querySelector('img').alt; }
-    d.querySelectorAll('.gallery').forEach(function (g) {
-      var shots = g.querySelectorAll('.shot');
+    d.querySelectorAll('.gallery, .frows').forEach(function (g) {
+      var shots = g.querySelectorAll('.shot, .frow-pic[data-full]');
       shots.forEach(function (s, i) {
         s.addEventListener('click', function () { list = Array.prototype.slice.call(shots); show(i); lb.showModal(); });
       });
@@ -158,5 +158,33 @@
       es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
     }, { rootMargin: '0px 0px -8% 0px' });
     els.forEach(function (el) { el.classList.add('rv'); io.observe(el); });
+  }
+})();
+
+/* language hint: the visitor's browser language has its own page → offer it (never auto-redirect) */
+(function () {
+  var d = document, root = d.documentElement;
+  try { if (localStorage.getItem('lh-off')) return; } catch (e) {}
+  var cur = (root.getAttribute('data-lang') || root.lang || 'en').slice(0, 2);
+  var T = { es: ['Esta página está en español', 'Ver en español'], pt: ['Esta página está em português', 'Ver em português'],
+    id: ['Halaman ini tersedia dalam Bahasa Indonesia', 'Buka versi Indonesia'], ja: ['このページは日本語でも読めます', '日本語で見る'],
+    ko: ['이 페이지는 한국어로도 볼 수 있어요', '한국어로 보기'], de: ['Diese Seite gibt es auch auf Deutsch', 'Auf Deutsch ansehen'],
+    fr: ['Cette page existe aussi en français', 'Voir en français'], vi: ['Trang này có bản tiếng Việt', 'Xem tiếng Việt'], en: ['This page is available in English', 'View in English'] };
+  var alts = {};
+  d.querySelectorAll('link[rel="alternate"][hreflang]').forEach(function (l) { alts[l.hreflang.slice(0, 2).toLowerCase()] = l.href; });
+  var want = (navigator.languages || [navigator.language || '']).map(function (x) { return (x || '').slice(0, 2).toLowerCase(); });
+  var bilingual = !root.hasAttribute('data-fixed-lang');
+  for (var i = 0; i < want.length; i++) {
+    var w = want[i];
+    if (w === cur) return;                       // already in a language the visitor reads
+    if (w === 'en' || (bilingual && w === 'vi')) return;   // English is the default; the EN/VI switch handles vi
+    if (alts[w] && T[w]) {
+      var bar = d.createElement('div');
+      bar.className = 'langhint'; bar.lang = w;
+      bar.innerHTML = '<span>' + T[w][0] + '</span><a href="' + alts[w] + '">' + T[w][1] + ' →</a><button type="button" aria-label="Close">×</button>';
+      bar.querySelector('button').addEventListener('click', function () { bar.remove(); try { localStorage.setItem('lh-off', '1'); } catch (e) {} });
+      d.body.insertBefore(bar, d.body.firstChild);
+      return;
+    }
   }
 })();
