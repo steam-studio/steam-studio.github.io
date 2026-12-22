@@ -45,13 +45,17 @@
    "live": false,
    "slug": "critteryard"
   },
+  "com.steamstudio.dogsvsbees": {
+   "live": false,
+   "slug": "dogs-vs-bees"
+  },
   "com.steamstudio.dozydreams": {
    "live": false,
    "slug": "dozydreams"
   },
   "com.steamstudio.engotter": {
    "live": true,
-   "rating": 4.8,
+   "rating": 4.5,
    "slug": "engotter"
   },
   "com.steamstudio.fliparrows": {
@@ -173,5 +177,5 @@
    "slug": "yumorph"
   }
  },
- "updated": "2026-12-22"
+ "updated": "2026-12-23"
 }

@@ -23,6 +23,7 @@ https://kettlespark.com/foldpicture/
 https://kettlespark.com/paintrestorer/
 https://kettlespark.com/monkeypuppet/
 https://kettlespark.com/save-the-sloth/
+https://kettlespark.com/dogs-vs-bees/
 https://kettlespark.com/whisperline/
 https://kettlespark.com/maybewolf/
 https://kettlespark.com/catmau/
@@ -112,6 +113,7 @@ https://kettlespark.com/ja/rule-garden/
 https://kettlespark.com/ko/rule-garden/
 https://kettlespark.com/de/rule-garden/
 https://kettlespark.com/fr/rule-garden/
+https://kettlespark.com/vi/dogs-vs-bees/
 https://kettlespark.com/vi/vuon-que/
 https://kettlespark.com/es/vuon-que/
 https://kettlespark.com/pt/vuon-que/
@@ -194,6 +196,8 @@ https://kettlespark.com/ja/guides/cong-lang-tips/
 https://kettlespark.com/ko/guides/cong-lang-tips/
 https://kettlespark.com/de/guides/cong-lang-tips/
 https://kettlespark.com/fr/guides/cong-lang-tips/
+https://kettlespark.com/guides/dog-vs-bee-game-draw-line-tips/
+https://kettlespark.com/vi/guides/dog-vs-bee-game-draw-line-tips/
 https://kettlespark.com/guides/engotter-how-to-play/
 https://kettlespark.com/vi/guides/engotter-how-to-play/
 https://kettlespark.com/guides/engotter-tips/
@@ -438,6 +442,8 @@ https://kettlespark.com/cong-lang/privacy/
 https://kettlespark.com/cong-lang/terms/
 https://kettlespark.com/critteryard/privacy/
 https://kettlespark.com/critteryard/terms/
+https://kettlespark.com/dogs-vs-bees/privacy/
+https://kettlespark.com/dogs-vs-bees/terms/
 https://kettlespark.com/dozydreams/privacy/
 https://kettlespark.com/dozydreams/terms/
 https://kettlespark.com/engotter/privacy/
