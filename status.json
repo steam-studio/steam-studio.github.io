@@ -129,6 +129,10 @@
    "live": false,
    "slug": "quay-quan"
   },
+  "com.steamstudio.raccoonroll": {
+   "live": false,
+   "slug": "raccoon-roll"
+  },
   "com.steamstudio.raindrop": {
    "live": true,
    "rating": 4.8,
@@ -141,6 +145,10 @@
   "com.steamstudio.ranroi": {
    "live": true,
    "slug": "ran-roi"
+  },
+  "com.steamstudio.reeftongs": {
+   "live": false,
+   "slug": "reef-tongs"
   },
   "com.steamstudio.rulegarden": {
    "live": true,
