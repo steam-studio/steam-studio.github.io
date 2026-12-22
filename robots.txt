@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://steam-studio.github.io/sitemap.xml
+Sitemap: https://steam-studio.github.io/sitemap.txt
