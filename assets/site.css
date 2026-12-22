@@ -540,3 +540,4 @@ html[data-lang="vi"] .lang [data-set-lang="vi"],html[data-lang="en"] .lang [data
 .langhint{position:sticky;top:0;z-index:70;display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;padding:9px 16px;background:var(--ink);color:var(--cream);font-size:.92rem;font-weight:600}
 .langhint a{color:#ffd88a;text-decoration:underline;text-underline-offset:3px}
 .langhint button{border:0;background:none;color:var(--cream);font-size:1.2rem;line-height:1;cursor:pointer;padding:2px 6px}
+.nf{padding:80px 0}.nf h1{font-family:var(--serif);font-size:clamp(2rem,5vw,3.2rem);margin:.2em 0}.nf-l{margin-top:28px;line-height:2}.nf-l a{text-decoration:underline}.nf-g{columns:2;padding-left:18px;line-height:1.9}
