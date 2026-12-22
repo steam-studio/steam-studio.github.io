@@ -67,8 +67,19 @@ html[data-lang="vi"] .lang [data-set-lang="vi"],html[data-lang="en"] .lang [data
 .btn-play,.btn-soon{height:62px;padding:0 26px 0 20px}
 .btn-play span,.btn-soon span{display:flex;flex-direction:column;line-height:1.1;font-size:1.15rem}
 .btn-play small,.btn-soon small{font-size:.68rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;opacity:.75}
-.btn-play{background:var(--ink);color:var(--cream)}
-.btn-play svg{color:var(--ochre);width:26px;height:26px}
+/* Google Play button: sunny block that hops, with a light sweep and a ripple ring */
+.btn-play{position:relative;isolation:isolate;height:66px;padding:0 28px 0 14px;gap:13px;border-radius:16px;color:var(--ink);background:linear-gradient(180deg,#ffe06a 0%,#ffbf2e 48%,#ff9a2b 100%);box-shadow:inset 0 2px 0 rgba(255,255,255,.75),inset 0 -4px 0 rgba(168,51,31,.28),var(--hard);animation:gp-hop 4.2s cubic-bezier(.3,.7,.4,1) infinite}
+.btn-play span{font-size:1.25rem;font-weight:800}
+.btn-play small{opacity:.82;font-weight:700}
+.btn-play svg{width:42px;height:42px;padding:8px 7px 8px 9px;color:#fff;background:var(--red);border:2px solid var(--ink);border-radius:50%;animation:gp-chip 4.2s ease-in-out infinite}
+.btn-play::before{content:"";position:absolute;inset:0;z-index:1;border-radius:13px;pointer-events:none;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.62) 50%,transparent 58%) no-repeat 160% 0/260% 100%;animation:gp-shine 4.2s ease-in-out infinite}
+.btn-play::after{content:"";position:absolute;inset:-2px;z-index:-1;border-radius:18px;border:3px solid #ff9a2b;pointer-events:none;opacity:0;animation:gp-ring 4.2s ease-out infinite}
+.btn-play:hover{box-shadow:inset 0 2px 0 rgba(255,255,255,.75),inset 0 -4px 0 rgba(168,51,31,.28),7px 7px 0 var(--ink);animation-play-state:paused;filter:saturate(1.15) brightness(1.04)}
+.btn-play:active{animation:none;box-shadow:inset 0 2px 0 rgba(255,255,255,.75),1px 1px 0 var(--ink)}
+@keyframes gp-hop{0%,62%,100%{transform:none}66%{transform:scale(1.04,.93)}71%{transform:translateY(-9px) rotate(-1.6deg) scale(.98,1.04)}76%{transform:scale(1.04,.95)}81%{transform:translateY(-4px) rotate(1.1deg)}86%{transform:scale(1.015,.985)}90%{transform:none}}
+@keyframes gp-chip{0%,66%,100%{transform:none}71%{transform:rotate(-14deg) scale(1.1)}77%{transform:rotate(12deg) scale(1.06)}83%{transform:rotate(-6deg)}89%{transform:none}}
+@keyframes gp-shine{0%,12%{background-position:160% 0}38%,100%{background-position:-60% 0}}
+@keyframes gp-ring{0%,74%{transform:none;opacity:0}76%{transform:none;opacity:.85}100%{transform:scale(1.07,1.36);opacity:0}}
 .btn-soon{background:var(--card);color:var(--ink);cursor:default}
 .btn-soon:hover{transform:none;box-shadow:var(--hard)}
 .btn-soon svg{width:24px;height:24px;color:var(--red)}
@@ -379,7 +390,7 @@ html[data-lang="vi"] .lang [data-set-lang="vi"],html[data-lang="en"] .lang [data
   .lb button.lb-p,.lb button.lb-n{display:none}
 }
 @media (prefers-reduced-motion:reduce){
-  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .js .rv{opacity:1;translate:none}
 }
 
@@ -483,6 +494,7 @@ html[data-lang="vi"] .lang [data-set-lang="vi"],html[data-lang="en"] .lang [data
 .gcta b{color:var(--ink);font-size:1.05rem}
 .gcta span{font-size:.9rem}
 .gcta .btn{flex:none;height:48px}
+.gcta .btn-play{height:56px;padding:0 20px 0 10px}.gcta .btn-play svg{width:36px;height:36px;padding:7px 6px 7px 8px}
 .gd-side{position:sticky;top:94px;display:flex;flex-direction:column;gap:18px}
 .gd-game{display:flex;flex-direction:column;gap:6px;padding:12px;border:2px solid var(--ink);border-radius:14px;background:var(--card);box-shadow:var(--hard)}
 .gd-game img{border-radius:8px}

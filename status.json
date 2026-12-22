@@ -143,6 +143,10 @@
    "rating": 3.8,
    "slug": "rule-garden"
   },
+  "com.steamstudio.savethesloth": {
+   "live": false,
+   "slug": "save-the-sloth"
+  },
   "com.steamstudio.shadowlantern": {
    "live": false,
    "slug": "shadowlantern"
