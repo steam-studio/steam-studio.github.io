@@ -561,3 +561,4 @@ html[data-lang="vi"] .lang [data-set-lang="vi"],html[data-lang="en"] .lang [data
 .gcta b a:hover{text-decoration:underline}
 .hub-t .hub-h h2{margin:0}
 .gd-grid>*{min-width:0}
+.ftr-main a{color:var(--ochre);font-weight:700}.ftr-main a:hover{text-decoration:underline}
