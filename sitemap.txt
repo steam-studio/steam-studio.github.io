@@ -226,6 +226,8 @@ https://steam-studio.github.io/guides/how-to-make-fair-teams-random-picks/
 https://steam-studio.github.io/vi/guides/how-to-make-fair-teams-random-picks/
 https://steam-studio.github.io/guides/how-to-play-marbles-rules-ringer/
 https://steam-studio.github.io/vi/guides/how-to-play-marbles-rules-ringer/
+https://steam-studio.github.io/es/guides/how-to-play-marbles-rules-ringer/
+https://steam-studio.github.io/id/guides/how-to-play-marbles-rules-ringer/
 https://steam-studio.github.io/guides/lac-realms-how-to-play/
 https://steam-studio.github.io/vi/guides/lac-realms-how-to-play/
 https://steam-studio.github.io/es/guides/lac-realms-how-to-play/
