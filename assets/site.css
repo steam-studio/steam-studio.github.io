@@ -577,3 +577,10 @@ html[data-lang="vi"] .lang [data-set-lang="vi"],html[data-lang="en"] .lang [data
 .hub-t .hub-h h2{margin:0}
 .gd-grid>*{min-width:0}
 .ftr-main a{color:var(--ochre);font-weight:700}.ftr-main a:hover{text-decoration:underline}
+
+/* picture cards inside a topic post */
+.gd-body .gd-cards{list-style:none;margin:1.4em 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:18px}
+.gd-body .gd-cards>li{margin:0;padding:0;display:flex;flex-direction:column;background:var(--card);border:2px solid var(--ink);border-radius:12px;overflow:hidden}.gd-body .gd-cards>li::before{content:none}
+.gd-cards img{width:100%;height:auto;aspect-ratio:1;display:block;background:#f6efe2;border-bottom:2px solid var(--ink)}
+.gd-cards div{padding:14px 18px 18px}.gd-cards h3{margin:0 0 6px;font-size:1.22rem}.gd-cards p{margin:0;font-size:1rem;line-height:1.55}
+@media (max-width:560px){.gd-cards{grid-template-columns:1fr}.gd-body .gd-cards>li{flex-direction:row;align-items:stretch}.gd-cards img{width:38%;object-fit:contain;aspect-ratio:auto;border-bottom:0;border-right:2px solid var(--ink)}.gd-cards div{flex:1;padding:12px 14px}}

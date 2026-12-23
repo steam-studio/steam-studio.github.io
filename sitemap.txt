@@ -372,6 +372,8 @@ https://kettlespark.com/guides/sokoban-tips-box-pushing-deadlocks/
 https://kettlespark.com/vi/guides/sokoban-tips-box-pushing-deadlocks/
 https://kettlespark.com/guides/tower-defense-strategy-tower-placement-upgrades/
 https://kettlespark.com/vi/guides/tower-defense-strategy-tower-placement-upgrades/
+https://kettlespark.com/guides/types-of-marbles-names-pictures/
+https://kettlespark.com/vi/guides/types-of-marbles-names-pictures/
 https://kettlespark.com/guides/vietnamese-che-dessert-types-guide/
 https://kettlespark.com/vi/guides/vietnamese-che-dessert-types-guide/
 https://kettlespark.com/guides/vietnamese-freshwater-fish-species/
@@ -397,7 +399,9 @@ https://kettlespark.com/fr/guides/vuon-que-tips/
 https://kettlespark.com/vi/hanotter/
 https://kettlespark.com/vi/hanotter/blog/
 https://kettlespark.com/vi/hanotter/blog/hsk-3-0-khac-gi-hsk-2-0/
+https://kettlespark.com/vi/hanotter/blog/doi-ten-sang-tieng-trung/
 https://kettlespark.com/vi/hanotter/blog/ngu-phap-hsk-1/
+https://kettlespark.com/vi/hanotter/blog/tu-vung-hsk-1-moi/
 https://kettlespark.com/vi/hanotter/blog/phan-biet-bu-va-mei/
 https://kettlespark.com/vi/hanotter/blog/luong-tu-tieng-trung/
 https://kettlespark.com/vi/hanotter/blog/tu-han-viet-de-nham/
@@ -407,6 +411,7 @@ https://kettlespark.com/vi/engotter/blog/phan-biet-hien-tai-hoan-thanh-va-qua-kh
 https://kettlespark.com/vi/engotter/blog/cau-dieu-kien-loai-0-1-2-3/
 https://kettlespark.com/vi/engotter/blog/phan-biet-in-on-at/
 https://kettlespark.com/vi/engotter/blog/phan-biet-say-tell-speak-talk/
+https://kettlespark.com/vi/engotter/blog/phan-biet-used-to-be-used-to-get-used-to/
 https://kettlespark.com/vi/engotter/blog/phan-biet-make-do-take/
 https://kettlespark.com/guides/
 https://kettlespark.com/vi/guides/

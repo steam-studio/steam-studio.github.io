@@ -1,0 +1,301 @@
+﻿Chữ Hán,Pinyin,Hán Việt,Nghĩa,Ví dụ,Pinyin ví dụ,Nghĩa ví dụ
+你,nǐ,nễ,bạn,你好！,nǐ hǎo!,Chào bạn!
+你好,nǐ hǎo,nễ hảo,xin chào,你好，老师！,"nǐ hǎo, lǎoshī!",Chào thầy/cô ạ!
+您,nín,nâm,"ngài, ông, bà (lịch sự)",老师，您好！,"lǎoshī, nín hǎo!",Chào thầy/cô ạ!
+我,wǒ,ngã,"tôi, mình",我是学生。,wǒ shì xuésheng.,Tôi là học sinh.
+我们,wǒmen,ngã môn,"chúng tôi, chúng ta",我们都是大学生。,wǒmen dōu shì dàxuéshēng.,Chúng tôi đều là sinh viên đại học.
+他,tā,tha,"anh ấy, ông ấy",他会开车吗？,tā huì kāichē ma?,Anh ấy biết lái xe không?
+她,tā,tha,"cô ấy, bà ấy",她是不是老师？,tā shì bù shì lǎoshī?,Cô ấy có phải là giáo viên không?
+它,tā,tha,"nó (đồ vật, con vật)",它正在吃饭呢。,tā zhèngzài chīfàn ne.,Nó đang ăn cơm đấy.
+一,yī,nhất,một (số 1),我有一个朋友。,wǒ yǒu yí ge péngyou.,Tôi có một người bạn.
+三,sān,tam,ba (số 3),我有三个苹果。,wǒ yǒu sān ge píngguǒ.,Tôi có ba quả táo.
+五,wǔ,ngũ,năm (số 5),我有五本书。,wǒ yǒu wǔ běn shū.,Tôi có năm quyển sách.
+四,sì,tứ,bốn (số 4),四个人。,sì ge rén.,Bốn người.
+六,liù,lục,sáu (số 6),我有六本书。,Wǒ yǒu liù běn shū.,Tôi có sáu quyển sách.
+七,qī,thất,bảy (số 7),一个星期有七天。,Yí gè xīngqī yǒu qī tiān.,Một tuần có bảy ngày.
+八,bā,bát,tám (số 8),我们八点上课。,Wǒmen bā diǎn shàngkè.,Chúng tôi học lúc tám giờ.
+九,jiǔ,cửu,chín (số 9),九加一等于十。,Jiǔ jiā yī děngyú shí.,Chín cộng một bằng mười.
+十,shí,thập,mười (số 10),我十点睡觉。,Wǒ shí diǎn shuìjiào.,Tôi đi ngủ lúc mười giờ.
+百,bǎi,bách,trăm (100),我们学校有一百个学生。,Wǒmen xuéxiào yǒu yì bǎi gè xuésheng.,Trường chúng tôi có một trăm học sinh.
+千,qiān,thiên,nghìn (1000),这个手机一千块。,Zhège shǒujī yì qiān kuài.,Cái điện thoại này một nghìn tệ.
+零,líng,linh,số không (0),三减三等于零。,Sān jiǎn sān děngyú líng.,Ba trừ ba bằng không.
+岁,suì,tuế,tuổi,我今年十二岁。,Wǒ jīnnián shí'èr suì.,Năm nay tôi mười hai tuổi.
+二,èr,nhị,hai (số 2),二加三等于五。,Èr jiā sān děngyú wǔ.,Hai cộng ba bằng năm.
+两,liǎng,lưỡng,hai (dùng trước lượng từ),我们班有两个老师。,Wǒmen bān yǒu liǎng gè lǎoshī.,Lớp chúng tôi có hai giáo viên.
+半,bàn,bán,"một nửa, rưỡi",现在两点半。,Xiànzài liǎng diǎn bàn.,Bây giờ là hai giờ rưỡi.
+爸爸,bàba,ba ba,"bố, ba",我爸爸是老师。,Wǒ bàba shì lǎoshī.,Bố tôi là giáo viên.
+妈妈,māma,ma ma,"mẹ, má",我妈妈是医生。,Wǒ māma shì yīshēng.,Mẹ tôi là bác sĩ.
+哥哥,gēge,ca ca,anh trai,我哥哥是大学生。,Wǒ gēge shì dàxuéshēng.,Anh trai tôi là sinh viên đại học.
+姐姐,jiějie,tỷ tỷ,chị gái,我姐姐是老师。,Wǒ jiějie shì lǎoshī.,Chị gái tôi là giáo viên.
+弟弟,dìdi,đệ đệ,em trai,我弟弟是学生。,Wǒ dìdi shì xuéshēng.,Em trai tôi là học sinh.
+妹妹,mèimei,muội muội,em gái,我妹妹是学生。,Wǒ mèimei shì xuéshēng.,Em gái tôi là học sinh.
+儿子,érzi,nhi tử,con trai,我儿子五岁。,Wǒ érzi wǔ suì.,Con trai tôi năm tuổi.
+女儿,nǚ'ér,nữ nhi,con gái,我女儿三岁。,Wǒ nǚ’ér sān suì.,Con gái tôi ba tuổi.
+男,nán,nam,"nam, đàn ông",他是男老师。,Tā shì nán lǎoshī.,Thầy ấy là giáo viên nam.
+女,nǚ,nữ,"nữ, phụ nữ",她是女老师。,Tā shì nǚ lǎoshī.,Cô ấy là giáo viên nữ.
+名字,míngzi,danh tự,tên,你叫什么名字？,Nǐ jiào shénme míngzi?,Bạn tên là gì?
+人,rén,nhân,người,他是中国人。,Tā shì Zhōngguó rén.,Anh ấy là người Trung Quốc.
+叫,jiào,khiếu,"gọi, tên là",我叫小明。,Wǒ jiào Xiǎo Míng.,Tôi tên là Tiểu Minh.
+朋友,péngyou,bằng hữu,"bạn bè, bạn",他是我的好朋友。,tā shì wǒ de hǎo péngyou.,Cậu ấy là bạn tốt của tôi.
+男朋友,nánpéngyou,nam bằng hữu,bạn trai,她的男朋友是医生。,tā de nánpéngyou shì yīshēng.,Bạn trai của cô ấy là bác sĩ.
+女朋友,nǚpéngyou,nữ bằng hữu,bạn gái,他的女朋友很漂亮。,tā de nǚpéngyou hěn piàoliang.,Bạn gái của anh ấy rất xinh.
+同学,tóngxué,đồng học,"bạn học, bạn cùng trường",他是我的同学。,tā shì wǒ de tóngxué.,Cậu ấy là bạn học của tôi.
+们,men,môn,hậu tố số nhiều (cho người),我们是好朋友。,wǒmen shì hǎo péngyou.,Chúng tôi là bạn tốt.
+大家,dàjiā,đại gia,"mọi người, tất cả mọi người",大家好！,dàjiā hǎo!,Chào mọi người!
+小朋友,xiǎopéngyǒu,tiểu bằng hữu,"bạn nhỏ, em nhỏ",小朋友，你叫什么名字？,"xiǎopéngyǒu, nǐ jiào shénme míngzi?","Bạn nhỏ, em tên là gì?"
+先生,xiānsheng,tiên sinh,"ông, ngài, chồng",王先生，您好！,"Wáng xiānsheng, nín hǎo!","Ông Vương, chào ông ạ!"
+女士,nǚshì,nữ sĩ,"bà, cô (cách gọi lịch sự)",李女士，早上好！,"Lǐ nǚshì, zǎoshang hǎo!","Bà Lý, chào buổi sáng!"
+孩子,háizi,hài tử,"trẻ con, con cái",那个孩子很可爱。,nàge háizi hěn kě'ài.,Đứa trẻ đó rất đáng yêu.
+的,de,đích,trợ từ sở hữu (của),这是我的书。,zhè shì wǒ de shū.,Đây là sách của tôi.
+和,hé,hòa,"và, với",我和他是同学。,wǒ hé tā shì tóngxué.,Tôi và cậu ấy là bạn học.
+你们,nǐmen,nễ môn,"các bạn, các anh/chị",你们好！,nǐmen hǎo!,Chào các bạn!
+中国,Zhōngguó,trung quốc,Trung Quốc,中国很大。,Zhōngguó hěn dà.,Trung Quốc rất lớn.
+国,guó,quốc,"nước, quốc gia",中国是一个大国。,Zhōngguó shì yí gè dà guó.,Trung Quốc là một nước lớn.
+汉语,Hànyǔ,hán ngữ,"tiếng Hán, tiếng Trung",我学汉语。,Wǒ xué Hànyǔ.,Tôi học tiếng Hán.
+汉字,Hànzì,hán tự,chữ Hán,这个汉字怎么读？,Zhège Hànzì zěnme dú?,Chữ Hán này đọc thế nào?
+中文,Zhōngwén,trung văn,"tiếng Trung (chữ viết, ngôn ngữ)",我会说中文。,Wǒ huì shuō Zhōngwén.,Tôi biết nói tiếng Trung.
+认识,rènshi,nhận thức,"quen biết, nhận biết",认识你很高兴。,Rènshi nǐ hěn gāoxìng.,Rất vui được biết bạn.
+说,shuō,thuyết,nói,请说中文。,Qǐng shuō Zhōngwén.,Xin hãy nói tiếng Trung.
+问,wèn,vấn,hỏi,我问老师。,Wǒ wèn lǎoshī.,Tôi hỏi giáo viên.
+怎么,zěnme,chẩm ma,"thế nào, làm sao",你怎么去学校？,Nǐ zěnme qù xuéxiào?,Bạn đi đến trường bằng cách nào?
+怎么样,zěnmeyàng,chẩm ma dạng,"thế nào, ra sao",明天天气怎么样？,Míngtiān tiānqì zěnmeyàng?,Thời tiết ngày mai thế nào?
+今天,jīntiān,kim thiên,hôm nay,今天星期一。,Jīntiān xīngqīyī.,Hôm nay là thứ Hai.
+明天,míngtiān,minh thiên,ngày mai,明天星期二。,Míngtiān xīngqī'èr.,Ngày mai là thứ Ba.
+昨天,zuótiān,tạc thiên,hôm qua,昨天星期三。,Zuótiān xīngqīsān.,Hôm qua là thứ Tư.
+上午,shàngwǔ,thượng ngọ,buổi sáng (từ sáng đến trước 12 giờ),上午我有汉语课。,Shàngwǔ wǒ yǒu Hànyǔ kè.,Buổi sáng tôi có tiết tiếng Trung.
+下午,xiàwǔ,hạ ngọ,buổi chiều,下午三点半。,Xiàwǔ sān diǎn bàn.,Ba giờ rưỡi chiều.
+晚上,wǎnshang,vãn thượng,buổi tối,晚上七点吃晚饭。,Wǎnshang qī diǎn chī wǎnfàn.,Bảy giờ tối ăn cơm tối.
+中午,zhōngwǔ,trung ngọ,buổi trưa,中午十二点。,Zhōngwǔ shí'èr diǎn.,Mười hai giờ trưa.
+白天,báitiān,bạch thiên,ban ngày,白天我很忙。,Báitiān wǒ hěn máng.,Ban ngày tôi rất bận.
+天,tiān,thiên,ngày; trời,今天星期天。,Jīntiān xīngqītiān.,Hôm nay là Chủ nhật.
+星期,xīngqī,tinh kỳ,tuần; thứ (trong tuần),一个星期有七天。,Yí ge xīngqī yǒu qī tiān.,Một tuần có bảy ngày.
+星期日,xīngqīrì,tinh kỳ nhật,Chủ nhật,星期日我们不上课。,Xīngqīrì wǒmen bú shàngkè.,Chủ nhật chúng tôi không học.
+星期天,xīngqītiān,tinh kỳ thiên,Chủ nhật,星期天我休息。,Xīngqītiān wǒ xiūxi.,Chủ nhật tôi nghỉ.
+年,nián,niên,năm,一年有十二个月。,Yī nián yǒu shí'èr gè yuè.,Một năm có mười hai tháng.
+月,yuè,nguyệt,tháng,我的生日是五月。,Wǒ de shēngrì shì wǔyuè.,Sinh nhật của tôi là tháng năm.
+日,rì,nhật,"ngày (viết), mặt trời",十月一日是中国的节日。,Shíyuè yīrì shì Zhōngguó de jiérì.,Ngày 1 tháng 10 là ngày lễ của Trung Quốc.
+号,hào,hào,"ngày (số), số",今天几号？,Jīntiān jǐ hào?,Hôm nay là ngày mấy?
+今年,jīnnián,kim niên,năm nay,今年我十八岁。,Jīnnián wǒ shíbā suì.,Năm nay tôi mười tám tuổi.
+明年,míngnián,minh niên,năm sau,明年我去中国。,Míngnián wǒ qù Zhōngguó.,Năm sau tôi đi Trung Quốc.
+去年,qùnián,khứ niên,năm ngoái,去年我在北京。,Qùnián wǒ zài Běijīng.,Năm ngoái tôi ở Bắc Kinh.
+时候,shíhou,thời hậu,"lúc, khi",你什么时候来？,Nǐ shénme shíhou lái?,Bạn đến lúc nào?
+时间,shíjiān,thời gian,thời gian,现在时间还早。,Xiànzài shíjiān hái zǎo.,Bây giờ thời gian còn sớm.
+现在,xiànzài,hiện tại,"bây giờ, hiện tại",现在几点？,Xiànzài jǐ diǎn?,Bây giờ là mấy giờ?
+点,diǎn,điểm,giờ (điểm),现在三点。,Xiànzài sān diǎn.,Bây giờ là ba giờ.
+分,fēn,phân,phút,现在三点十分。,Xiànzài sān diǎn shí fēn.,Bây giờ là ba giờ mười phút.
+第,dì,đệ,thứ (số thứ tự),这是我的第一本书。,Zhè shì wǒ de dì yī běn shū.,Đây là cuốn sách thứ nhất của tôi.
+杯子,bēizi,bôi tử,"cái cốc, cái ly",桌子上有一个杯子。,zhuōzi shàng yǒu yī gè bēizi.,Trên bàn có một cái cốc.
+桌子,zhuōzi,trác tử,cái bàn,我的书在桌子上。,wǒ de shū zài zhuōzi shàng.,Sách của tôi ở trên bàn.
+椅子,yǐzi,ỷ tử,cái ghế,这把椅子很舒服。,zhè bǎ yǐzi hěn shūfu.,Cái ghế này rất thoải mái.
+书,shū,thư,sách,我喜欢看书。,wǒ xǐhuan kàn shū.,Tôi thích đọc sách.
+手机,shǒujī,thủ cơ,điện thoại di động,我的手机是新的。,wǒ de shǒujī shì xīn de.,Điện thoại của tôi là mới.
+电脑,diànnǎo,điện não,máy tính,我用电脑学习。,wǒ yòng diànnǎo xuéxí.,Tôi dùng máy tính để học.
+电视,diànshì,điện thị,"tivi, truyền hình",晚上我看电视。,wǎnshang wǒ kàn diànshì.,Buổi tối tôi xem tivi.
+电话,diànhuà,điện thoại,điện thoại (bàn),我给他打电话。,wǒ gěi tā dǎ diànhuà.,Tôi gọi điện cho anh ấy.
+东西,dōngxi,đông tây,"đồ vật, thứ",桌子上的东西是我的。,zhuōzi shàng de dōngxi shì wǒ de.,Đồ vật trên bàn là của tôi.
+衣服,yīfu,y phục,quần áo,这件衣服很漂亮。,zhè jiàn yīfu hěn piàoliang.,Bộ quần áo này rất đẹp.
+本,běn,bản,quyển (lượng từ cho sách),我买了三本书。,wǒ mǎi le sān běn shū.,Tôi đã mua ba quyển sách.
+个,gè,cá,"cái, chiếc (lượng từ chung)",我有两个杯子。,wǒ yǒu liǎng gè bēizi.,Tôi có hai cái cốc.
+上,shàng,thượng,"trên, phía trên; lên",桌子上有几本书？,Zhuōzi shàng yǒu jǐ běn shū?,Trên bàn có mấy quyển sách?
+下,xià,hạ,"dưới, phía dưới; xuống",椅子下边有一只猫。,Yǐzi xiàbian yǒu yì zhī māo.,Dưới ghế có một con mèo.
+里,lǐ,lý,"trong, bên trong",书店里的人很多。,Shūdiàn lǐ de rén hěn duō.,Người trong hiệu sách rất đông.
+外,wài,ngoại,"ngoài, bên ngoài",外边下雨了。,Wàibian xià yǔ le.,Bên ngoài mưa rồi.
+前,qián,tiền,"trước, phía trước",房子前边有一棵树。,Fángzi qiánbian yǒu yì kē shù.,Phía trước nhà có một cái cây.
+后,hòu,hậu,"sau, phía sau",房子后边有一个花园。,Fángzi hòubian yǒu yí gè huāyuán.,Phía sau nhà có một khu vườn.
+边,biān,biên,"bên, phía, cạnh",椅子旁边有一只猫。,Yǐzi pángbiān yǒu yì zhī māo.,Bên cạnh ghế có một con mèo.
+外边,wàibian,ngoại biên,bên ngoài,外边很冷。,Wàibian hěn lěng.,Bên ngoài rất lạnh.
+这,zhè,giá,"này, đây",这是我的书。,Zhè shì wǒ de shū.,Đây là sách của tôi.
+这边,zhèbiān,giá biên,"bên này, phía này",请来这边坐。,Qǐng lái zhèbiān zuò.,Mời đến bên này ngồi.
+这个,zhège,giá cá,"cái này, người này",这个手机是我的。,Zhège shǒujī shì wǒ de.,Cái điện thoại này là của tôi.
+这里,zhèlǐ,giá lý,"ở đây, chỗ này",这里是我的家。,Zhèlǐ shì wǒ de jiā.,Đây là nhà của tôi.
+这儿,zhèr,giá nhi,"ở đây, chỗ này",这儿有书吗？,Zhèr yǒu shū ma?,Ở đây có sách không?
+这些,zhèxiē,giá ta,những ... này,这些是我的书。,Zhèxiē shì wǒ de shū.,Đây là những quyển sách của tôi.
+那,nà,na,"đó, kia; thế thì",那是我的手机。,Nà shì wǒ de shǒujī.,Đó là điện thoại của tôi.
+那边,nàbiān,na biên,"phía bên kia, đằng kia",那边有椅子。,Nàbiān yǒu yǐzi.,Đằng kia có ghế.
+那个,nàge,na cá,"cái đó, người đó",那个杯子是我的。,Nàge bēizi shì wǒ de.,Cái cốc đó là của tôi.
+那里,nàlǐ,na lý,"ở đó, chỗ kia",那里有电脑。,Nàlǐ yǒu diànnǎo.,Ở đó có máy tính.
+那儿,nàr,na nhi,"ở đó, chỗ ấy",那儿有电视吗？,Nàr yǒu diànshì ma?,Ở đó có tivi không?
+那些,nàxiē,na ta,những ... kia/đó,那些是我的朋友。,Nàxiē shì wǒ de péngyou.,Những người kia là bạn của tôi.
+哪,nǎ,nả,nào,哪个是你的杯子？,Nǎge shì nǐ de bēizi?,Cái nào là cốc của bạn?
+哪个,nǎge,nả cá,"cái nào, người nào",哪个是你的手机？,Nǎge shì nǐ de shǒujī?,Cái nào là điện thoại của bạn?
+哪里,nǎlǐ,nả lý,ở đâu,你住在哪里？,Nǐ zhù zài nǎlǐ?,Bạn sống ở đâu?
+哪儿,nǎr,nả nhi,ở đâu,你去哪儿？,Nǐ qù nǎr?,Bạn đi đâu?
+吗,ma,ma,không? (trợ từ nghi vấn),你好吗？,Nǐ hǎo ma?,Bạn khỏe không?
+哪些,nǎxiē,nả ta,những nào,哪些是你的书？,Nǎxiē shì nǐ de shū?,Những quyển nào là sách của bạn?
+谁,shéi,thùy,ai,谁是你的老师？,Shéi shì nǐ de lǎoshī?,Ai là giáo viên của bạn?
+什么,shénme,thậm ma,cái gì,你叫什么名字？,Nǐ jiào shénme míngzi?,Bạn tên là gì?
+多少,duōshao,đa thiểu,bao nhiêu,你们班有多少学生？,Nǐmen bān yǒu duōshao xuésheng?,Lớp của bạn có bao nhiêu học sinh?
+几,jǐ,kỷ,mấy,你有几本书？,Nǐ yǒu jǐ běn shū?,Bạn có mấy quyển sách?
+都,dōu,đô,"đều, tất cả",我们都是学生。,Wǒmen dōu shì xuésheng.,Chúng tôi đều là học sinh.
+些,xiē,ta,"một ít, những",我买了一些水果。,Wǒ mǎi le yìxiē shuǐguǒ.,Tôi đã mua một ít trái cây.
+一半,yíbàn,nhất bán,một nửa,我吃了一半。,Wǒ chī le yíbàn.,Tôi đã ăn một nửa.
+一点儿,yìdiǎnr,nhất điểm nhi,một chút,请给我一点儿水。,Qǐng gěi wǒ yìdiǎnr shuǐ.,Xin cho tôi một chút nước.
+一下,yíxià,nhất hạ,"một chút, một lát",请等一下。,Qǐng děng yíxià.,Xin đợi một chút.
+一些,yìxiē,nhất ta,"một ít, một số",我买了一些书。,Wǒ mǎi le yìxiē shū.,Tôi đã mua một ít sách.
+少,shǎo,thiểu,"ít, thiếu",这里的人很少。,Zhèlǐ de rén hěn shǎo.,Người ở đây rất ít.
+有的,yǒude,hữu đích,"có cái, có người",有的人喜欢茶，有的人喜欢咖啡。,"Yǒude rén xǐhuan chá, yǒude rén xǐhuan kāfēi.","Có người thích trà, có người thích cà phê."
+大,dà,đại,"to, lớn",这个杯子很大。,zhège bēizi hěn dà.,Cái cốc này rất to.
+小,xiǎo,tiểu,"nhỏ, bé",我的手机很小。,wǒ de shǒujī hěn xiǎo.,Điện thoại của tôi rất nhỏ.
+漂亮,piàoliang,phiêu lượng,xinh đẹp,你女儿真漂亮！,nǐ nǚ'ér zhēn piàoliang!,Con gái bạn thật xinh!
+新,xīn,tân,mới,这是我的新电脑。,zhè shì wǒ de xīn diànnǎo.,Đây là máy tính mới của tôi.
+好,hǎo,hảo,"tốt, khỏe",今天天气很好。,jīntiān tiānqì hěn hǎo.,Thời tiết hôm nay rất tốt.
+忙,máng,mang,bận,我爸爸很忙。,wǒ bàba hěn máng.,Bố tôi rất bận.
+高兴,gāoxìng,cao hứng,vui mừng,认识你很高兴。,rènshi nǐ hěn gāoxìng.,Rất vui được biết bạn.
+晚,wǎn,vãn,"muộn, tối",现在很晚了。,xiànzài hěn wǎn le.,Bây giờ muộn rồi.
+早,zǎo,tảo,sớm,早上好！,zǎoshang hǎo!,Chào buổi sáng!
+贵,guì,quý,"đắt, quý",这个手机太贵了！,zhège shǒujī tài guì le!,Cái điện thoại này đắt quá!
+便宜,piányi,tiện nghi,rẻ,这件衣服很便宜。,zhè jiàn yīfu hěn piányi.,Bộ quần áo này rất rẻ.
+冷,lěng,lãnh,lạnh,今天很冷。,jīntiān hěn lěng.,Hôm nay rất lạnh.
+天气,tiānqì,thiên khí,thời tiết,今天天气很好。,Jīntiān tiānqì hěn hǎo.,Hôm nay thời tiết rất đẹp.
+雨,yǔ,vũ,mưa,雨很大。,Yǔ hěn dà.,Mưa rất to.
+下雨,xià yǔ,hạ vũ,mưa (rơi),明天会下雨吗？,Míngtiān huì xià yǔ ma?,Mai trời có mưa không?
+雪,xuě,tuyết,tuyết,雪很大。,Xuě hěn dà.,Tuyết rất dày.
+热,rè,nhiệt,nóng,今天很热。,Jīntiān hěn rè.,Hôm nay rất nóng.
+要,yào,yếu,"muốn, cần, phải",我要学习汉语。,Wǒ yào xuéxí Hànyǔ.,Tôi muốn học tiếng Trung.
+能,néng,năng,"có thể, có khả năng",你明天能不能去？,Nǐ míngtiān néng bu néng qù?,Mai bạn có đi được không?
+可以,kěyǐ,khả dĩ,"có thể, được phép",这儿不可以吃东西。,Zhèr bù kěyǐ chī dōngxi.,Ở đây không được ăn uống.
+会,huì,hội,"biết, sẽ",我会说中文。,Wǒ huì shuō Zhōngwén.,Tôi biết nói tiếng Trung.
+想,xiǎng,tưởng,"muốn, nhớ",我想买一些水果。,Wǒ xiǎng mǎi yìxiē shuǐguǒ.,Tôi muốn mua một ít hoa quả.
+狗,gǒu,cẩu,con chó,我家有一只小狗。,Wǒ jiā yǒu yì zhī xiǎo gǒu.,Nhà tôi có một con chó nhỏ.
+猫,māo,miêu,con mèo,那只猫在椅子上。,Nà zhī māo zài yǐzi shàng.,Con mèo đó ở trên ghế.
+包子,bāozi,bao tử,bánh bao,早上我吃了一个包子。,Zǎoshang wǒ chī le yí ge bāozi.,Buổi sáng tôi đã ăn một cái bánh bao.
+牛奶,niúnǎi,ngưu nãi,sữa bò,我每天喝一杯牛奶。,Wǒ měitiān hē yì bēi niúnǎi.,Tôi uống một cốc sữa mỗi ngày.
+鸡蛋,jīdàn,kê đản,trứng gà,我早上吃了一个鸡蛋。,Wǒ zǎoshang chī le yí ge jīdàn.,Buổi sáng tôi đã ăn một quả trứng gà.
+苹果,píngguǒ,bình quả,quả táo,这个苹果很大。,Zhège píngguǒ hěn dà.,Quả táo này rất to.
+米饭,mǐfàn,mễ phạn,cơm,我中午吃米饭和菜。,Wǒ zhōngwǔ chī mǐfàn hé cài.,Buổi trưa tôi ăn cơm và thức ăn.
+面包,miànbāo,miến bao,bánh mì,我早上吃面包和牛奶。,Wǒ zǎoshang chī miànbāo hé niúnǎi.,Buổi sáng tôi ăn bánh mì và uống sữa.
+面条儿,miàntiáor,miến điều nhi,mì sợi,我喜欢吃面条儿。,Wǒ xǐhuan chī miàntiáor.,Tôi thích ăn mì sợi.
+饺子,jiǎozi,giảo tử,bánh chẻo,晚上我们吃饺子。,Wǎnshang wǒmen chī jiǎozi.,Buổi tối chúng tôi ăn bánh chẻo.
+饭,fàn,phạn,"cơm, bữa ăn",你吃饭了吗？,Nǐ chīfàn le ma?,Bạn ăn cơm chưa?
+菜,cài,thái,"món ăn, rau",这个菜很好吃。,Zhège cài hěn hǎochī.,Món ăn này rất ngon.
+它们,tāmen,tha môn,"chúng, chúng nó (đồ vật, động vật)",它们是我的狗和猫。,Tāmen shì wǒ de gǒu hé māo.,Chúng là chó và mèo của tôi.
+茶,chá,trà,"trà, chè",我喝一杯茶。,wǒ hē yì bēi chá,Tôi uống một cốc trà.
+水,shuǐ,thủy,nước,我要喝水。,wǒ yào hē shuǐ,Tôi muốn uống nước.
+喝,hē,hát,uống,你喝什么？,nǐ hē shénme,Bạn uống gì?
+吃,chī,cật,ăn,我吃米饭。,wǒ chī mǐfàn,Tôi ăn cơm.
+好吃,hǎochī,hảo cật,ngon (đồ ăn),这个菜很好吃。,zhège cài hěn hǎochī,Món này rất ngon.
+好看,hǎokàn,hảo khán,"đẹp, hay (xem)",你的衣服很好看。,nǐ de yīfu hěn hǎokàn,Quần áo của bạn rất đẹp.
+好听,hǎotīng,hảo thính,"hay (nghe), êm tai",这首歌很好听。,zhè shǒu gē hěn hǎotīng,Bài hát này rất hay.
+好玩儿,hǎowánr,hảo ngoạn nhi,"vui, thú vị",这个地方很好玩儿。,zhège dìfang hěn hǎowánr,Nơi này rất vui.
+水果,shuǐguǒ,thủy quả,"hoa quả, trái cây",我吃一些水果。,wǒ chī yìxiē shuǐguǒ,Tôi ăn một ít hoa quả.
+做饭,zuò fàn,tố phạn,"nấu cơm, nấu ăn",妈妈在做饭。,māma zài zuòfàn,Mẹ đang nấu cơm.
+晚饭,wǎnfàn,vãn phạn,"cơm tối, bữa tối",我们吃晚饭吧。,wǒmen chī wǎnfàn ba,Chúng ta ăn cơm tối nhé.
+午饭,wǔfàn,ngọ phạn,"cơm trưa, bữa trưa",我中午吃午饭。,wǒ zhōngwǔ chī wǔfàn,Tôi ăn cơm trưa vào buổi trưa.
+早饭,zǎofàn,tảo phạn,bữa sáng,我早上吃早饭。,Wǒ zǎoshang chī zǎofàn.,Buổi sáng tôi ăn sáng.
+早上,zǎoshang,tảo thượng,buổi sáng,早上好！,Zǎoshang hǎo!,Chào buổi sáng!
+饭店,fàndiàn,phạn điếm,"nhà hàng, khách sạn",我们去饭店吃饭吧。,Wǒmen qù fàndiàn chīfàn ba.,Chúng ta đến nhà hàng ăn cơm đi.
+请,qǐng,thỉnh,"mời, xin",请喝茶。,Qǐng hē chá.,Mời uống trà.
+请问,qǐngwèn,thỉnh vấn,xin hỏi,请问，饭店在哪儿？,"Qǐngwèn, fàndiàn zài nǎr?","Xin hỏi, nhà hàng ở đâu?"
+吧,ba,ba,"nhé, đi, thôi",我们走吧。,Wǒmen zǒu ba.,Chúng ta đi thôi.
+了,le,liễu,rồi (trợ từ),八点了，起床吧。,"Bā diǎn le, qǐchuáng ba.","Tám giờ rồi, dậy đi."
+呢,ne,ni,"nhỉ, thế còn, đang",我是中国人，你呢？,"Wǒ shì Zhōngguóren, nǐ ne?","Tôi là người Trung Quốc, còn bạn?"
+太,tài,thái,"quá, rất",太好了！,Tài hǎo le!,Tốt quá!
+真,zhēn,chân,"thật, thực sự",这个饭店真好！,Zhège fàndiàn zhēn hǎo!,Nhà hàng này thật tốt!
+不要,búyào,bất yếu,"không cần, đừng",请不要说话。,Qǐng búyào shuōhuà.,Xin đừng nói chuyện.
+商店,shāngdiàn,thương điếm,cửa hàng,这个商店很大。,Zhège shāngdiàn hěn dà.,Cửa hàng này rất lớn.
+超市,chāoshì,siêu thị,siêu thị,我去超市买水果。,Wǒ qù chāoshì mǎi shuǐguǒ.,Tôi đi siêu thị mua trái cây.
+店,diàn,điếm,"cửa hàng, tiệm",这家店很小。,Zhè jiā diàn hěn xiǎo.,Cửa hàng này rất nhỏ.
+买,mǎi,mãi,mua,我买一个杯子。,Wǒ mǎi yí ge bēizi.,Tôi mua một cái cốc.
+卖,mài,mại,bán,这个商店卖水果。,Zhège shāngdiàn mài shuǐguǒ.,Cửa hàng này bán trái cây.
+钱,qián,tiền,tiền,我没有钱。,Wǒ méiyǒu qián.,Tôi không có tiền.
+元,yuán,nguyên,tệ (đơn vị tiền Trung Quốc),这本书二十元。,Zhè běn shū èrshí yuán.,Quyển sách này 20 tệ.
+块,kuài,khối,"tệ (đơn vị tiền, khẩu ngữ)",包子三块一个。,Bāozi sān kuài yí ge.,Bánh bao 3 tệ một cái.
+件,jiàn,kiện,"cái, chiếc (lượng từ cho quần áo, sự việc)",我买了一件衣服。,Wǒ mǎi le yí jiàn yīfu.,Tôi đã mua một bộ quần áo.
+穿,chuān,xuyên,"mặc, xỏ (quần áo, giày)",今天冷，多穿衣服。,"Jīntiān lěng, duō chuān yīfu.","Hôm nay lạnh, mặc thêm quần áo."
+喜欢,xǐhuan,hỷ hoan,thích,我喜欢唱歌。,Wǒ xǐhuan chànggē.,Tôi thích hát.
+看,kàn,khán,"xem, nhìn",我看电视。,Wǒ kàn diànshì.,Tôi xem TV.
+听,tīng,thính,nghe,我喜欢听音乐。,Wǒ xǐhuan tīng yīnyuè.,Tôi thích nghe nhạc.
+唱,chàng,xướng,hát,她唱得很好。,Tā chàng de hěn hǎo.,Cô ấy hát rất hay.
+歌,gē,ca,bài hát,这首歌很好听。,Zhè shǒu gē hěn hǎotīng.,Bài hát này rất hay.
+玩,wán,ngoạn,"chơi, chơi đùa",孩子们在公园玩。,Háizimen zài gōngyuán wán.,Bọn trẻ chơi ở công viên.
+觉得,juéde,giác đắc,"cảm thấy, nghĩ rằng",我觉得这个电影很好看。,Wǒ juéde zhège diànyǐng hěn hǎokàn.,Tôi thấy bộ phim này rất hay.
+开,kāi,khai,"mở, lái (xe)",请开一下门。,Qǐng kāi yíxià mén.,Xin mở cửa một chút.
+开车,kāichē,khai xa,"lái xe, đi xe",我爸爸开车去上班。,Wǒ bàba kāichē qù shàngbān.,Bố tôi lái xe đi làm.
+看见,kànjiàn,khán kiến,nhìn thấy,我看见他了。,Wǒ kànjiàn tā le.,Tôi đã nhìn thấy anh ấy.
+电影,diànyǐng,điện ảnh,"phim, điện ảnh",我们去看电影吧。,Wǒmen qù kàn diànyǐng ba.,Chúng ta đi xem phim nhé.
+车,chē,xa,xe,我坐车去学校。,Wǒ zuò chē qù xuéxiào.,Tôi đi xe đến trường.
+出租车,chūzūchē,xuất tô xa,taxi,我坐出租车去饭店。,Wǒ zuò chūzūchē qù fàndiàn.,Tôi đi taxi đến nhà hàng.
+火车,huǒchē,hỏa xa,tàu hỏa,火车站在哪儿？,Huǒchēzhàn zài nǎr?,Ga tàu hỏa ở đâu?
+飞机,fēijī,phi cơ,máy bay,我坐飞机去中国。,Wǒ zuò fēijī qù Zhōngguó.,Tôi đi máy bay đến Trung Quốc.
+去,qù,khứ,"đi, đến (nơi khác)",我去商店买东西。,Wǒ qù shāngdiàn mǎi dōngxi.,Tôi đi cửa hàng mua đồ.
+到,dào,đáo,"đến, tới",火车到站了。,Huǒchē dào zhàn le.,Tàu hỏa đến ga rồi.
+来,lái,lai,"đến, tới (hướng về người nói)",请来我家玩儿。,Qǐng lái wǒ jiā wánr.,Mời bạn đến nhà tôi chơi.
+回,huí,hồi,"về, trở lại; lần (lượng từ)",我下午回家。,Wǒ xiàwǔ huí jiā.,Chiều nay tôi về nhà.
+坐,zuò,tọa,ngồi; đi (phương tiện),请坐。,Qǐng zuò.,Mời ngồi.
+在,zài,tại,"ở, tại; đang",我在家。,Wǒ zài jiā.,Tôi ở nhà.
+找,zhǎo,trảo,"tìm, tìm kiếm",我在找我的车。,Wǒ zài zhǎo wǒ de chē.,Tôi đang tìm xe của tôi.
+再,zài,tái,"lại, nữa",请再说一次。,Qǐng zài shuō yí cì.,Xin nói lại một lần nữa.
+家,jiā,gia,"nhà, gia đình; lượng từ cho cửa hàng, công ty",我家有四口人。,Wǒ jiā yǒu sì kǒu rén.,Nhà tôi có bốn người.
+家人,jiārén,gia nhân,"người nhà, gia đình",我家人都在中国。,Wǒ jiārén dōu zài Zhōngguó.,Người nhà tôi đều ở Trung Quốc.
+公司,gōngsī,công ty,công ty,他在一家公司工作。,Tā zài yì jiā gōngsī gōngzuò.,Anh ấy làm việc ở một công ty.
+学校,xuéxiào,học hiệu,trường học,我们学校很大。,Wǒmen xuéxiào hěn dà.,Trường chúng tôi rất lớn.
+医生,yīshēng,y sinh,bác sĩ,我妈妈是医生。,Wǒ māma shì yīshēng.,Mẹ tôi là bác sĩ.
+医院,yīyuàn,y viện,bệnh viện,医院在超市后边。,Yīyuàn zài chāoshì hòubiān.,Bệnh viện ở phía sau siêu thị.
+课,kè,khóa,"bài học, tiết học, môn học",今天我有三节课。,Jīntiān wǒ yǒu sān jié kè.,Hôm nay tôi có ba tiết học.
+口,kǒu,khẩu,miệng; lượng từ cho người trong gia đình,我家有三口人。,Wǒ jiā yǒu sān kǒu rén.,Nhà tôi có ba người.
+房间,fángjiān,phòng gian,căn phòng,这个房间很大。,Zhège fángjiān hěn dà.,Căn phòng này rất lớn.
+电影院,diànyǐngyuàn,điện ảnh viện,rạp chiếu phim,电影院在哪儿？,Diànyǐngyuàn zài nǎr?,Rạp chiếu phim ở đâu?
+住,zhù,trú,"ở, sống, cư trú",我住在学校。,Wǒ zhù zài xuéxiào.,Tôi sống ở trường.
+学,xué,học,học,我学汉语。,wǒ xué hànyǔ.,Tôi học tiếng Trung.
+学习,xuéxí,học tập,học tập,我们学习汉语。,wǒmen xuéxí hànyǔ.,Chúng tôi học tiếng Trung.
+读,dú,độc,đọc,我读课文。,wǒ dú kèwén.,Tôi đọc bài khóa.
+写,xiě,tả,viết,我写字。,wǒ xiě zì.,Tôi viết chữ.
+字,zì,tự,chữ,这个字怎么写？,zhège zì zěnme xiě?,Chữ này viết thế nào?
+问题,wèntí,vấn đề,"vấn đề, câu hỏi",我有一个问题。,wǒ yǒu yí ge wèntí.,Tôi có một câu hỏi.
+上课,shàngkè,thượng khóa,"lên lớp, vào học",我们八点上课。,wǒmen bā diǎn shàngkè.,Chúng tôi học lúc 8 giờ.
+下课,xiàkè,hạ khóa,"tan học, hết giờ",我们四点下课。,wǒmen sì diǎn xiàkè.,Chúng tôi tan học lúc 4 giờ.
+学生,xuéshēng,học sinh,"học sinh, sinh viên",我是学生。,wǒ shì xuéshēng.,Tôi là học sinh.
+老师,lǎoshī,lão sư,"giáo viên, thầy cô",王老师很好。,Wáng lǎoshī hěn hǎo.,Cô Vương rất tốt.
+小学,xiǎoxué,tiểu học,trường tiểu học,我妹妹上小学。,wǒ mèimei shàng xiǎoxué.,Em gái tôi học tiểu học.
+小学生,xiǎoxuéshēng,tiểu học sinh,học sinh tiểu học,我弟弟是小学生。,wǒ dìdi shì xiǎoxuéshēng.,Em trai tôi là học sinh tiểu học.
+大学,dàxué,đại học,đại học,我姐姐在大学读书。,Wǒ jiějie zài dàxué dúshū.,Chị gái tôi học đại học.
+大学生,dàxuéshēng,đại học sinh,sinh viên,我哥哥是大学生。,Wǒ gēge shì dàxuéshēng.,Anh trai tôi là sinh viên.
+中学,zhōngxué,trung học,trường trung học,中学在超市旁边。,Zhōngxué zài chāoshì pángbiān.,Trường trung học ở cạnh siêu thị.
+中学生,zhōngxuéshēng,trung học sinh,học sinh trung học,中学生在上课。,Zhōngxuéshēng zài shàngkè.,Học sinh trung học đang lên lớp.
+上学,shàngxué,thượng học,đi học,我早上七点上学。,Wǒ zǎoshang qī diǎn shàngxué.,Tôi đi học lúc 7 giờ sáng.
+读书,dúshū,độc thư,đọc sách; học hành,我在读书。,Wǒ zài dúshū.,Tôi đang đọc sách.
+小时,xiǎoshí,tiểu thời,giờ (đơn vị thời gian),我学习两个小时。,Wǒ xuéxí liǎng ge xiǎoshí.,Tôi học hai tiếng.
+工作,gōngzuò,công tác,công việc; làm việc,我的工作很忙。,Wǒ de gōngzuò hěn máng.,Công việc của tôi rất bận.
+上班,shàngbān,thượng ban,đi làm,我早上八点上班。,Wǒ zǎoshang bā diǎn shàngbān.,Tôi đi làm lúc 8 giờ sáng.
+下班,xiàbān,hạ ban,tan làm,我下午五点下班。,Wǒ xiàwǔ wǔ diǎn xiàbān.,Tôi tan làm lúc 5 giờ chiều.
+打电话,dǎ diànhuà,đả điện thoại,gọi điện thoại,我给妈妈打电话。,Wǒ gěi māma dǎ diànhuà.,Tôi gọi điện cho mẹ.
+事,shì,sự,"việc, sự việc",我今天有事。,Wǒ jīntiān yǒu shì.,Hôm nay tôi có việc.
+是,shì,thị,là,他是老师。,Tā shì lǎoshī.,Anh ấy là giáo viên.
+书店,shūdiàn,thư điếm,hiệu sách,我去书店买书。,Wǒ qù shūdiàn mǎi shū.,Tôi đi hiệu sách mua sách.
+病,bìng,bệnh,"bệnh, ốm",他病了，今天没来上课。,"tā bìng le, jīntiān méi lái shàngkè.","Anh ấy ốm rồi, hôm nay không đến lớp."
+生病,shēngbìng,sinh bệnh,"bị ốm, mắc bệnh",小明生病了，在家休息。,"Xiǎomíng shēngbìng le, zài jiā xiūxi.","Tiểu Minh bị ốm rồi, ở nhà nghỉ ngơi."
+看病,kànbìng,khán bệnh,"khám bệnh, đi khám",王老师今天去医院看病。,Wáng lǎoshī jīntiān qù yīyuàn kànbìng.,Hôm nay cô Vương đi bệnh viện khám bệnh.
+休息,xiūxi,hưu tức,nghỉ ngơi,你累了，休息一下吧。,"nǐ lèi le, xiūxi yíxià ba.","Bạn mệt rồi, nghỉ ngơi một chút đi."
+睡,shuì,thụy,ngủ,我每天睡八个小时。,wǒ měitiān shuì bā ge xiǎoshí.,Tôi ngủ tám tiếng mỗi ngày.
+睡觉,shuìjiào,thụy giác,"đi ngủ, ngủ",太晚了，我们去睡觉吧。,"tài wǎn le, wǒmen qù shuìjiào ba.","Muộn quá rồi, chúng ta đi ngủ thôi."
+起床,qǐchuáng,khởi sàng,"thức dậy, ra khỏi giường",我每天七点起床。,wǒ měitiān qī diǎn qǐchuáng.,Tôi thức dậy lúc bảy giờ mỗi ngày.
+喂,wèi,uy,"a lô, này (gọi)",喂，请问，李老师在吗？,"wèi, qǐngwèn, Lǐ lǎoshī zài ma?","A lô, cho hỏi cô Lý có ở đó không?"
+对不起,duìbuqǐ,đối bất khởi,xin lỗi,对不起，我来晚了。,"duìbuqǐ, wǒ lái wǎn le.","Xin lỗi, tôi đến muộn."
+没关系,méi guānxi,một quan hệ,không sao đâu,对不起！没关系。,duìbuqǐ! méi guānxi.,Xin lỗi! Không sao đâu.
+知道,zhīdào,tri đạo,biết,我知道他是老师。,Wǒ zhīdào tā shì lǎoshī.,Tôi biết anh ấy là giáo viên.
+非常,fēicháng,phi thường,"vô cùng, rất",这个菜非常好吃。,Zhège cài fēicháng hǎochī.,Món ăn này rất ngon.
+很,hěn,ngận,rất,我很好。,Wǒ hěn hǎo.,Tôi khỏe.
+爱,ài,ái,"yêu, thích",我爱我的家人。,Wǒ ài wǒ de jiārén.,Tôi yêu gia đình tôi.
+对,duì,đối,đúng; đối với,你说得对。,Nǐ shuō de duì.,Bạn nói đúng.
+还,hái,hoàn,"vẫn, còn",他还在家。,Tā hái zài jiā.,Anh ấy vẫn còn ở nhà.
+也,yě,dã,cũng,我也喜欢猫。,Wǒ yě xǐhuan māo.,Tôi cũng thích mèo.
+多,duō,đa,nhiều; hơn (số lượng),我们学校有很多学生。,Wǒmen xuéxiào yǒu hěn duō xuésheng.,Trường học của chúng tôi có rất nhiều học sinh.
+他们,tāmen,tha môn,"họ, chúng (nam hoặc hỗn hợp)",他们是我的同学。,Tāmen shì wǒ de tóngxué.,Họ là bạn học của tôi.
+有点儿,yǒudiǎnr,hữu điểm nhi,"hơi, một chút (thường tiêu cực)",今天有点儿冷。,Jīntiān yǒudiǎnr lěng.,Hôm nay hơi lạnh.
+分钟,fēnzhōng,phân chung,phút,我等你十分钟。,Wǒ děng nǐ shí fēnzhōng.,Tôi đợi bạn mười phút.
+她们,tāmen,tha môn,"họ, chúng (nữ)",她们是我的姐姐。,Tāmen shì wǒ de jiějie.,Họ là chị gái của tôi.
+有些,yǒuxiē,hữu ta,"một số, có những",有些苹果很好吃。,Yǒuxiē píngguǒ hěn hǎochī.,Một số quả táo rất ngon.
+有,yǒu,hữu,có,我有一个苹果。,Wǒ yǒu yí ge píngguǒ.,Tôi có một quả táo.
+没有,méiyǒu,một hữu,không có,我没有钱。,Wǒ méiyǒu qián.,Tôi không có tiền.
+只,zhī,chích,"con (lượng từ cho động vật, đồ vật)",我有一只小猫。,Wǒ yǒu yì zhī xiǎo māo.,Tôi có một con mèo nhỏ.
+谢谢,xièxie,tạ tạ,cảm ơn,谢谢你的水果。,xièxie nǐ de shuǐguǒ.,Cảm ơn bạn vì hoa quả.
+再见,zàijiàn,tái kiến,tạm biệt,老师再见！,lǎoshī zàijiàn!,Tạm biệt thầy cô!
+没事,méishì,một sự,"không sao, không có gì",对不起！没事。,duìbuqǐ! méishì.,Xin lỗi! Không sao.
+不客气,bú kèqi,bất khách khí,"đừng khách sáo, không có gì",不客气，这是我应该做的。,"bú kèqi, zhè shì wǒ yīnggāi zuò de.","Đừng khách sáo, đây là việc tôi nên làm."
+不,bù,bất,không,我不喝茶。,wǒ bù hē chá.,Tôi không uống trà.
+给,gěi,cấp,"cho, đưa; giúp",请给我一杯水。,qǐng gěi wǒ yì bēi shuǐ.,Xin cho tôi một cốc nước.
+见,jiàn,kiến,"gặp, thấy",明天见！,míngtiān jiàn!,Ngày mai gặp!
+说话,shuōhuà,thuyết thoại,nói chuyện,请别说话。,qǐng bié shuōhuà.,Xin đừng nói chuyện.
+听见,tīngjiàn,thính kiến,nghe thấy,我听见你说话了。,wǒ tīngjiàn nǐ shuōhuà le.,Tôi nghe thấy bạn nói chuyện.
+正在,zhèngzài,chính tại,đang,我正在吃饭。,wǒ zhèngzài chīfàn.,Tôi đang ăn cơm.
+做,zuò,tố,làm,你在做什么？,nǐ zài zuò shénme?,Bạn đang làm gì?

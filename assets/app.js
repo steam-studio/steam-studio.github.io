@@ -36,6 +36,78 @@
       });
     });
   });
+
+  // tên tiếng Việt -> tiếng Trung (zhtools.py)
+  d.querySelectorAll('.nt').forEach(function (n) {
+    var D = JSON.parse(n.querySelector('.nt-d').textContent), inp = n.querySelector('input'), out = n.querySelector('.nt-o'), pick = {}, trad = false, words = [];
+    var T = /[\u0300\u0301\u0303\u0309\u0323]/g;
+    function key(s) {
+      var x = s.toLowerCase().replace(/đ/g, 'd_').normalize('NFD');
+      return x.replace(T, '').normalize('NFC') + (x.match(T) || []).join('');
+    }
+    function look(w, i, len) {
+      var k = key(w), a = i === 0 && len > 1 ? ['S', 'G'] : ['G', 'S'];
+      return D[a[0]][k] || D[a[1]][k];
+    }
+    function el(t, c, x) { var e = d.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e; }
+    function draw() {
+      out.textContent = '';
+      if (!words.length) return;
+      var han = '', py = [], miss = [], row = el('span', 'cells'), more = el('div', 'nt-m');
+      words.forEach(function (w, i) {
+        var o = look(w, i, words.length), c = o && o[pick[i] || 0], b = el('span', 'cell-w');
+        var W = w.charAt(0).toUpperCase() + w.slice(1).toLowerCase();
+        b.appendChild(el('span', 'cell-p py', c ? c[2] : '–'));
+        var z = el('span', 'cell zh', c ? c[trad ? 1 : 0] : '?'); z.lang = trad ? 'zh-Hant' : 'zh-Hans'; b.appendChild(z);
+        b.appendChild(el('span', 'cell-h', W)); row.appendChild(b);
+        if (!c) { miss.push(W); return; }
+        han += c[trad ? 1 : 0]; py.push(c[2]);
+        var g = el('div', 'nt-c'); g.appendChild(el('b', '', W + ': '));
+        o.forEach(function (x, k) {
+          var t = x[trad ? 1 : 0] + ' ' + x[3];
+          if (o.length === 1) { g.appendChild(el('span', '', t)); return; }
+          var q = el('button', '', t); q.type = 'button'; q.setAttribute('aria-pressed', k === (pick[i] || 0));
+          q.addEventListener('click', function () { pick[i] = k; draw(); }); g.appendChild(q);
+        });
+        more.appendChild(g);
+      });
+      out.appendChild(row);
+      if (miss.length) {
+        var plainv = !/[^\x00-\x7f]/.test(words.join(''));
+        out.appendChild(el('p', 'nt-w', 'Chưa có chữ cho: ' + miss.join(', ') + '. ' + (plainv ? 'Bạn hãy gõ đủ dấu tiếng Việt.' : 'Đây có thể là tên thuần Việt, xem cách chọn chữ theo nghĩa ở bên dưới.')));
+      } else {
+        var cap = function (s) { return s.charAt(0).toUpperCase() + s.slice(1); };
+        var thi = words.length > 2 && key(words[1]) === key('Thị');
+        var gv = py.slice(thi ? 2 : 1).map(function (s, i) { return i && /^[aāáǎàeēéěèoōóǒò]/.test(s) ? "'" + s : s; }).join('');
+        var full = cap(py[0]) + (thi ? ' Shì' : '') + (gv ? ' ' + cap(gv) : '');
+        var r = el('p', 'nt-t'), z = el('span', 'zh', han); z.lang = trad ? 'zh-Hant' : 'zh-Hans';
+        r.appendChild(z); r.appendChild(el('i', 'py', full));
+        var cp = el('button', 'nt-cp', 'Chép'); cp.type = 'button';
+        cp.addEventListener('click', function () { navigator.clipboard.writeText(han + ' (' + full + ')').then(function () { cp.textContent = 'Đã chép'; }); });
+        r.appendChild(cp); out.appendChild(r);
+      }
+      out.appendChild(more);
+      var tb = el('button', 'nt-tr', trad ? 'Đổi về giản thể' : 'Xem chữ phồn thể'); tb.type = 'button';
+      tb.addEventListener('click', function () { trad = !trad; draw(); }); out.appendChild(tb);
+    }
+    function go(s) { words = s.normalize('NFC').trim().split(/[\s,.]+/).filter(Boolean).slice(0, 7); pick = {}; draw(); }
+    n.querySelector('form').addEventListener('submit', function (e) { e.preventDefault(); go(inp.value); });
+    n.querySelectorAll('.nt-e button').forEach(function (b) { b.addEventListener('click', function () { inp.value = b.textContent; go(inp.value); }); });
+    go('Nguyễn Minh Anh');
+  });
+  // bảng từ HSK: che cột để tự kiểm tra, chạm vào ô để xem, in
+  d.querySelectorAll('.hb').forEach(function (h) {
+    var A = h.closest('.art');
+    h.querySelectorAll('button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        if (b.dataset.h === 'print') { window.print(); return; }
+        var on = A.classList.toggle('hide-' + b.dataset.h);
+        b.setAttribute('aria-pressed', on);
+        A.querySelectorAll('.show').forEach(function (x) { x.classList.remove('show'); });
+      });
+    });
+    A.addEventListener('click', function (e) { var t = e.target.closest('.hsk td'); if (t) t.classList.toggle('show'); });
+  });
   var toc = d.querySelectorAll('.toc a');
   if (toc.length && innerWidth <= 1000) d.querySelector('.toc details').removeAttribute('open');
   if (toc.length && 'IntersectionObserver' in window) {
