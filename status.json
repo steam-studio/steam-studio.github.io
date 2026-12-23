@@ -171,9 +171,13 @@
    "live": false,
    "slug": "tidesort"
   },
+  "com.steamstudio.tidytraces": {
+   "live": false,
+   "slug": "tidy-traces"
+  },
   "com.steamstudio.vuonque": {
    "live": true,
-   "rating": 4.3,
+   "rating": 4.6,
    "slug": "vuon-que"
   },
   "com.steamstudio.whisperline": {

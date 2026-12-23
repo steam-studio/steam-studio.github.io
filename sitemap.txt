@@ -40,6 +40,7 @@ https://kettlespark.com/vuon-que/
 https://kettlespark.com/lang-cau/
 https://kettlespark.com/reef-tongs/
 https://kettlespark.com/raccoon-roll/
+https://kettlespark.com/tidy-traces/
 https://kettlespark.com/engotter/
 https://kettlespark.com/hanotter/
 https://kettlespark.com/may-man/
@@ -134,6 +135,7 @@ https://kettlespark.com/de/lang-cau/
 https://kettlespark.com/fr/lang-cau/
 https://kettlespark.com/vi/reef-tongs/
 https://kettlespark.com/vi/raccoon-roll/
+https://kettlespark.com/vi/tidy-traces/
 https://kettlespark.com/vi/may-man/
 https://kettlespark.com/es/may-man/
 https://kettlespark.com/pt/may-man/
@@ -533,6 +535,8 @@ https://kettlespark.com/swapmarket/privacy/
 https://kettlespark.com/swapmarket/terms/
 https://kettlespark.com/tidesort/privacy/
 https://kettlespark.com/tidesort/terms/
+https://kettlespark.com/tidy-traces/privacy/
+https://kettlespark.com/tidy-traces/terms/
 https://kettlespark.com/vuon-que/privacy/
 https://kettlespark.com/vuon-que/terms/
 https://kettlespark.com/whisperline/privacy/
