@@ -11,6 +11,7 @@
   },
   "com.steamstudio.banbi": {
    "live": true,
+   "rating": 4.3,
    "slug": "ban-bi"
   },
   "com.steamstudio.blinkmuseum": {
@@ -31,6 +32,7 @@
   },
   "com.steamstudio.chess7d": {
    "live": true,
+   "rating": 4.3,
    "slug": "chess7d"
   },
   "com.steamstudio.cloudlaundry": {
@@ -90,7 +92,7 @@
   },
   "com.steamstudio.lacrealms": {
    "live": true,
-   "rating": 4.7,
+   "rating": 3.8,
    "slug": "lac-realms"
   },
   "com.steamstudio.langcau": {
@@ -123,7 +125,7 @@
   },
   "com.steamstudio.quanche": {
    "live": true,
-   "rating": 4.4,
+   "rating": 4.3,
    "slug": "quan-che"
   },
   "com.steamstudio.quayquan": {
@@ -136,7 +138,7 @@
   },
   "com.steamstudio.raindrop": {
    "live": true,
-   "rating": 4.8,
+   "rating": 4.7,
    "slug": "raindrop-garden"
   },
   "com.steamstudio.rainloop": {
@@ -145,6 +147,7 @@
   },
   "com.steamstudio.ranroi": {
    "live": true,
+   "rating": 4.3,
    "slug": "ran-roi"
   },
   "com.steamstudio.reeftongs": {
@@ -178,7 +181,7 @@
   },
   "com.steamstudio.vuonque": {
    "live": true,
-   "rating": 4.6,
+   "rating": 4.1,
    "slug": "vuon-que"
   },
   "com.steamstudio.whisperline": {
@@ -190,5 +193,5 @@
    "slug": "yumorph"
   }
  },
- "updated": "2026-12-24"
+ "updated": "2026-12-23"
 }
