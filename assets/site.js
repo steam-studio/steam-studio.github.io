@@ -43,6 +43,17 @@
       });
     }).catch(function () {});
   }
+  /* web version in the footer (site-version.json: stamped on every commit); /version/ compares the two domains */
+  var base = d.querySelector('.ftr-base, .af-e');
+  if (me && base) {
+    fetch(new URL('../site-version.json', me.src).href, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (s) {
+      if (!s || !s.v) return;
+      var a = d.createElement('a');
+      a.href = new URL('../version/', me.src).href; a.rel = 'nofollow'; a.className = 'web-ver';
+      a.textContent = 'v' + s.v + ' · ' + new Date(s.date).toLocaleDateString('sv');
+      base.appendChild(a);
+    }).catch(function () {});
+  }
   d.querySelectorAll('[data-set-lang]').forEach(function (b) {
     b.addEventListener('click', function () { setLang(b.getAttribute('data-set-lang')); });
   });
