@@ -84,7 +84,8 @@
    "slug": "hanotter"
   },
   "com.steamstudio.inkroll": {
-   "live": false,
+   "live": true,
+   "rating": 3.9,
    "slug": "inkroll"
   },
   "com.steamstudio.lacrealms": {
@@ -189,5 +190,5 @@
    "slug": "yumorph"
   }
  },
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }
