@@ -170,10 +170,10 @@ html[data-lang="vi"] .lang [data-set-lang="vi"],html[data-lang="en"] .lang [data
 .filters{display:flex;gap:10px;margin-bottom:40px;overflow-x:auto;scrollbar-width:none;padding:4px 4px 8px}
 .filters::-webkit-scrollbar{display:none}
 .fchip{flex:none;display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px;border-radius:999px;border:2px solid var(--ink);background:var(--card);color:var(--ink);font-weight:700;cursor:pointer;transition:transform .15s,background .15s}
-.fchip span{font-size:.74rem;font-weight:800;padding:1px 8px;border-radius:999px;background:var(--paper2)}
+.fchip span:not(.t){font-size:.74rem;font-weight:800;padding:1px 8px;border-radius:999px;background:var(--paper2)}
 .fchip:hover{transform:translateY(-2px)}
 .fchip.on{background:var(--ink);color:var(--cream)}
-.fchip.on span{background:var(--red);color:var(--cream)}
+.fchip.on span:not(.t){background:var(--red);color:var(--cream)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:36px 30px}
 .grid-3{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
 .card{position:relative;display:flex;flex-direction:column;background:var(--card);padding:12px 12px 18px;box-shadow:var(--soft);transform:rotate(var(--rot,0deg));transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
