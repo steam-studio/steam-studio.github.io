@@ -210,6 +210,11 @@ https://kettlespark.com/ja/guides/cong-lang-tips/
 https://kettlespark.com/ko/guides/cong-lang-tips/
 https://kettlespark.com/de/guides/cong-lang-tips/
 https://kettlespark.com/fr/guides/cong-lang-tips/
+https://kettlespark.com/guides/conways-game-of-life-rules-patterns-simulator/
+https://kettlespark.com/es/guides/conways-game-of-life-rules-patterns-simulator/
+https://kettlespark.com/pt/guides/conways-game-of-life-rules-patterns-simulator/
+https://kettlespark.com/id/guides/conways-game-of-life-rules-patterns-simulator/
+https://kettlespark.com/ja/guides/conways-game-of-life-rules-patterns-simulator/
 https://kettlespark.com/guides/dog-vs-bee-game-draw-line-tips/
 https://kettlespark.com/vi/guides/dog-vs-bee-game-draw-line-tips/
 https://kettlespark.com/guides/engotter-how-to-play/

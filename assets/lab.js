@@ -5,6 +5,21 @@
   var WEED = 36, TCH = { '.': 0, '~': 1, '#': 2, ' ': 3 };
 
   /* ---------- engine ---------- */
+  /* ---------- Conway-type rules on an endless board: a Set of live cells ---------- */
+  var LK = 20000, LO = 10000;
+  function Life(rule) { var m = /^B(\d*)\/S(\d*)$/.exec(rule), b = this.b = [], s = this.s = [], i; for (i = 0; i < 9; i++) { b.push(m[1].indexOf(i) >= 0); s.push(m[2].indexOf(i) >= 0); } }
+  Life.key = function (x, y) { return (y + LO) * LK + x + LO; };
+  Life.xy = function (k) { return [k % LK - LO, Math.floor(k / LK) - LO]; };
+  Life.read = function (t, ox, oy) { var a = new Set(); t.split('/').forEach(function (r, y) { for (var x = 0; x < r.length; x++) if (r[x] === 'o') a.add(Life.key(x + (ox || 0), y + (oy || 0))); }); return a; };
+  Life.counts = function (a) { var c = new Map(); a.forEach(function (k) { for (var y = -LK; y <= LK; y += LK) for (var x = -1; x < 2; x++) if (x || y) c.set(k + x + y, (c.get(k + x + y) || 0) + 1); }); return c; };
+  Life.prototype.step = function (a) { var self = this, n = new Set(); Life.counts(a).forEach(function (v, k) { if (a.has(k) ? self.s[v] : self.b[v]) n.add(k); }); if (self.s[0]) a.forEach(function (k) { n.add(k); }); return n; };
+  var G9 = '........................o/......................o.o/............oo......oo............oo/...........o...o....oo............oo/oo........o.....o...oo/oo........o...o.oo....o.o/..........o.....o.......o/...........o...o/............oo';
+  var P4 = '..ooo...ooo..', P5 = 'o....o.o....o';
+  Life.pats = {   /* cells, board width in squares, offset (default: centred) */
+    block: ['oo/oo', 16], blinker: ['ooo', 16], pulsar: [[P4, '', P5, P5, P5, P4, '', P4, P5, P5, P5, '', P4].join('/'), 26], glider: ['.o/..o/ooo', 20, 2, 2],
+    lwss: ['o..o/....o/o...o/.oooo', 26, 2, 6], gun: [G9, 46, 2, 2], rpent: ['.oo/oo/.o', 56], diehard: ['......o/oo/.o...ooo', 32]
+  };
+
   function Engine(D) { this.pat = D.pat; this.sp = D.sp; }
   Engine.prototype.start = function (lv) {
     var g = { w: lv.w, h: lv.h, t: [], p: [], day: 0 };
@@ -78,7 +93,7 @@
   }
   function ways(cells, k, same) { var r = 1, i; for (i = 0; i < k; i++) r *= cells - i; if (same) for (i = 2; i <= k; i++) r /= i; return Math.round(r); }
 
-  if (typeof module !== 'undefined') { module.exports = { Engine: Engine, match: match, ways: ways }; return; }
+  if (typeof module !== 'undefined') { module.exports = { Life: Life, Engine: Engine, match: match, ways: ways }; return; }
 
   /* ---------- page ---------- */
   var d = document, lang = d.documentElement.lang.slice(0, 2), calm = window.matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -286,10 +301,72 @@
     set(0);
   }
 
+  var LF = {
+    en: { stop: 'Pause', play: 'Play', step: 'One step', back: 'Back to start', clear: 'Clear', fast: 'Fast', nums: 'Show neighbour counts', gen: 'Generation {g}', cells: 'Live cells: {n}', tap: 'Tap squares to switch them on or off, then press Play.', board: 'Board. Tap to switch a square; arrow keys and space also work.', dead: 'Generation {g}: the last cell has died.', still: 'Nothing changes any more. The pattern is stable.', full: 'Paused at {n} live cells. This one would keep growing.', own: 'Your own pattern',
+      p: { block: ['Block', 'Every cell has three live neighbours, so nothing ever changes.'], blinker: ['Blinker', 'Flips between a row and a column, period 2.'], pulsar: ['Pulsar', 'Repeats every 3 generations.'], glider: ['Glider', 'After 4 generations it has the same shape, one square further along the diagonal.'], lwss: ['Spaceship', 'The lightweight spaceship moves 2 squares sideways in 4 generations.'], gun: ['Glider gun', 'Sends out a new glider every 30 generations.'], rpent: ['R-pentomino', 'Five cells that need 1,103 generations to settle. Try Fast.'], diehard: ['Diehard', 'Seven cells that vanish completely after 130 generations.'] },
+      r: { 'B3/S23': ['Life', 'Conway\'s rule: born with 3, survives with 2 or 3.'], 'B36/S23': ['HighLife', 'One extra way to be born: 6 neighbours.'], 'B2/S': ['Seeds', 'Born with 2, and every cell dies after one generation.'], 'B3/S012345678': ['No death', 'Born with 3, and nothing ever dies.'] } },
+    es: { stop: 'Pausa', play: 'Iniciar', step: 'Un paso', back: 'Volver al inicio', clear: 'Vaciar', fast: 'Rápido', nums: 'Ver número de vecinas', gen: 'Generación {g}', cells: 'Células vivas: {n}', tap: 'Toca casillas para encenderlas o apagarlas y pulsa Iniciar.', board: 'Tablero. Toca una casilla para cambiarla; también funcionan las flechas y la barra espaciadora.', dead: 'Generación {g}: ha muerto la última célula.', still: 'Ya no cambia nada. El patrón es estable.', full: 'En pausa con {n} células vivas. Este patrón seguiría creciendo.', own: 'Tu propio patrón',
+      p: { block: ['Bloque', 'Cada célula tiene tres vecinas vivas, así que nunca cambia nada.'], blinker: ['Parpadeador', 'Alterna entre fila y columna, con periodo 2.'], pulsar: ['Púlsar', 'Se repite cada 3 generaciones.'], glider: ['Planeador', 'Tras 4 generaciones tiene la misma forma, una casilla más allá en diagonal.'], lwss: ['Nave ligera', 'Avanza 2 casillas de lado en 4 generaciones.'], gun: ['Cañón de planeadores', 'Lanza un planeador nuevo cada 30 generaciones.'], rpent: ['Pentominó R', 'Cinco células que tardan 1103 generaciones en estabilizarse. Prueba Rápido.'], diehard: ['Diehard', 'Siete células que desaparecen por completo tras 130 generaciones.'] },
+      r: { 'B3/S23': ['Vida', 'La regla de Conway: nace con 3, sobrevive con 2 o 3.'], 'B36/S23': ['HighLife', 'Una forma más de nacer: con 6 vecinas.'], 'B2/S': ['Seeds', 'Nace con 2 y toda célula muere tras una generación.'], 'B3/S012345678': ['Sin muerte', 'Nace con 3 y nada muere nunca.'] } },
+    pt: { stop: 'Pausar', play: 'Iniciar', step: 'Um passo', back: 'Voltar ao início', clear: 'Limpar', fast: 'Rápido', nums: 'Mostrar número de vizinhas', gen: 'Geração {g}', cells: 'Células vivas: {n}', tap: 'Toque nas casas para ligar ou desligar e aperte Iniciar.', board: 'Tabuleiro. Toque em uma casa para mudá-la; as setas e a barra de espaço também funcionam.', dead: 'Geração {g}: a última célula morreu.', still: 'Nada muda mais. O padrão é estável.', full: 'Pausado com {n} células vivas. Este padrão continuaria crescendo.', own: 'Seu próprio padrão',
+      p: { block: ['Bloco', 'Cada célula tem três vizinhas vivas, então nada muda.'], blinker: ['Blinker', 'Alterna entre linha e coluna, com período 2.'], pulsar: ['Pulsar', 'Repete a cada 3 gerações.'], glider: ['Planador', 'Depois de 4 gerações tem a mesma forma, uma casa adiante na diagonal.'], lwss: ['Nave leve', 'Anda 2 casas para o lado em 4 gerações.'], gun: ['Canhão de planadores', 'Lança um novo planador a cada 30 gerações.'], rpent: ['Pentaminó R', 'Cinco células que levam 1.103 gerações para se estabilizar. Tente Rápido.'], diehard: ['Diehard', 'Sete células que somem por completo depois de 130 gerações.'] },
+      r: { 'B3/S23': ['Vida', 'A regra de Conway: nasce com 3, sobrevive com 2 ou 3.'], 'B36/S23': ['HighLife', 'Mais uma forma de nascer: com 6 vizinhas.'], 'B2/S': ['Seeds', 'Nasce com 2, e toda célula morre depois de uma geração.'], 'B3/S012345678': ['Sem morte', 'Nasce com 3, e nada morre nunca.'] } },
+    id: { stop: 'Jeda', play: 'Mulai', step: 'Satu langkah', back: 'Kembali ke awal', clear: 'Kosongkan', fast: 'Cepat', nums: 'Tampilkan jumlah tetangga', gen: 'Generasi {g}', cells: 'Sel hidup: {n}', tap: 'Ketuk petak untuk menghidupkan atau mematikannya, lalu tekan Mulai.', board: 'Papan. Ketuk petak untuk mengubahnya; tombol panah dan spasi juga bisa.', dead: 'Generasi {g}: sel terakhir sudah mati.', still: 'Tidak ada lagi yang berubah. Polanya stabil.', full: 'Dijeda pada {n} sel hidup. Pola ini akan terus tumbuh.', own: 'Pola buatanmu',
+      p: { block: ['Block', 'Setiap sel punya tiga tetangga hidup, jadi tidak pernah berubah.'], blinker: ['Blinker', 'Berganti antara baris dan kolom, periode 2.'], pulsar: ['Pulsar', 'Berulang setiap 3 generasi.'], glider: ['Glider', 'Setelah 4 generasi bentuknya sama, bergeser satu petak secara diagonal.'], lwss: ['Spaceship', 'Spaceship ringan bergerak 2 petak ke samping dalam 4 generasi.'], gun: ['Glider gun', 'Mengeluarkan glider baru setiap 30 generasi.'], rpent: ['R-pentomino', 'Lima sel yang butuh 1.103 generasi sampai tenang. Coba Cepat.'], diehard: ['Diehard', 'Tujuh sel yang lenyap sepenuhnya setelah 130 generasi.'] },
+      r: { 'B3/S23': ['Life', 'Aturan Conway: lahir dengan 3, bertahan dengan 2 atau 3.'], 'B36/S23': ['HighLife', 'Satu cara lahir tambahan: 6 tetangga.'], 'B2/S': ['Seeds', 'Lahir dengan 2, dan setiap sel mati setelah satu generasi.'], 'B3/S012345678': ['Tanpa kematian', 'Lahir dengan 3, dan tidak ada yang mati.'] } },
+    ja: { stop: '一時停止', play: '再生', step: '1世代進める', back: '最初に戻す', clear: '全消去', fast: '高速', nums: '隣の数を表示', gen: '第{g}世代', cells: '生きているセル: {n}', tap: 'マスをタップして生死を切り替え、「再生」を押してください。', board: '盤面。タップでマスを切り替えます。矢印キーとスペースキーも使えます。', dead: '第{g}世代: 最後のセルが死にました。', still: 'もう変化しません。安定したパターンです。', full: '生きているセルが{n}個になったので停止しました。このまま増え続けます。', own: '自分で描いたパターン',
+      p: { block: ['ブロック', 'どのセルも隣に生きたセルが3つあるので、ずっと変わりません。'], blinker: ['ブリンカー', '横一列と縦一列を交互に繰り返します(周期2)。'], pulsar: ['パルサー', '3世代ごとに元の形に戻ります。'], glider: ['グライダー', '4世代で同じ形に戻り、斜めに1マス進みます。'], lwss: ['軽量級宇宙船', '4世代で横に2マス進みます。'], gun: ['グライダー銃', '30世代ごとに新しいグライダーを撃ち出します。'], rpent: ['Rペントミノ', 'たった5個のセルが落ち着くまで1,103世代かかります。「高速」で試してください。'], diehard: ['ダイハード', '7個のセルが130世代で完全に消えます。'] },
+      r: { 'B3/S23': ['ライフ', 'コンウェイのルール: 3で誕生、2か3で生存。'], 'B36/S23': ['HighLife', '隣が6のときも誕生します。'], 'B2/S': ['Seeds', '2で誕生し、どのセルも1世代で死にます。'], 'B3/S012345678': ['死なないルール', '3で誕生し、何も死にません。'] } }
+  };
+  function life(box, cfg) {
+    var T = LF[lang] || LF.en, rules = !!cfg.rules, rule = 'B3/S23', E = new Life(rule), pat = cfg.start || 'glider', W, H, a, first, born = null, gen = 0, timer = null, fast = false, nums = false, cur = null, own = false;
+    function t(k, o) { return T[k].replace(/\{(\w+)\}/g, function (_, x) { return num(o[x]); }); }
+    var pk = el('div', 'lab-bs', box), cv = el('canvas', 'lab-cv', box), g = cv.getContext('2d'), bar = el('div', 'lab-bs', box), st = el('p', 'lab-st', box), g1 = el('b', '', st), g2 = el('span', '', st), out = el('p', 'lab-o', box);
+    out.setAttribute('aria-live', 'polite'); cv.tabIndex = 0; cv.setAttribute('role', 'application'); cv.setAttribute('aria-label', T.board);
+    Object.keys(rules ? T.r : T.p).forEach(function (k) { var b = btn(pk, (rules ? T.r : T.p)[k][0], '', function () { if (rules) { rule = k; E = new Life(k); back(); } else { pat = k; load(); } mark(); say(); }); b.dataset.k = k; });
+    var pl = btn(bar, T.play, 'go', function () { if (timer) stop(); else run(); });
+    btn(bar, T.step, '', function () { stop(); tick(); }); btn(bar, T.back, '', function () { stop(); back(); say(); }); btn(bar, T.clear, '', function () { stop(); a = first = new Set(); born = null; gen = 0; own = true; mark(); draw(); out.textContent = T.tap; });
+    var fb = btn(bar, T.fast, 'alt', function () { fast = !fast; fb.classList.toggle('on', fast); fb.setAttribute('aria-pressed', fast); if (timer) { clearInterval(timer); timer = setInterval(tick, fast ? 30 : 160); } });
+    var nb = btn(bar, T.nums, 'alt', function () { nums = !nums; nb.classList.toggle('on', nums); nb.setAttribute('aria-pressed', nums); draw(); });
+    fb.setAttribute('aria-pressed', false); nb.setAttribute('aria-pressed', false); if (rules) nb.hidden = true;
+    function mark() { [].forEach.call(pk.children, function (b) { var on = rules ? b.dataset.k === rule : !own && b.dataset.k === pat; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }); }
+    function say() { out.textContent = rules ? T.r[rule][1] : own ? T.tap : T.p[pat][1]; }
+    function load() {
+      var q = Life.pats[pat], r = q[0].split('/'), w = Math.max.apply(null, r.map(function (x) { return x.length; }));
+      stop(); W = q[1]; H = Math.round(W * 0.62); own = false; first = Life.read(q[0], q[2] === undefined ? (W - w) >> 1 : q[2], q[3] === undefined ? (H - r.length) >> 1 : q[3]); nb.disabled = W > 34; back();
+    }
+    function back() { stop(); a = new Set(first); born = null; gen = 0; draw(); }
+    function stop() { clearInterval(timer); timer = null; pl.textContent = T.play; }
+    function run() { if (!a.size) { out.textContent = T.tap; return; } say(); pl.textContent = T.stop; timer = setInterval(tick, fast ? 30 : 160); }
+    function tick() {
+      if (!a.size) { stop(); return; }
+      var n = E.step(a), same = n.size === a.size; if (same) n.forEach(function (k) { if (!a.has(k)) same = false; });
+      if (same) { stop(); born = null; draw(); out.textContent = T.still; return; }
+      born = a; a = n; gen++; draw();
+      if (!a.size) { stop(); out.textContent = t('dead', { g: gen }); } else if (a.size > 2500) { stop(); out.textContent = t('full', { n: a.size }); }
+    }
+    function draw() {
+      var r = Math.min(2, window.devicePixelRatio || 1), px = Math.max(240, cv.clientWidth || 320), z = px / W, x, y;
+      cv.width = Math.round(px * r); cv.height = Math.round(z * H * r); cv.style.aspectRatio = W + '/' + H; g.setTransform(r, 0, 0, r, 0, 0);
+      g.fillStyle = '#3a2114'; g.fillRect(0, 0, px, z * H); g.fillStyle = '#54321e'; var gap = z > 12 ? 1 : 0.5;
+      for (y = 0; y < H; y++) for (x = 0; x < W; x++) g.fillRect(x * z + gap, y * z + gap, z - 2 * gap, z - 2 * gap);
+      a.forEach(function (k) { var p = Life.xy(k); if (p[0] < 0 || p[1] < 0 || p[0] >= W || p[1] >= H) return; g.fillStyle = born && !born.has(k) ? '#ffd84d' : '#8fdc4e'; g.fillRect(p[0] * z + gap, p[1] * z + gap, z - 2 * gap, z - 2 * gap); });
+      if (nums && W <= 34) { g.font = '800 ' + Math.round(z * 0.56) + 'px sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; Life.counts(a).forEach(function (v, k) { var p = Life.xy(k), on = a.has(k); g.fillStyle = on ? '#1d1a16' : E.b[v] ? '#ffd84d' : '#d9b48f'; g.fillText(v, (p[0] + 0.5) * z, (p[1] + 0.54) * z); }); }
+      if (cur && d.activeElement === cv) { g.strokeStyle = '#fff'; g.lineWidth = 2; g.strokeRect(cur[0] * z + 1, cur[1] * z + 1, z - 2, z - 2); }
+      g1.textContent = t('gen', { g: gen }); g2.textContent = t('cells', { n: a.size });
+    }
+    function flip(x, y) { if (x < 0 || y < 0 || x >= W || y >= H) return; stop(); var k = Life.key(x, y); a = new Set(a); if (a.has(k)) a.delete(k); else a.add(k); first = new Set(a); born = null; gen = 0; own = true; mark(); draw(); out.textContent = rules ? T.r[rule][1] : T.own + '. ' + T.tap; }
+    cv.addEventListener('click', function (e) { var r = cv.getBoundingClientRect(), z = r.width / W; cur = null; flip(Math.floor((e.clientX - r.left) / z), Math.floor((e.clientY - r.top) / z)); });
+    cv.addEventListener('keydown', function (e) { var m = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key]; if (!m && e.key !== ' ' && e.key !== 'Enter') return; e.preventDefault(); if (!cur) cur = [W >> 1, H >> 1]; else if (m) cur = [Math.min(W - 1, Math.max(0, cur[0] + m[0])), Math.min(H - 1, Math.max(0, cur[1] + m[1]))]; if (m) draw(); else flip(cur[0], cur[1]); });
+    cv.addEventListener('blur', function () { cur = null; draw(); });
+    var rz; window.addEventListener('resize', function () { clearTimeout(rz); rz = setTimeout(draw, 120); });
+    load(); mark(); say(); if (!rules) out.textContent = T.p[pat][1] + ' ' + T.tap;
+  }
+
   var boxes = d.querySelectorAll('.lab[data-lab]'); if (!boxes.length) return;
   var me = d.querySelector('script[src*="assets/lab.js"]'), base = new URL('lab/', me.src).href, D = JSON.parse((d.getElementById('lab-data') || {}).textContent || 'null');
   [].forEach.call(boxes, function (b) {
     var cfg = JSON.parse(b.getAttribute('data-lab')), box = b.querySelector('.lab-in'); box.textContent = '';
-    ({ garden: garden, reach: reach, count: count, domino: domino })[cfg.type](box, cfg, D, base);
+    ({ garden: garden, reach: reach, count: count, domino: domino, life: life })[cfg.type](box, cfg, D, base);
   });
 })();
