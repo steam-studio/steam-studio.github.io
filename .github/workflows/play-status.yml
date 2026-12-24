@@ -16,6 +16,16 @@ jobs:
         run: |
           python3 - <<'PY'
           import json, re, urllib.request, urllib.error
+          def own_rating(h):
+              """The app's own score from the page's JSON-LD. Never match "Rated X stars" in the HTML: that is also the score of the similar apps below."""
+              for b in re.findall(r'<script type="application/ld\+json"[^>]*>(.*?)</script>', h, re.S):
+                  try:
+                      r = json.loads(b).get("aggregateRating")
+                  except (ValueError, AttributeError):
+                      continue
+                  if r:
+                      return round(float(r["ratingValue"]), 1)
+
           st = json.load(open("status.json"))
           changed = False
           for pkg, a in st["apps"].items():
@@ -23,8 +33,8 @@ jobs:
                                            headers={"User-Agent": "Mozilla/5.0 (status check)"})
               try:
                   h = urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "ignore")
-                  r = re.search(r"Rated ([0-9.]+) stars out of five stars", h)
-                  new = {"live": True, **({"rating": float(r.group(1))} if r else {})}
+                  r = own_rating(h)
+                  new = {"live": True, **({"rating": r} if r else {})}
               except urllib.error.HTTPError as e:
                   if e.code != 404:
                       continue

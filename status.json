@@ -2,7 +2,6 @@
  "apps": {
   "com.hollowgate.game": {
    "live": true,
-   "rating": 3.4,
    "slug": "hollowgate"
   },
   "com.steamstudio.anquyet": {
@@ -11,7 +10,6 @@
   },
   "com.steamstudio.banbi": {
    "live": true,
-   "rating": 4.3,
    "slug": "ban-bi"
   },
   "com.steamstudio.blinkmuseum": {
@@ -32,7 +30,6 @@
   },
   "com.steamstudio.chess7d": {
    "live": true,
-   "rating": 4.3,
    "slug": "chess7d"
   },
   "com.steamstudio.cloudlaundry": {
@@ -41,7 +38,6 @@
   },
   "com.steamstudio.conglang": {
    "live": true,
-   "rating": 4.8,
    "slug": "cong-lang"
   },
   "com.steamstudio.critteryard": {
@@ -58,7 +54,6 @@
   },
   "com.steamstudio.engotter": {
    "live": true,
-   "rating": 4.5,
    "slug": "engotter"
   },
   "com.steamstudio.fliparrows": {
@@ -83,17 +78,14 @@
   },
   "com.steamstudio.hanotter": {
    "live": true,
-   "rating": 3.9,
    "slug": "hanotter"
   },
   "com.steamstudio.inkroll": {
    "live": true,
-   "rating": 3.9,
    "slug": "inkroll"
   },
   "com.steamstudio.lacrealms": {
    "live": true,
-   "rating": 3.8,
    "slug": "lac-realms"
   },
   "com.steamstudio.langcau": {
@@ -126,7 +118,6 @@
   },
   "com.steamstudio.quanche": {
    "live": true,
-   "rating": 4.3,
    "slug": "quan-che"
   },
   "com.steamstudio.quayquan": {
@@ -139,7 +130,6 @@
   },
   "com.steamstudio.raindrop": {
    "live": true,
-   "rating": 4.7,
    "slug": "raindrop-garden"
   },
   "com.steamstudio.rainloop": {
@@ -148,7 +138,6 @@
   },
   "com.steamstudio.ranroi": {
    "live": true,
-   "rating": 4.3,
    "slug": "ran-roi"
   },
   "com.steamstudio.reeftongs": {
@@ -157,7 +146,6 @@
   },
   "com.steamstudio.rulegarden": {
    "live": true,
-   "rating": 3.8,
    "slug": "rule-garden"
   },
   "com.steamstudio.savethesloth": {
@@ -182,7 +170,6 @@
   },
   "com.steamstudio.vuonque": {
    "live": true,
-   "rating": 4.1,
    "slug": "vuon-que"
   },
   "com.steamstudio.whisperline": {
