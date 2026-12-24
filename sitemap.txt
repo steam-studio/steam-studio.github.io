@@ -320,6 +320,10 @@ https://kettlespark.com/ja/guides/may-man-tips/
 https://kettlespark.com/ko/guides/may-man-tips/
 https://kettlespark.com/de/guides/may-man-tips/
 https://kettlespark.com/fr/guides/may-man-tips/
+https://kettlespark.com/guides/mutilated-chessboard-problem-parity-puzzles/
+https://kettlespark.com/es/guides/mutilated-chessboard-problem-parity-puzzles/
+https://kettlespark.com/pt/guides/mutilated-chessboard-problem-parity-puzzles/
+https://kettlespark.com/id/guides/mutilated-chessboard-problem-parity-puzzles/
 https://kettlespark.com/guides/offline-farming-games-android/
 https://kettlespark.com/vi/guides/offline-farming-games-android/
 https://kettlespark.com/guides/offline-games-android-no-internet/
@@ -428,6 +432,10 @@ https://kettlespark.com/guides/what-is-coyote-time-jump-buffering/
 https://kettlespark.com/vi/guides/what-is-coyote-time-jump-buffering/
 https://kettlespark.com/guides/what-is-ink-wash-painting-for-beginners/
 https://kettlespark.com/vi/guides/what-is-ink-wash-painting-for-beginners/
+https://kettlespark.com/guides/why-are-logic-puzzles-so-hard-math/
+https://kettlespark.com/es/guides/why-are-logic-puzzles-so-hard-math/
+https://kettlespark.com/pt/guides/why-are-logic-puzzles-so-hard-math/
+https://kettlespark.com/id/guides/why-are-logic-puzzles-so-hard-math/
 https://kettlespark.com/videos/4-offline-puzzle-games/
 https://kettlespark.com/videos/legal-trap-chess-queen-sacrifice/
 https://kettlespark.com/videos/sokoban-explained-30-seconds/

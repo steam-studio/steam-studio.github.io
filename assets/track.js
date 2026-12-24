@@ -60,6 +60,7 @@
       m = a.closest('.quiz');
       return setTimeout(function () { var q = m && m.querySelector('.q-end'); if (q && !q.hidden) hit('quiz-end', '', true); }, 50);
     }
+    if ((a = t.closest('.lab')) && t.closest('button')) return hit('lab-' + JSON.parse(a.getAttribute('data-lab')).type, '', true);
     if (t.closest('.nt-cp')) return hit('name-tool-copy', '', true);
     if ((a = t.closest('.hb button'))) return hit('word-table-' + a.getAttribute('data-h'), '', true);
   }
