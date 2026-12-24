@@ -593,3 +593,26 @@ html[data-lang="vi"] .lang [data-set-lang="vi"],html[data-lang="en"] .lang [data
 .tags a:hover,.tags a:focus-visible{background:var(--ochre);transform:translateY(-2px);box-shadow:3px 3px 0 var(--ink)}
 @media (max-width:560px){.tags{gap:8px}.tags a{font-size:.88rem;padding:0 13px}}
 @media (prefers-reduced-motion:reduce){.tags a{transition:none}}
+
+/* watch pages /videos/<slug>/ and the cards that link to them */
+.vw{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;padding-top:28px;padding-bottom:36px}
+.vw-play iframe{display:block;width:100%;height:auto;aspect-ratio:9/16;border:2px solid var(--ink);border-radius:18px;box-shadow:var(--hard);background:#000}
+.vw-tx h1{font-family:var(--serif);font-size:clamp(1.9rem,4vw,3rem);font-weight:900;letter-spacing:-.025em;margin:14px 0}
+.vw-tx .gd-lead{margin:16px 0 0;line-height:1.6}
+.vw-h{font-family:var(--serif);font-size:1.2rem;margin:24px 0 10px}
+.vw-m{list-style:none;margin:0;padding:0;display:grid;gap:8px;max-width:520px}
+.vw-m button{display:flex;gap:14px;width:100%;text-align:left;padding:10px 14px;border:2px solid var(--ink);border-radius:10px;background:var(--card);cursor:pointer;transition:transform .15s,box-shadow .15s}
+.vw-m button:hover{transform:translate(-2px,-2px);box-shadow:3px 3px 0 var(--ink)}
+.vw-m b{color:var(--red);font-variant-numeric:tabular-nums}
+.vclips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
+.vclip{display:flex;gap:18px;align-items:center;max-width:560px;margin:22px 0;padding:14px;border:2px solid var(--ink);border-radius:14px;background:var(--card);box-shadow:var(--hard);transition:transform .15s,box-shadow .15s}
+.vclips .vclip{margin:0}
+.vclip:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.vclip img{flex:none;width:104px;height:auto;aspect-ratio:9/16;object-fit:cover;border:2px solid var(--ink);border-radius:10px}
+.vclip span{display:flex;flex-direction:column;gap:6px;line-height:1.4}
+.vclip small{display:flex;align-items:center;gap:6px;font-size:.78rem;font-weight:800;letter-spacing:.06em;color:var(--red)}
+.vclip svg{width:16px;height:16px}
+.vclip b{font-family:var(--serif);font-size:1.2rem;line-height:1.2;color:var(--ink)}
+.vclip i{font-style:normal;font-size:.92rem;color:var(--ink2)}
+@media (max-width:760px){.vw{grid-template-columns:1fr;padding-top:18px}.vw-play{max-width:300px;margin:0 auto;width:100%}}
+@media (prefers-reduced-motion:reduce){.vclip,.vw-m button{transition:none}}
