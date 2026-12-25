@@ -183,6 +183,15 @@ html[data-lang="vi"] .lang [data-set-lang="vi"],html[data-lang="en"] .lang [data
 .card-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
 .card:hover .card-img img{transform:scale(1.04)}
 .pm{position:absolute;left:10px;bottom:10px;padding:3px 10px;border:2px solid var(--red);border-radius:4px;background:rgba(255,250,240,.92);color:var(--red);font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;transform:rotate(-3deg)}
+/* hot / new / our pick */
+.lbl{position:absolute;right:10px;top:10px;z-index:2;display:inline-flex;align-items:center;gap:6px;padding:5px 12px 5px 9px;border:2px solid var(--ink);border-radius:999px;color:#fff;font-size:.8rem;font-weight:800;line-height:1.2;box-shadow:2px 2px 0 var(--ink);transform:rotate(3deg)}
+.lbl svg{width:15px;height:15px;flex:none}
+.lbl-hot{background:var(--red)}.lbl-new{background:var(--jade)}.lbl-pick{background:var(--indigo)}
+.slide-art{position:relative}
+#f-ban-bi .slide-img{object-position:0 50%}
+.slide-art .lbl{right:26px;top:26px;font-size:.95rem;padding:7px 16px 7px 12px}
+.slide-art .lbl svg{width:18px;height:18px}
+@media(max-width:600px){.slide-art .lbl{right:20px;top:20px;font-size:.82rem;padding:5px 12px 5px 9px}}
 .card-body{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;padding:16px 4px 0}
 .card-tx{min-width:0}
 .card h3{font-family:var(--serif);font-size:1.32rem;font-weight:800;letter-spacing:-.01em;margin-bottom:6px;line-height:1.15}
