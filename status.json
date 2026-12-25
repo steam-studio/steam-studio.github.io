@@ -21,7 +21,7 @@
    "slug": "brainyotter"
   },
   "com.steamstudio.catmau": {
-   "live": false,
+   "live": true,
    "slug": "catmau"
   },
   "com.steamstudio.chameleonduel": {
