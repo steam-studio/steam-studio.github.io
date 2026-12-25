@@ -128,6 +128,47 @@
     });
   }
 
+  /* blog page: topic buttons */
+  var posts = d.getElementById('posts');
+  if (posts) {
+    var pc = posts.querySelectorAll('.bcard'), pf = d.querySelectorAll('.blog-f .fchip');
+    var topic = function (k) {
+      pf.forEach(function (x) { var on = x.getAttribute('data-cat') === k; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); });
+      pc.forEach(function (c) { c.hidden = k !== 'all' && c.getAttribute('data-cat') !== k; });
+    };
+    var fromHash = function () {      /* /blog/#puzzle, from the topic label of a post */
+      var k = location.hash.slice(1);
+      for (var i = 0; i < pf.length; i++) if (pf[i].getAttribute('data-cat') === k) return topic(k);
+      topic('all');
+    };
+    pf.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var k = b.getAttribute('data-cat');
+        topic(k); history.replaceState(null, '', k === 'all' ? location.pathname + location.search : '#' + k);
+      });
+    });
+    window.addEventListener('hashchange', fromHash);
+    if (location.hash) fromHash();
+  }
+
+  /* "New" / "Updated" badges: 14 days from the post's date, by the visitor's clock */
+  d.querySelectorAll('.bg-n').forEach(function (b) {
+    var age = (Date.now() - new Date(b.getAttribute('data-until') + 'T00:00:00+07:00')) / 864e5;
+    b.hidden = age > 14;
+  });
+
+  /* "Was this helpful?": one answer per article, remembered in this browser only; track.js counts it */
+  var hf = d.querySelector('.hf');
+  if (hf) {
+    var key = 'hf:' + location.pathname.replace(/index\.html$/, ''), old = null;
+    var done = function () { hf.querySelector('.hf-b').hidden = true; hf.querySelector('.hf-q').hidden = true; hf.querySelector('.hf-t').hidden = false; };
+    try { old = localStorage.getItem(key); } catch (e) {}
+    if (old) done();
+    hf.querySelectorAll('button').forEach(function (b) {
+      b.addEventListener('click', function () { try { localStorage.setItem(key, b.getAttribute('data-hf')); } catch (e) {} done(); });
+    });
+  }
+
   /* screenshot lightbox */
   var lb = d.getElementById('lb');
   if (lb && lb.showModal) {
@@ -164,7 +205,7 @@
 
   /* reveal on scroll */
   if ('IntersectionObserver' in window) {
-    var els = d.querySelectorAll('.sec-h, .card, .pillar, .steps li, .sup-card, .studio-tx, .g-about, .g-info, .gcard, .tips li');
+    var els = d.querySelectorAll('.sec-h, .card, .pillar, .steps li, .sup-card, .bcard, .studio-tx, .g-about, .g-info, .gcard, .tips li');
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
     }, { rootMargin: '0px 0px -8% 0px' });

@@ -48,6 +48,8 @@
     var t = e.target, a, m;
     if (!t || !t.closest) return;
     if ((a = t.closest('[data-goatcounter-click]'))) return hit(a.getAttribute('data-goatcounter-click'), a.getAttribute('data-goatcounter-title'));
+    if ((a = t.closest('[data-hf]'))) return mark('helpful-' + a.getAttribute('data-hf'));
+    if ((a = t.closest('.bcard'))) return hit('blog-card ' + new URL(a.href).pathname.replace(/\/+$/, ''));
     if ((a = t.closest('.langhint a'))) return hit('lang-hint-' + a.parentNode.lang);
     if ((a = t.closest('.ldd a, .ldd button'))) return hit('lang-' + (a.getAttribute('data-set-lang') || a.hreflang || a.lang || '?'));
     if ((a = t.closest('a[href]')) && /^http/.test(a.protocol) && a.hostname !== location.hostname) return hit('out-' + a.hostname.replace(/^www\./, ''), a.href.split('?')[0]);

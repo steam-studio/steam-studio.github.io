@@ -285,3 +285,11 @@ details[open]>summary>svg{transform:rotate(180deg)}
 .hide-m .h-m:not(.show)>span,.hide-p .h-p:not(.show){color:transparent;background:repeating-linear-gradient(135deg,var(--ps) 0 6px,var(--bg2) 6px 12px);border-radius:3px;cursor:pointer}
 @media (max-width:600px){.nt{padding:18px 16px}.nt-r{flex-direction:column}.nt-r button{padding:13px}.hsk .h-w .zh{font-size:1.4rem}.hsk .h-m{width:42%}.hsk th,.hsk td{padding:9px 8px}}
 @media print{.ah,.af,.toc,.ac,.hb,.end,.s2,.bh-t,.quiz,#bai-tap,.crumbs,.nt,.fq,#hoi-dap{display:none!important}h2,h2+p{break-after:avoid}body{background:#fff}.art-g{display:block}.tblw{overflow:visible;border:0}.hsk tr{break-inside:avoid}.hsk td{padding:4px 8px}.hsk .h-w .zh{font-size:1.2rem}}
+
+/* "Was this helpful?" at the end of posts and guides (blog.helpful) */
+.hf{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:40px;padding:20px 24px;border:1px solid var(--line);border-radius:18px}
+.art .hf p{margin:0}.hf-q{font-size:1.12rem;font-weight:700}.hf-b{display:flex;gap:10px}.hf-b[hidden],.hf p[hidden]{display:none}
+.hf button{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border:2px solid var(--p);border-radius:999px;background:transparent;color:var(--pd);font:inherit;font-weight:700;cursor:pointer;transition:background .15s,color .15s}
+.hf button svg{width:20px;height:20px}.hf .hf-n svg{transform:rotate(180deg)}.hf button:hover{background:var(--p);color:#fff}
+.hf-t a{color:var(--pd);font-weight:700;text-decoration:underline}
+@media print{.hf{display:none!important}}

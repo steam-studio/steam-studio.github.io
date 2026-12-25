@@ -470,6 +470,11 @@ https://kettlespark.com/ja/guides/
 https://kettlespark.com/ko/guides/
 https://kettlespark.com/de/guides/
 https://kettlespark.com/fr/guides/
+https://kettlespark.com/blog/
+https://kettlespark.com/vi/blog/
+https://kettlespark.com/es/blog/
+https://kettlespark.com/pt/blog/
+https://kettlespark.com/id/blog/
 https://kettlespark.com/es/
 https://kettlespark.com/pt/
 https://kettlespark.com/id/
