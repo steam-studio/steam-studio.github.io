@@ -197,6 +197,62 @@
     });
   }
 
+  /* video wall on game pages: a tap opens the YouTube player here. No autoplay: YouTube counts a view only from its own play button */
+  var vb = d.getElementById('vb');
+  if (vb && vb.showModal) {
+    var vf = vb.querySelector('.vb-f');
+    d.querySelectorAll('.vstrip').forEach(function (st) {
+      st.addEventListener('click', function (e) {
+        var a = e.target.closest('.vt');
+        if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+        e.preventDefault();
+        var name = a.querySelector('b').textContent, f = d.createElement('iframe');
+        f.src = 'https://www.youtube-nocookie.com/embed/' + a.getAttribute('data-yt') + '?rel=0&playsinline=1';
+        f.title = name; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
+        f.referrerPolicy = 'strict-origin-when-cross-origin';
+        vf.textContent = ''; vf.style.backgroundImage = 'url("' + a.querySelector('img').src + '")'; vf.appendChild(f);
+        vb.classList.toggle('is-w', a.classList.contains('vt-w'));
+        vb.querySelector('.vb-t').textContent = name;
+        vb.querySelector('.vb-y').href = a.href;
+        vb.showModal();
+      });
+    });
+    vb.addEventListener('close', function () { vf.textContent = ''; });   /* stops the sound */
+    vb.querySelector('.vb-x').addEventListener('click', function () { vb.close(); });
+    vb.addEventListener('click', function (e) { if (e.target === vb) vb.close(); });
+  }
+
+  /* the strip glides sideways in a loop; it rests under the mouse, while touched or focused, off screen and behind the player */
+  var strip = d.querySelector('.vstrip'), tocd = d.querySelector('.toc details');
+  if (strip && tocd && window.matchMedia('(max-width: 760px)').matches) tocd.open = false;   /* phones: the videos come first */
+  if (strip && !window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+    var run = strip.querySelector('.vrun'), pb = d.querySelector('.vpause'), copy = run.cloneNode(true),
+        pos = 0, prev = 0, seen = false, over = false, off = false, rest = 0, loop = 0;
+    copy.setAttribute('aria-hidden', 'true');
+    copy.querySelectorAll('a').forEach(function (a) { a.tabIndex = -1; });
+    strip.appendChild(copy);
+    pb.hidden = false;
+    pb.addEventListener('click', function () { off = !off; pb.setAttribute('aria-pressed', off); });
+    strip.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') over = true; });
+    strip.addEventListener('pointerleave', function () { over = false; });
+    ['touchstart', 'touchmove', 'touchend', 'wheel', 'keydown'].forEach(function (k) {
+      strip.addEventListener(k, function () { rest = Date.now() + 3500; }, { passive: true });
+    });
+    var glide = function (t) {
+      if (!seen) { loop = 0; return; }
+      var dt = Math.min(t - prev, 60), w = copy.offsetLeft - run.offsetLeft; prev = t;
+      if (Math.abs(strip.scrollLeft - pos) > 2) pos = strip.scrollLeft;      /* moved by hand */
+      if (!off && !over && Date.now() > rest && !(vb && vb.open) && !strip.matches(':focus-visible, :has(:focus-visible)')) pos += dt * 0.034;
+      if (w > 0 && pos >= w) pos -= w;
+      if (Math.abs(strip.scrollLeft - pos) >= 0.5) strip.scrollLeft = pos;
+      loop = requestAnimationFrame(glide);
+    };
+    new IntersectionObserver(function (es) {
+      seen = es[es.length - 1].isIntersecting;
+      if (seen && !loop) { prev = performance.now(); loop = requestAnimationFrame(glide); }
+    }).observe(strip);
+  }
+
   /* hero clouds rest while the hero is off screen */
   var hero = d.querySelector('.hero');
   if (hero && 'IntersectionObserver' in window) {
