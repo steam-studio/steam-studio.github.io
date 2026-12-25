@@ -17,7 +17,7 @@
    "slug": "blinkmuseum"
   },
   "com.steamstudio.brainyotter": {
-   "live": false,
+   "live": true,
    "slug": "brainyotter"
   },
   "com.steamstudio.catmau": {
@@ -177,9 +177,9 @@
    "slug": "whisperline"
   },
   "com.steamstudio.yumorph": {
-   "live": false,
+   "live": true,
    "slug": "yumorph"
   }
  },
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }
