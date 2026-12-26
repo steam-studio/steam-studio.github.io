@@ -44,6 +44,8 @@
     setTimeout(function () { var a = d.activeElement; if (a && a.tagName === 'IFRAME') hit('video-play', a.title, true); }, 0);
   });
 
+  w.siteHit = function (n) { hit(n, '', true); };      /* played without a button: labplay.js */
+
   function click(e) {
     var t = e.target, a, m;
     if (!t || !t.closest) return;
