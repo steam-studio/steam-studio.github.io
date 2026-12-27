@@ -25,7 +25,7 @@
    "slug": "catmau"
   },
   "com.steamstudio.chameleonduel": {
-   "live": false,
+   "live": true,
    "slug": "chameleonduel"
   },
   "com.steamstudio.chess7d": {
@@ -33,7 +33,7 @@
    "slug": "chess7d"
   },
   "com.steamstudio.cloudlaundry": {
-   "live": false,
+   "live": true,
    "slug": "cloudlaundry"
   },
   "com.steamstudio.conglang": {
@@ -41,7 +41,7 @@
    "slug": "cong-lang"
   },
   "com.steamstudio.critteryard": {
-   "live": false,
+   "live": true,
    "slug": "critteryard"
   },
   "com.steamstudio.dogsvsbees": {
@@ -57,7 +57,7 @@
    "slug": "engotter"
   },
   "com.steamstudio.fliparrows": {
-   "live": false,
+   "live": true,
    "slug": "fliparrows"
   },
   "com.steamstudio.foldpicture": {
@@ -69,7 +69,7 @@
    "slug": "giai-mong"
   },
   "com.steamstudio.goldenseam": {
-   "live": false,
+   "live": true,
    "slug": "goldenseam"
   },
   "com.steamstudio.greedybubble": {
@@ -121,7 +121,7 @@
    "slug": "quan-che"
   },
   "com.steamstudio.quayquan": {
-   "live": false,
+   "live": true,
    "slug": "quay-quan"
   },
   "com.steamstudio.raccoonroll": {
@@ -133,7 +133,7 @@
    "slug": "raindrop-garden"
   },
   "com.steamstudio.rainloop": {
-   "live": false,
+   "live": true,
    "slug": "rainloop"
   },
   "com.steamstudio.ranroi": {
@@ -161,7 +161,7 @@
    "slug": "swapmarket"
   },
   "com.steamstudio.tidesort": {
-   "live": false,
+   "live": true,
    "slug": "tidesort"
   },
   "com.steamstudio.tidytraces": {
@@ -181,5 +181,5 @@
    "slug": "yumorph"
   }
  },
- "updated": "2026-12-25"
+ "updated": "2026-12-27"
 }
