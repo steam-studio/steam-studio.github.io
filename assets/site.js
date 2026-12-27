@@ -203,10 +203,10 @@
     var vf = vb.querySelector('.vb-f');
     d.querySelectorAll('.vstrip').forEach(function (st) {
       st.addEventListener('click', function (e) {
-        var a = e.target.closest('.vt');
+        var a = e.target.closest('.vt[data-yt]');
         if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
         e.preventDefault();
-        var name = a.querySelector('b').textContent, f = d.createElement('iframe');
+        var name = a.querySelector('b').innerText, vg = vb.querySelector('.vb-g'), f = d.createElement('iframe');
         f.src = 'https://www.youtube-nocookie.com/embed/' + a.getAttribute('data-yt') + '?rel=0&playsinline=1';
         f.title = name; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
         f.referrerPolicy = 'strict-origin-when-cross-origin';
@@ -214,6 +214,11 @@
         vb.classList.toggle('is-w', a.classList.contains('vt-w'));
         vb.querySelector('.vb-t').textContent = name;
         vb.querySelector('.vb-y').href = a.href;
+        if (vg) {                                                              /* home pages: the button leads to that game's own page */
+          vg.href = a.getAttribute('data-game');
+          var gn = [].filter.call(a.querySelectorAll('em .t'), function (s) { return s.lang === d.documentElement.getAttribute('data-lang'); })[0] || a.querySelector('em');
+          vg.querySelector('span').textContent = gn.textContent;
+        }
         vb.showModal();
       });
     });
@@ -225,7 +230,7 @@
   /* the strip glides sideways in a loop; it rests under the mouse, while touched or focused, off screen and behind the player */
   var strip = d.querySelector('.vstrip'), tocd = d.querySelector('.toc details');
   if (strip && tocd && window.matchMedia('(max-width: 760px)').matches) tocd.open = false;   /* phones: the videos come first */
-  if (strip && !window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+  if (strip && strip.querySelector('.vrun').offsetWidth > strip.clientWidth + 40 && !window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {   /* a short strip fits: it stands still */
     var run = strip.querySelector('.vrun'), pb = d.querySelector('.vpause'), copy = run.cloneNode(true),
         pos = 0, prev = 0, seen = false, over = false, off = false, rest = 0, loop = 0;
     copy.setAttribute('aria-hidden', 'true');
