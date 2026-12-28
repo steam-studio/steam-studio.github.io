@@ -456,6 +456,10 @@ https://kettlespark.com/ja/guides/rule-garden-tips/
 https://kettlespark.com/ko/guides/rule-garden-tips/
 https://kettlespark.com/de/guides/rule-garden-tips/
 https://kettlespark.com/fr/guides/rule-garden-tips/
+https://kettlespark.com/guides/shadow-illusion-one-object-two-shadows/
+https://kettlespark.com/es/guides/shadow-illusion-one-object-two-shadows/
+https://kettlespark.com/pt/guides/shadow-illusion-one-object-two-shadows/
+https://kettlespark.com/id/guides/shadow-illusion-one-object-two-shadows/
 https://kettlespark.com/guides/sokoban-tips-box-pushing-deadlocks/
 https://kettlespark.com/vi/guides/sokoban-tips-box-pushing-deadlocks/
 https://kettlespark.com/guides/tower-defense-strategy-tower-placement-upgrades/
