@@ -5,7 +5,7 @@
    "slug": "hollowgate"
   },
   "com.steamstudio.anquyet": {
-   "live": false,
+   "live": true,
    "slug": "an-quyet"
   },
   "com.steamstudio.banbi": {
@@ -181,5 +181,5 @@
    "slug": "yumorph"
   }
  },
- "updated": "2026-12-27"
+ "updated": "2026-12-30"
 }
