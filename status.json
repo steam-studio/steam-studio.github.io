@@ -65,7 +65,7 @@
    "slug": "foldpicture"
   },
   "com.steamstudio.giaimong": {
-   "live": false,
+   "live": true,
    "slug": "giai-mong"
   },
   "com.steamstudio.goldenseam": {
@@ -73,7 +73,7 @@
    "slug": "goldenseam"
   },
   "com.steamstudio.greedybubble": {
-   "live": false,
+   "live": true,
    "slug": "greedybubble"
   },
   "com.steamstudio.hanotter": {
@@ -93,11 +93,11 @@
    "slug": "lang-cau"
   },
   "com.steamstudio.loomlogic": {
-   "live": false,
+   "live": true,
    "slug": "loomlogic"
   },
   "com.steamstudio.maybewolf": {
-   "live": false,
+   "live": true,
    "slug": "maybewolf"
   },
   "com.steamstudio.mayman": {
@@ -113,7 +113,7 @@
    "slug": "paintrestorer"
   },
   "com.steamstudio.puplodge": {
-   "live": false,
+   "live": true,
    "slug": "puplodge"
   },
   "com.steamstudio.quanche": {
@@ -157,7 +157,7 @@
    "slug": "shadowlantern"
   },
   "com.steamstudio.swapmarket": {
-   "live": false,
+   "live": true,
    "slug": "swapmarket"
   },
   "com.steamstudio.tidesort": {
@@ -173,7 +173,7 @@
    "slug": "vuon-que"
   },
   "com.steamstudio.whisperline": {
-   "live": false,
+   "live": true,
    "slug": "whisperline"
   },
   "com.steamstudio.yumorph": {
@@ -181,5 +181,5 @@
    "slug": "yumorph"
   }
  },
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }
